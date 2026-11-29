@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/slimkql-detectionsai-kql-commits.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 23:10:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:51:04 +0000</lastBuildDate>
     <item>
       <title>Push detection rule Defender XDR Threat Entities Abusing Cloudflare -…</title>
       <link>https://github.com/SlimKQL/Detections.AI/commit/d00dc92f0796f72d7bdedbc13911d1b6ab3653be</link>
