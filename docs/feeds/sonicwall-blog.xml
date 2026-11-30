@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 05:25:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:00:50 +0000</lastBuildDate>
     <item>
       <title>Credential Theft Is Inevitable – How Zero Trust Access Prevents Breaches</title>
       <link>https://www.sonicwall.com/blog/stolen-credentials-don-t-have-to-mean-a-breach</link>
@@ -135,6 +135,12 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/fake-minecraft-mod-uses-the-polygon-blockchain-to-deliver-a-python-infostealer</guid>
     </item>
     <item>
+      <title>SonicWall Wins Key CRN Product of the Year Awards for 2026</title>
+      <link>https://www.sonicwall.com/blog/sonicwall-named-overall-winner-in-network-security-for-crn-s-2026-products-of-the-year</link>
+      <description>SonicWall was named a winner by CRN for Network Security, Revenue &amp; Profit Potential and Customer Need.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicwall-named-overall-winner-in-network-security-for-crn-s-2026-products-of-the-year</guid>
+    </item>
+    <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
       <link>https://www.sonicwall.com/blog/intellicom-netbiter-hostname-buffer-overflow-dec-22-2009</link>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/intellicom-netbiter-hostname-buffer-overflow-dec-22-2009</guid>
@@ -232,13 +238,6 @@
       <description>Should you build your own SOC or work with a partner? See the pros, cons and real-world factors in choosing the right cybersecurity strategy.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/building-vs-partnering-with-a-soc-making-the-right-choice-for-your-business</guid>
       <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Partner Power News September 2026 | New Security, Promotions &amp; Partner Resources | SonicWall</title>
-      <link>https://www.sonicwall.com/blog/partner-power-news-september-2026-build-credibility-create-demand-stay-on-track</link>
-      <description>Explore Partner Power News August 2026 for the latest SonicWall updates, including Endpoint Security, Secure Upgrade enhancements, Zero Trust promotions, Partner Power Hour, updated accreditations, and resources to help partners innovate, protect, and succeed.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/partner-power-news-september-2026-build-credibility-create-demand-stay-on-track</guid>
-      <pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Partner Power News – October 2026:  Get Ready. Build Your Pitch. Keep Customers Moving. | SonicWall</title>

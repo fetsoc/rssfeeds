@@ -7,7 +7,14 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/darktrace-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 05:25:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:00:49 +0000</lastBuildDate>
+    <item>
+      <title>The Rise of Alternative Access in Cloud Attacks</title>
+      <link>https://www.darktrace.com/blog/attack-trends-cloud-based-cyber-attacks-and-the-rise-of-alternative-initial-access-methods</link>
+      <description>Understand the evolution of cloud-based attacks and the increasing use of alternative methods for initial access in cyber threats.</description>
+      <guid isPermaLink="false">https://www.darktrace.com/blog/attack-trends-cloud-based-cyber-attacks-and-the-rise-of-alternative-initial-access-methods</guid>
+      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Atomic Stealer: Darktrace’s Investigation of a Growing macOS Threat</title>
       <link>https://www.darktrace.com/blog/atomic-stealer-darktraces-investigation-of-a-growing-macos-threat</link>
@@ -316,12 +323,6 @@
       <link>https://www.darktrace.com/blog/ai-agents-securing-the-path-from-intent-to-action</link>
       <description>NCSC guidance highlights the need to secure agentic AI. Discover why continuous monitoring and behavioral analytics are critical to securing AI agents.</description>
       <guid isPermaLink="false">https://www.darktrace.com/blog/ai-agents-securing-the-path-from-intent-to-action</guid>
-      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agentic attacks in the wild: Inside three ARTEX investigations</title>
-      <link>https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations</link>
-      <guid isPermaLink="false">https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations</guid>
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

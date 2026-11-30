@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 05:27:03 +0000</lastBuildDate>
-    <item>
-      <title>Physical Penetration Testing: When Physical Access Became Network Access</title>
-      <link>https://www.sophos.com/en-us/blog/physical-penetration-testing-when-physical-access-became-network-access</link>
-      <description>&lt;p&gt;A Sophos physical penetration test shows how public information, badge weaknesses, workplace trust, and internal control gaps can combine into a path from the front door to the network.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/physical-penetration-testing-when-physical-access-became-network-access</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 18:02:04 +0000</lastBuildDate>
     <item>
       <title>Introducing the new Sophos NDR</title>
       <link>https://www.sophos.com/en-us/blog/introducing-sophos-ndr</link>
@@ -69,6 +62,13 @@
       <description>&lt;p&gt;Sophos’ recent roundtable “Securing the AI-Era Network” examined the forces reshaping network security. Here are four key takeaways to help you start important conversations about your organization’s security strategy.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-network-is-back-four-questions-for-the-ai-era</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Distillation, not dilution</title>
+      <link>https://www.sophos.com/en-us/blog/distillation-not-dilution</link>
+      <description>&lt;p&gt;How Sophos engineers handled oversized results in our Case Investigation Agent&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/distillation-not-dilution</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
