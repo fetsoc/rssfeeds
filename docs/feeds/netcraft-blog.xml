@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 18:00:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:14:07 +0000</lastBuildDate>
     <item>
       <title>Netcraft Named Leader in Digital Brand Protection in G2 Summer 2026 Reports</title>
       <link>https://www.netcraft.com/blog/netcraft-g2-summer-grid-report-performance-2026</link>
@@ -225,16 +225,16 @@
       <guid isPermaLink="false">https://www.netcraft.com/blog/domain-brand-monitoring</guid>
     </item>
     <item>
-      <title>November 2026 Web Server Survey | Netcraft</title>
-      <link>https://www.netcraft.com/blog/november-2026-web-server-survey</link>
-      <description>In the November 2026 survey we received responses from 1,546,204,128 sites across 333,954,536 domains and 15,859,723 web-facing computers. This ref...</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/november-2026-web-server-survey</guid>
-    </item>
-    <item>
       <title>8 Best Mobile App Protection Platforms for 2027</title>
       <link>https://www.netcraft.com/blog/best-mobile-app-protection-platforms</link>
       <description>Mobile app protection can mean fake app takedown or app shielding. Compare 8 mobile app protection platforms and find the one that fits your problem.</description>
       <guid isPermaLink="false">https://www.netcraft.com/blog/best-mobile-app-protection-platforms</guid>
+    </item>
+    <item>
+      <title>November 2026 Web Server Survey | Netcraft</title>
+      <link>https://www.netcraft.com/blog/november-2026-web-server-survey</link>
+      <description>In the November 2026 survey we received responses from 1,546,204,128 sites across 333,954,536 domains and 15,859,723 web-facing computers. This ref...</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/november-2026-web-server-survey</guid>
     </item>
     <item>
       <title>How to Choose an Online Brand Protection Service</title>

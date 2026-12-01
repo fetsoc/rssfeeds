@@ -7,13 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/lookout-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 18:00:54 +0000</lastBuildDate>
-    <item>
-      <title>LLM Security Checklist: Essential Steps for Identifying and Blocking Jailbreak Attempts</title>
-      <link>https://security.lookout.com/blog/jailbreaking</link>
-      <description>Learn how to defend your organization’s sensitive large language model (LLM) from jailbreaking attempts by following a simple five-step checklist.</description>
-      <guid isPermaLink="false">https://security.lookout.com/blog/jailbreaking</guid>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 08:14:06 +0000</lastBuildDate>
     <item>
       <title>A Security Work Stream Is Critical to IT Modernization</title>
       <link>https://security.lookout.com/blog/it-modernization</link>
@@ -155,6 +149,12 @@
       <link>https://security.lookout.com/blog/cisos-your-blind-spot-just-became-their-entry-point</link>
       <description>As CISOs, you’ve invested heavily in desktop security, built out Zero Trust architectures, and hardened your perimeter. But there’s a critical gap many are still leaving exposed: mobile devices and the human behind the screen. In a world where your workforce runs on smartphones, overlooking mobile security is no longer an option.</description>
       <guid isPermaLink="false">https://security.lookout.com/blog/cisos-your-blind-spot-just-became-their-entry-point</guid>
+    </item>
+    <item>
+      <title>CISA 2030: Defend, Harden, Prevail—And Secure the Mobile Frontier</title>
+      <link>https://security.lookout.com/blog/cisa-2030-secure-the-mobile-frontier</link>
+      <description>Mobile devices are now critical infrastructure endpoints, and protecting them must be integral to national cybersecurity strategy.</description>
+      <guid isPermaLink="false">https://security.lookout.com/blog/cisa-2030-secure-the-mobile-frontier</guid>
     </item>
     <item>
       <title>BYOD Increases Mobile Phishing Rates, and the Risks Have Never Been Higher</title>
