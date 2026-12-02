@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/darktrace-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:14:03 +0000</lastBuildDate>
-    <item>
-      <title>The Rise of Alternative Access in Cloud Attacks</title>
-      <link>https://www.darktrace.com/blog/attack-trends-cloud-based-cyber-attacks-and-the-rise-of-alternative-initial-access-methods</link>
-      <description>Understand the evolution of cloud-based attacks and the increasing use of alternative methods for initial access in cyber threats.</description>
-      <guid isPermaLink="false">https://www.darktrace.com/blog/attack-trends-cloud-based-cyber-attacks-and-the-rise-of-alternative-initial-access-methods</guid>
-      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Atomic Stealer: Darktrace’s Investigation of a Growing macOS Threat</title>
-      <link>https://www.darktrace.com/blog/atomic-stealer-darktraces-investigation-of-a-growing-macos-threat</link>
-      <description>Atomic Stealer is rapidly emerging as a significant macOS threat, using infostealing and backdoor capabilities to target Apple users worldwide. Read a real-world story on how this threat was detected.</description>
-      <guid isPermaLink="false">https://www.darktrace.com/blog/atomic-stealer-darktraces-investigation-of-a-growing-macos-threat</guid>
-      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 09:52:07 +0000</lastBuildDate>
     <item>
       <title>Darktrace Identifies APT35 in Pre-Infected State</title>
       <link>https://www.darktrace.com/blog/apt35-charming-kitten-discovered-in-a-pre-infected-environment</link>
@@ -306,6 +292,13 @@
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>ARTEX Attacks: Why Behavioral Security Matters in the AI Era</title>
+      <link>https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era</link>
+      <description>Three real ARTEX investigations reveal how AI-driven attacks hide in routine activity – and why behavioral security is key to detecting threats that look legitimate.</description>
+      <guid isPermaLink="false">https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era</guid>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Anatomy of an Insider Breach From a Contractor's Laptop</title>
       <link>https://www.darktrace.com/blog/anatomy-of-an-insider-breach-originating-from-a-contractors-laptop</link>
       <description>Hear from a guest author how Darktrace identified an insider breach from a contractor's laptop, scanned the device, and removed the malware quickly.</description>
@@ -323,6 +316,12 @@
       <link>https://www.darktrace.com/blog/ai-agents-securing-the-path-from-intent-to-action</link>
       <description>NCSC guidance highlights the need to secure agentic AI. Discover why continuous monitoring and behavioral analytics are critical to securing AI agents.</description>
       <guid isPermaLink="false">https://www.darktrace.com/blog/ai-agents-securing-the-path-from-intent-to-action</guid>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agentic attacks in the wild: Inside three ARTEX investigations</title>
+      <link>https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations</link>
+      <guid isPermaLink="false">https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations</guid>
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

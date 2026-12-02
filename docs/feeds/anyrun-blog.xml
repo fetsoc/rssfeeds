@@ -7,23 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:15:06 +0000</lastBuildDate>
-    <item>
-      <title>Formbook Targets European Manufacturing and Technology Businesses with Localized Order Lures</title>
-      <link>https://any.run/cybersecurity-blog/formbook-malware-analysis-november-2026/</link>
-      <description>&lt;p&gt;European businesses, particularly in the UK and Italy, face malware campaigns that exploit routine business correspondence. A recent Formbook (now also known as XLoader) campaign uses localized order and procurement lures to deliver an information stealer. Manufacturing and technology companies are especially exposed because employees regularly handle purchase orders, supplier documents, and payment requests. A [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/formbook-malware-analysis-november-2026/"&gt;Formbook Targets European Manufacturing and Technology Businesses with Localized Order Lures&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/formbook-malware-analysis-november-2026/</guid>
-      <pubDate>Tue, 10 Nov 2026 12:40:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>American MSSP Company on Integrating Threat Intelligence to Scale Without Sacrificing Quality</title>
-      <link>https://any.run/cybersecurity-blog/us-mssp-success-story/</link>
-      <description>&lt;p&gt;After months of using ANY.RUN Interactive Sandbox, a US-based MSSP expanded its security stack with ANY.RUN Threat Intelligence. By bringing known malicious indicators directly into its SIEM, the team could reduce manual checks and focus deeper investigations on threats that required behavioral analysis. This helped the growing MSSP increase operational capacity without compromising service quality. [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/us-mssp-success-story/"&gt;American MSSP Company on Integrating Threat Intelligence to Scale Without Sacrificing Quality&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/us-mssp-success-story/</guid>
-      <pubDate>Wed, 11 Nov 2026 09:43:16 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 09:53:25 +0000</lastBuildDate>
     <item>
       <title>Threat Intelligence for NIS2 Compliance: Is Your Security Stack Giving You the Full Picture?</title>
       <link>https://any.run/cybersecurity-blog/threat-intelligence-nis2-compliance/</link>
@@ -87,6 +71,22 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/dora-for-soc-teams/"&gt;DORA for SOC Teams: 10 Requirements That Turn into Actual Security Work&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/dora-for-soc-teams/</guid>
       <pubDate>Wed, 25 Nov 2026 09:18:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Major Cyber Attacks in November 2026:  5 Threats That Put US Businesses at Financial and Operational Risk</title>
+      <link>https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/</link>
+      <description>&lt;p&gt;In November 2026, cybercriminals continued to exploit trusted business processes, legitimate software, and familiar online services to gain access to US organizations. From freight verification portals and fake browser updates to phishing kits and concealed malware, these threats expose detection gaps that can lead to financial losses, data theft, and operational disruption. ANY.RUN researchers identified [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/"&gt;Major Cyber Attacks in November 2026:  5 Threats That Put US Businesses at Financial and Operational Risk&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:39:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates</title>
+      <link>https://any.run/cybersecurity-blog/release-notes-november-2026/</link>
+      <description>&lt;p&gt;Every security investigation generates valuable insights. But when analysts work across different shifts, incidents, and customer environments, how much of that knowledge actually benefits the entire team? November marks a major milestone with the launch of ANY.RUN Multi-Tenant Teamspace, enabling SOCs and MSSPs to transform individual investigations into collective knowledge, reduce repeated work, and organize [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/release-notes-november-2026/"&gt;Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/release-notes-november-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:59:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

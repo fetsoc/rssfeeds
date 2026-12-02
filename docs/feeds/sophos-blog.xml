@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:15:09 +0000</lastBuildDate>
-    <item>
-      <title>Introducing the new Sophos NDR</title>
-      <link>https://www.sophos.com/en-us/blog/introducing-sophos-ndr</link>
-      <description>&lt;p&gt;Sophos NDR brings behavioral detection and active prevention together to identify known and unknown threats across the AI-era network.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/introducing-sophos-ndr</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Empowering Employees to Make a Difference: The Digital Café</title>
-      <link>https://www.sophos.com/en-us/blog/digital-cafe</link>
-      <description>&lt;p&gt;The Digital Café helps people in the Nauheim community build confidence with technology, stay independent and remain connected with friends and family. Supported by Sophos’ 40 hours of paid volunteering leave, the initiative has grown into a team of volunteers making a meaningful difference through digital inclusion.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/digital-cafe</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 09:53:27 +0000</lastBuildDate>
     <item>
       <title>No Straight Lines: The value of a different career journey</title>
       <link>https://www.sophos.com/en-us/blog/no-straight-lines-rebecca-taylor</link>
@@ -69,6 +55,20 @@
       <description>&lt;p&gt;How Sophos engineers handled oversized results in our Case Investigation Agent&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/distillation-not-dilution</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Malware in, verdict out: Sophos at AVAR 2026</title>
+      <link>https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</link>
+      <description>&lt;p&gt;Sophos X-Ops to present an AI-driven malware triage tool at the AVAR conference&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State of Ransomware in Enterprise 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</link>
+      <description>&lt;p&gt;Insights from 1,097 IT and cybersecurity leaders at enterprise organizations (1,001–5,000 employees) across 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

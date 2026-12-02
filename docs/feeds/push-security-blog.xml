@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/push-security-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:14:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:53:02 +0000</lastBuildDate>
     <item>
       <title>How Computer-Using Agents can be leveraged in cyber attacks</title>
       <link>https://pushsecurity.com/blog/considering-the-impact-of-computer-using-agents</link>
@@ -91,13 +91,6 @@
       <description>What security teams need to know about the browser-based attack techniques that are the leading cause of breaches.</description>
       <guid isPermaLink="false">https://pushsecurity.com/blog/6-browser-based-attacks-every-security-team-should-be-prepared-for</guid>
       <pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Push stopped a high risk LinkedIn spear-phishing attack</title>
-      <link>https://pushsecurity.com/blog/how-push-stopped-a-high-risk-linkedin-spear-phishing-attack</link>
-      <description>How Push saved a company exec from a sophisticated Attacker-in-the-Middle phishing attack delivered via a LinkedIn direct message.</description>
-      <guid isPermaLink="false">https://pushsecurity.com/blog/how-push-stopped-a-high-risk-linkedin-spear-phishing-attack</guid>
-      <pubDate>Mon, 08 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How cyber breaches are driving tighter MFA requirements</title>
@@ -357,6 +350,13 @@
       <description>Tech support scams made up almost half of the attacks our team investigated in November. Here's why security controls miss them, and what you can do about it.</description>
       <guid isPermaLink="false">https://pushsecurity.com/blog/analyzing-tech-support-scams</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to scale mature AI adoption across your organisation</title>
+      <link>https://pushsecurity.com/blog/ai-native-from-zero-to-hero-how-to-drive-company-wide-ai-adoption-beyond-product-and-engineering</link>
+      <description>Rolling out AI meaningfully across your organisation doesn't have to be hard.</description>
+      <guid isPermaLink="false">https://pushsecurity.com/blog/ai-native-from-zero-to-hero-how-to-drive-company-wide-ai-adoption-beyond-product-and-engineering</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
