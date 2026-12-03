@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:52:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:13:48 +0000</lastBuildDate>
     <item>
       <title>Credential Theft Is Inevitable – How Zero Trust Access Prevents Breaches</title>
       <link>https://www.sonicwall.com/blog/stolen-credentials-don-t-have-to-mean-a-breach</link>
@@ -106,11 +106,6 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-security-secure-from-day-one</guid>
     </item>
     <item>
-      <title>Easy, Fast, and Foundational: Vulnerability Management Without the Guesswork</title>
-      <link>https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</link>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</guid>
-    </item>
-    <item>
       <title>Zammad Unauthenticated Session Leak to RCE - CVE-2026-102489</title>
       <link>https://www.sonicwall.com/blog/zammad-unauthenticated-websocket-session-leak-to-remote-code-execution</link>
       <description>Critical CVSS 9.8 Zammad flaw leaks session cookies to unauthenticated attackers, enabling admin takeover and RCE. SonicWall IPS signatures available.</description>
@@ -139,6 +134,11 @@
       <link>https://www.sonicwall.com/blog/sonicwall-named-overall-winner-in-network-security-for-crn-s-2026-products-of-the-year</link>
       <description>SonicWall was named a winner by CRN for Network Security, Revenue &amp; Profit Potential and Customer Need.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicwall-named-overall-winner-in-network-security-for-crn-s-2026-products-of-the-year</guid>
+    </item>
+    <item>
+      <title>Easy, Fast, and Foundational: Vulnerability Management Without the Guesswork</title>
+      <link>https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</link>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>

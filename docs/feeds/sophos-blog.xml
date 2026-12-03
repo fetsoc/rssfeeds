@@ -7,41 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:53:27 +0000</lastBuildDate>
-    <item>
-      <title>No Straight Lines: The value of a different career journey</title>
-      <link>https://www.sophos.com/en-us/blog/no-straight-lines-rebecca-taylor</link>
-      <description>&lt;p&gt;There’s no single path to a successful career. Career changes, breaks and experience in different industries can build valuable qualities such as resilience, curiosity and perspective. By creating supportive communities, offering encouragement and recognising transferable skills, we can help people see their potential and build confidence. Embracing different career journeys ultimately brings new perspectives to technology and helps create stronger, more inclusive teams.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/no-straight-lines-rebecca-taylor</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)</title>
-      <link>https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell</link>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sophos named a Leader in the IDC MarketScape for Worldwide Modern Endpoint Security for Midsize Businesses 2026</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-a-leader-in-the-idc-marketscape-for-worldwide-modern-endpoint-security-for-midsize-businesses-2026</link>
-      <description>&lt;p&gt;Sophos Endpoint delivers strong, protection-first endpoint security that helps midsized organizations stop threats while reducing the burden on security teams.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-a-leader-in-the-idc-marketscape-for-worldwide-modern-endpoint-security-for-midsize-businesses-2026</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making time to make a difference</title>
-      <link>https://www.sophos.com/en-us/blog/wiesbaden-volunteering</link>
-      <description>&lt;p&gt;At Sophos, making an impact goes beyond the work we do every day. Through up to 40 hours of annual volunteering leave, employees have dedicated time to support their communities, build stronger connections with colleagues and contribute to something bigger.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/wiesbaden-volunteering</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cooking with purpose: Giving our time to support families</title>
-      <link>https://www.sophos.com/en-us/blog/anz-volunteering</link>
-      <description>&lt;p&gt;Sophos employees in Australia put their time and teamwork into action by volunteering with Ronald McDonald House to prepare comforting meals for families facing incredibly difficult circumstances. It’s a great example of how Sophos’s 40 hours of annual volunteering leave enables employees to make a meaningful difference in their communities.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/anz-volunteering</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 14:14:57 +0000</lastBuildDate>
     <item>
       <title>The network is back: Four questions for the AI era</title>
       <link>https://www.sophos.com/en-us/blog/the-network-is-back-four-questions-for-the-ai-era</link>
@@ -69,6 +35,41 @@
       <description>&lt;p&gt;Insights from 1,097 IT and cybersecurity leaders at enterprise organizations (1,001–5,000 employees) across 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
+      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Access granted: Backstage at an ARTEX financial campaign</title>
+      <link>https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</link>
+      <description>&lt;p&gt;Agentic offensive framework used to compromise more than 100 targeted organizations within approximately one month&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Access Used Against You: How to Stop Identity-Based Attacks</title>
+      <link>https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</link>
+      <description>&lt;p&gt;Attackers no longer need to break in when they can log in. A stolen username and password, a hijacked session or a compromised admin account gives them the access of a legitimate user, and from there ransomware, data theft and fraud are far easier to carry out. This is why identity has become the new attack vector. Many of the most common cyber attacks now begin with a compromised identity rather than a software exploit. Security teams that focus only on the network edge and on malware detection can miss the moment an attacker walks through the front door with valid credentials. This article follows a single stolen login through an attack, shows why so many attack types share that starting point, and sets out how to protect, monitor and defend identities.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
+      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
+      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State of Ransomware in Healthcare 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
+      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:53:25 +0000</lastBuildDate>
-    <item>
-      <title>Two Config Files, Two Release Tracks, and One Very Bad Commit</title>
-      <link>https://trustedsec.com/blog/two-config-files-two-release-tracks-and-one-very-bad-commit</link>
-      <description>&amp;lt;p&amp;gt;Some of the best infrastructure improvements start with one bad afternoon. In the final part of this blog series, we walk through the configuration, release engineering, and pre-commit guardrails that came out of it.&amp;lt;/p&amp;gt;</description>
-      <guid isPermaLink="false">https://trustedsec.com/blog/two-config-files-two-release-tracks-and-one-very-bad-commit</guid>
-      <pubDate>Thu, 15 Oct 2026 04:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 14:14:54 +0000</lastBuildDate>
     <item>
       <title>Handling Pre-Contract FCI and CUI</title>
       <link>https://trustedsec.com/blog/handing-pre-contract-fci-and-cui</link>
@@ -77,6 +70,13 @@
       <description>&amp;lt;p&amp;gt;Any red teamers having issues validating your SPN in Active Directory? In this blog, we walk through a method of server SPN target name validation, working around Kerberos to authenticate the ticket encryption key.&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/spn-validation</guid>
       <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Top 10 Blogs of 2026</title>
+      <link>https://trustedsec.com/blog/top-10-blogs-of-2026</link>
+      <description>&amp;lt;p&amp;gt;We are wrapping up 2026, The Security Blog version. See what topped the charts this year and catch up on what you may have missed!&amp;lt;/p&amp;gt;</description>
+      <guid isPermaLink="false">https://trustedsec.com/blog/top-10-blogs-of-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

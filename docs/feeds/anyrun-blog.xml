@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:53:25 +0000</lastBuildDate>
-    <item>
-      <title>Threat Intelligence for NIS2 Compliance: Is Your Security Stack Giving You the Full Picture?</title>
-      <link>https://any.run/cybersecurity-blog/threat-intelligence-nis2-compliance/</link>
-      <description>&lt;p&gt;Investing heavily in cybersecurity is a positive trend observed across the EU. Companies implement SIEM, EDR, threat intelligence and dedicated SOC teams. Everything seems to be in place, the budgets have been spent. But what does it take for security leaders to conclude that these investments are well-spent and keep their organization protected? With the [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/threat-intelligence-nis2-compliance/"&gt;Threat Intelligence for NIS2 Compliance: Is Your Security Stack Giving You the Full Picture?&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/threat-intelligence-nis2-compliance/</guid>
-      <pubDate>Thu, 12 Nov 2026 10:19:35 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 14:14:54 +0000</lastBuildDate>
     <item>
       <title>ANY.RUN &amp; KnowBe4 PhishER: Accelerate Phishing Triage with Behavioral Analysis</title>
       <link>https://any.run/cybersecurity-blog/knowbe4-phisher-integration/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/release-notes-november-2026/"&gt;Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/release-notes-november-2026/</guid>
       <pubDate>Wed, 02 Dec 2026 08:59:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Where Industry Meets Academia: Sharing Our Expertise to Empower Future Defenders</title>
+      <link>https://any.run/cybersecurity-blog/industry-expertise-meets-academia/</link>
+      <description>&lt;p&gt;Advancing cybersecurity is as much about developing expertise as it is about developing technology. Sharing practical industry knowledge with future professionals is how ANY.RUN contributes to both. On November 26, ANY.RUN CTO Dmitry Marinov delivered a guest lecture at Universidad Rey Juan Carlos in Madrid, Spain, titled “What Does It Take to Investigate? SOC Workflows, [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/industry-expertise-meets-academia/"&gt;Where Industry Meets Academia: Sharing Our Expertise to Empower Future Defenders&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/industry-expertise-meets-academia/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:04:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
