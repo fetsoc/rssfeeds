@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:25:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:09:51 +0000</lastBuildDate>
     <item>
       <title>User Clicks Lead to Breaches – How Zero Trust Stops Execution-Based Attacks</title>
       <link>https://www.sonicwall.com/blog/a-click-shouldn-t-lead-to-a-breach</link>
@@ -71,11 +71,6 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/microsoft-security-bulletin-coverage-for-november-2026</guid>
     </item>
     <item>
-      <title>MSS Dashboard Is Now Available in SonicWall Unified Management</title>
-      <link>https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</link>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</guid>
-    </item>
-    <item>
       <title>SonicWall Earns Top Honors Across the ASCII Event Series</title>
       <link>https://www.sonicwall.com/blog/partners-have-spoken-sonicwall-earns-top-honors-across-the-ascii-event-series</link>
       <description>Partner recognition at six ASCII events and a fourth-place finish at the ASCII Cup confirm our commitment to the channel.</description>
@@ -124,15 +119,20 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicwall-named-overall-winner-in-network-security-for-crn-s-2026-products-of-the-year</guid>
     </item>
     <item>
+      <title>Rejetto HFS Pre-Auth Session Forgery to RCE - CVE-2026-61500</title>
+      <link>https://www.sonicwall.com/blog/rejetto-http-file-server-hfs-unauthenticated-session-forgery-to-remote-code-execution</link>
+      <description>Critical CVSS 9.8 Rejetto HFS flaw lets unauthenticated attackers forge admin session cookies and achieve RCE. SonicWall IPS signature available.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/rejetto-http-file-server-hfs-unauthenticated-session-forgery-to-remote-code-execution</guid>
+    </item>
+    <item>
       <title>Easy, Fast, and Foundational: Vulnerability Management Without the Guesswork</title>
       <link>https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</link>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/easy-fast-and-foundational-vulnerability-management-without-the-guesswork</guid>
     </item>
     <item>
-      <title>Rejetto HFS Pre-Auth Session Forgery to RCE - CVE-2026-61500</title>
-      <link>https://www.sonicwall.com/blog/rejetto-http-file-server-hfs-unauthenticated-session-forgery-to-remote-code-execution</link>
-      <description>Critical CVSS 9.8 Rejetto HFS flaw lets unauthenticated attackers forge admin session cookies and achieve RCE. SonicWall IPS signature available.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/rejetto-http-file-server-hfs-unauthenticated-session-forgery-to-remote-code-execution</guid>
+      <title>MSS Dashboard Is Now Available in SonicWall Unified Management</title>
+      <link>https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</link>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
