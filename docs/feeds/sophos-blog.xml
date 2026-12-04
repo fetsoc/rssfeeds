@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:14:57 +0000</lastBuildDate>
-    <item>
-      <title>The network is back: Four questions for the AI era</title>
-      <link>https://www.sophos.com/en-us/blog/the-network-is-back-four-questions-for-the-ai-era</link>
-      <description>&lt;p&gt;Sophos’ recent roundtable “Securing the AI-Era Network” examined the forces reshaping network security. Here are four key takeaways to help you start important conversations about your organization’s security strategy.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-network-is-back-four-questions-for-the-ai-era</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Distillation, not dilution</title>
-      <link>https://www.sophos.com/en-us/blog/distillation-not-dilution</link>
-      <description>&lt;p&gt;How Sophos engineers handled oversized results in our Case Investigation Agent&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/distillation-not-dilution</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 09:26:59 +0000</lastBuildDate>
     <item>
       <title>Malware in, verdict out: Sophos at AVAR 2026</title>
       <link>https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</link>
@@ -37,13 +23,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
-      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Access granted: Backstage at an ARTEX financial campaign</title>
       <link>https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</link>
       <description>&lt;p&gt;Agentic offensive framework used to compromise more than 100 targeted organizations within approximately one month&lt;/p&gt;</description>
@@ -56,6 +35,27 @@
       <description>&lt;p&gt;Attackers no longer need to break in when they can log in. A stolen username and password, a hijacked session or a compromised admin account gives them the access of a legitimate user, and from there ransomware, data theft and fraud are far easier to carry out. This is why identity has become the new attack vector. Many of the most common cyber attacks now begin with a compromised identity rather than a software exploit. Security teams that focus only on the network edge and on malware detection can miss the moment an attacker walks through the front door with valid credentials. This article follows a single stolen login through an attack, shows why so many attack types share that starting point, and sets out how to protect, monitor and defend identities.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
+      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</link>
+      <description>&lt;p&gt;Sophos placed as a Visionary in its first appearance in the Magic Quadrant for Email Security.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI and cryptography: What we know, what we don't, and what to do next</title>
+      <link>https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</link>
+      <description>&lt;p&gt;What government statements tell us, what remains unknown, and what organizations can do now&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>

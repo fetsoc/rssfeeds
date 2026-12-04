@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/darktrace-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:13:48 +0000</lastBuildDate>
-    <item>
-      <title>Darktrace Identifies APT35 in Pre-Infected State</title>
-      <link>https://www.darktrace.com/blog/apt35-charming-kitten-discovered-in-a-pre-infected-environment</link>
-      <description>Learn how Darktrace identified APT35 (Charming Kitten) in a pre-infected environment. Gain insights into the detection and mitigation of this threat.</description>
-      <guid isPermaLink="false">https://www.darktrace.com/blog/apt35-charming-kitten-discovered-in-a-pre-infected-environment</guid>
-      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 09:25:48 +0000</lastBuildDate>
     <item>
       <title>AppleScript Abuse: Unpacking a macOS Phishing Campaign</title>
       <link>https://www.darktrace.com/blog/applescript-abuse-unpacking-a-macos-phishing-campaign</link>
@@ -282,6 +275,13 @@
       <title>Beyond the Fridge: Exposed Industrial Control Systems</title>
       <link>https://www.darktrace.com/blog/beyond-the-fridge-exposed-industrial-control-systems</link>
       <guid isPermaLink="false">https://www.darktrace.com/blog/beyond-the-fridge-exposed-industrial-control-systems</guid>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beyond the AI Kill Switch: Precise Containment for AI Agents</title>
+      <link>https://www.darktrace.com/blog/beyond-the-ai-kill-switch-precise-containment-for-ai-agents</link>
+      <description>When AI agents behave unexpectedly, shutting them down can disrupt business workflows. Learn how behavioral security enables precise containment of risky agent activity while preserving legitimate operations.</description>
+      <guid isPermaLink="false">https://www.darktrace.com/blog/beyond-the-ai-kill-switch-precise-containment-for-ai-agents</guid>
       <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
