@@ -7,7 +7,21 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/cyberproof-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 27 Nov 2026 01:22:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:59:12 +0000</lastBuildDate>
+    <item>
+      <title>Does Your Cyber Security Strategy Include a Perimeter Defense?</title>
+      <link>https://www.cyberproof.com/blog/does-your-cyber-security-strategy-include-a-perimeter-defense/</link>
+      <description>Establishing a perimeter defense is especially important when it comes to areas where sensitive data - a high-value resource - is stored.</description>
+      <guid isPermaLink="false">https://www.cyberproof.com/blog/does-your-cyber-security-strategy-include-a-perimeter-defense/</guid>
+      <pubDate>Wed, 29 Jul 2020 10:10:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Our 5 Key Takeaways from Forrester’s MSSP Wave™ Report</title>
+      <link>https://www.cyberproof.com/blog/our-5-key-takeaways-from-forresters-mssp-wave-report/</link>
+      <description>In this blog we provide our key takeaways from Forrester's latest managed security services providers (MSSP) Wave™ report.</description>
+      <guid isPermaLink="false">https://www.cyberproof.com/blog/our-5-key-takeaways-from-forresters-mssp-wave-report/</guid>
+      <pubDate>Wed, 12 Aug 2020 03:28:35 +0000</pubDate>
+    </item>
     <item>
       <title>How Retailers Can Ensure Consumer Data Protection This Holiday Season</title>
       <link>https://www.cyberproof.com/blog/how-retailers-can-ensure-consumer-data-protection-this-holiday-season/</link>
@@ -30,13 +44,6 @@
       <pubDate>Wed, 03 Feb 2021 03:04:47 +0000</pubDate>
     </item>
     <item>
-      <title>Leveraging Microsoft Sentinel SIEM to Identify Customer-Specific IOCs</title>
-      <link>https://www.cyberproof.com/blog/leveraging-microsoft-sentinel-siem-to-identify-customer-specific-iocs/</link>
-      <description>CyberProof uses Microsoft Sentinel SIEM to pinpoint customer-specific IOCs. Discover how this powerful tool helps prevent potential cyber threats.</description>
-      <guid isPermaLink="false">https://www.cyberproof.com/blog/leveraging-microsoft-sentinel-siem-to-identify-customer-specific-iocs/</guid>
-      <pubDate>Mon, 15 Feb 2021 03:19:27 +0000</pubDate>
-    </item>
-    <item>
       <title>Wargames – Reducing Cyber Risk with Cyber Attack Simulations</title>
       <link>https://www.cyberproof.com/blog/wargames-reducing-cyber-risk-with-cyber-attack-simulations/</link>
       <description>In this blog, read about how wargaming can refine the collaboration capabilities and cyber resilience within your security team</description>
@@ -56,13 +63,6 @@
       <description>Threat actors utilize a variety of tactics to gain access to target networks – using the endpoints as entry points to reach organization’s “crown jewels.”</description>
       <guid isPermaLink="false">https://www.cyberproof.com/blog/5-tips-to-leverage-your-edr-investment/</guid>
       <pubDate>Wed, 01 Sep 2021 03:49:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to Develop a Converged IT/OT SOC</title>
-      <link>https://www.cyberproof.com/blog/how-to-develop-a-converged-it-ot-soc/</link>
-      <description>To remain competitive, organizations relying on OT ecosystems must adopt new technologies – integrating innovations with legacy systems.</description>
-      <guid isPermaLink="false">https://www.cyberproof.com/blog/how-to-develop-a-converged-it-ot-soc/</guid>
-      <pubDate>Wed, 15 Sep 2021 00:58:07 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft Exchange’s Basic Authentication – Know Your Weaknesses</title>
