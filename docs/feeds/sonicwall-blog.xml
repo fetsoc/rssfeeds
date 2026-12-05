@@ -7,19 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 20:09:51 +0000</lastBuildDate>
-    <item>
-      <title>User Clicks Lead to Breaches – How Zero Trust Stops Execution-Based Attacks</title>
-      <link>https://www.sonicwall.com/blog/a-click-shouldn-t-lead-to-a-breach</link>
-      <description>Phishing links and malicious files remain a leading cause of ransomware. Learn how Zero Trust access helps prevent user-initiated attacks from becoming breaches.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/a-click-shouldn-t-lead-to-a-breach</guid>
-    </item>
-    <item>
-      <title>PHP2Shell PHP Pre-Auth RCE - CVE-2026-109618, CVE-2026-109619</title>
-      <link>https://www.sonicwall.com/blog/php2shell-rce-is-proven-on-php-8-5-11</link>
-      <description>Critical CVSS 9.2 memory-safety flaws in PHP core (PHP2Shell) let unauthenticated attackers execute code over HTTP. SonicWall IPS signatures available.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/php2shell-rce-is-proven-on-php-8-5-11</guid>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 05:27:46 +0000</lastBuildDate>
     <item>
       <title>Plex2Shell: Plex Media Server SSRF to RCE - CVE-2026-96652</title>
       <link>https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</link>
@@ -133,6 +121,12 @@
       <title>MSS Dashboard Is Now Available in SonicWall Unified Management</title>
       <link>https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</link>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/mss-dashboard-is-now-available-in-sonicwall-unified-management</guid>
+    </item>
+    <item>
+      <title>Secure by Design to Secure by Default: One Year In</title>
+      <link>https://www.sonicwall.com/blog/security-is-a-promise-not-a-feature-from-secure-by-design-to-secure-by-default</link>
+      <description>A leadership view on a year of Secure by Design progress at SonicWall, and why Secure by Default is the higher bar for customers and partners.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/security-is-a-promise-not-a-feature-from-secure-by-design-to-secure-by-default</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
@@ -264,6 +258,13 @@
       <description>SonicWall Cloud Secure Edge expands Point of Presence (PoPs) bringing faster, local Zero Trust enforcement.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicwall-cloud-secure-edge-expands-global-network-with-three-new-points-of-presence</guid>
       <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quantum-Safe Encryption: How SonicWall Prepares Your Network</title>
+      <link>https://www.sonicwall.com/blog/quantum-safe-encryption-how-sonicwall-is-preparing-your-network</link>
+      <description>Learn what quantum-safe encryption is, why NIST and CNSA 2.0 deadlines matter, and how SonicWall is adding post-quantum cryptography to VPN and remote access.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/quantum-safe-encryption-how-sonicwall-is-preparing-your-network</guid>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How SonicWall CSE Extends Capture ATP to Remote Users</title>
