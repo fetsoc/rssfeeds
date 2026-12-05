@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:41:11 +0000</lastBuildDate>
     <item>
       <title>Malware in, verdict out: Sophos at AVAR 2026</title>
       <link>https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</link>
@@ -21,6 +21,13 @@
       <description>&lt;p&gt;Insights from 1,097 IT and cybersecurity leaders at enterprise organizations (1,001–5,000 employees) across 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
+      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Access granted: Backstage at an ARTEX financial campaign</title>
@@ -37,11 +44,18 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
-      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
+      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
+      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State of Ransomware in Healthcare 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
+      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security</title>
@@ -55,20 +69,6 @@
       <link>https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</link>
       <description>&lt;p&gt;What government statements tell us, what remains unknown, and what organizations can do now&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
-      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
-      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The State of Ransomware in Healthcare 2026</title>
-      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
-      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
