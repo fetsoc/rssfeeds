@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 23:41:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:04:42 +0000</lastBuildDate>
     <item>
       <title>Reproducing the PHP2Shell Vulnerability and Detection Using AhnLab EDR/XDR</title>
       <link>https://asec.ahnlab.com/en/95956/</link>
@@ -205,17 +205,17 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What Are the Two Backdoors Hidden in the Stock Trading Program?</title>
-      <link>https://asec.ahnlab.com/en/96898/</link>
-      <description>Private HTS platforms used for stock trading are being exploited as paths for malware distribution. From July 2026 through September, AhnLab identified cases of backdoor malware distribution via private HTS platforms named “IHC Investment” and “Value Up.” These two pieces of malware can perform various malicious behaviors—such as collecting system information, transferring files, and executing [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96898/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Ransom &amp; Dark Web Issues Week 1, December 2026</title>
       <link>https://asec.ahnlab.com/en/96891/</link>
       <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 1, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Claims Ransomware Attack on a South Korean Game Developer VPN Administrator Access to Three South Korean Manufacturing and Financial Firms Offered for Sale [1] [2] [3] Three Emerging Extortion and Ransomware Groups Claim Victims Worldwide [1] [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96891/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Are the Two Backdoors Hidden in the Stock Trading Program?</title>
+      <link>https://asec.ahnlab.com/en/96898/</link>
+      <description>Private HTS platforms used for stock trading are being exploited as paths for malware distribution. From July 2026 through September, AhnLab identified cases of backdoor malware distribution via private HTS platforms named “IHC Investment” and “Value Up.” These two pieces of malware can perform various malicious behaviors—such as collecting system information, transferring files, and executing [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96898/</guid>
       <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>

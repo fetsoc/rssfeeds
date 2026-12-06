@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 23:40:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:03:32 +0000</lastBuildDate>
     <item>
       <title>Plex2Shell: Plex Media Server SSRF to RCE - CVE-2026-96652</title>
       <link>https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</link>
