@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 05:04:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:58:37 +0000</lastBuildDate>
     <item>
       <title>Malware in, verdict out: Sophos at AVAR 2026</title>
       <link>https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</link>
