@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 05:30:05 +0000</lastBuildDate>
-    <item>
-      <title>Reproducing the PHP2Shell Vulnerability and Detection Using AhnLab EDR/XDR</title>
-      <link>https://asec.ahnlab.com/en/95956/</link>
-      <description>On October 22, 2026, the PHP Security Team announced in an advisory that it would release security updates addressing the vulnerabilities CVE-2026-109618 and CVE-2026-109619. Although the causes of the two vulnerabilities differ, they are both remote code execution vulnerabilities that allow an unauthenticated threat actor to execute arbitrary code remotely. AhnLab SEcurity intelligence Center (ASEC) [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/95956/</guid>
-      <pubDate>Wed, 21 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 18:01:24 +0000</lastBuildDate>
     <item>
       <title>Analysis of the GitHub “php2shell” Repository: Public PoCs and Defense Tools That Spread Immediately After the Disclosure of the PHP Vulnerability</title>
       <link>https://asec.ahnlab.com/en/95944/</link>
@@ -217,6 +210,13 @@
       <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 1, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Claims Ransomware Attack on a South Korean Game Developer VPN Administrator Access to Three South Korean Manufacturing and Financial Firms Offered for Sale [1] [2] [3] Three Emerging Extortion and Ransomware Groups Claim Victims Worldwide [1] [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96891/</guid>
       <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analysis of the nginx2root Vulnerability and Attack Traces</title>
+      <link>https://asec.ahnlab.com/en/96989/</link>
+      <description>Overview Nginx2root, disclosed on November 18, 2026, is a set of RCE vulnerabilities discovered in nginx.&amp;#160; A threat actor can exploit these vulnerabilities to execute code within an Nginx worker process. According to research by Xint, combining this worker-level code execution with a separate Linux kernel SCTP vulnerability can grant the threat actor root privileges [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96989/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

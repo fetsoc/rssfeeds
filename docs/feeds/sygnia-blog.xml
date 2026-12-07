@@ -7,23 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sygnia-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 05:30:06 +0000</lastBuildDate>
-    <item>
-      <title>Sygnia Unveils Security Operations Center Hubs and Expands AI-Powered Cybersecurity Capabilities To Challenge Threat Attack Rise</title>
-      <link>https://www.sygnia.co/press-release/sygnia-expands-global-mdr-operations-austin-singapore-soc-hubs/</link>
-      <description>&lt;p&gt;Sygnia’s next phase of global growth focuses on AI-driven innovation across MDR, incident response, and proactive security services.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.sygnia.co/press-release/sygnia-expands-global-mdr-operations-austin-singapore-soc-hubs/"&gt;Sygnia Unveils Security Operations Center Hubs and Expands AI-Powered Cybersecurity Capabilities To Challenge Threat Attack Rise&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sygnia.co/press-release/sygnia-expands-global-mdr-operations-austin-singapore-soc-hubs/</guid>
-      <pubDate>Sun, 11 Oct 2026 06:33:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI Webinar Series Recordings</title>
-      <link>https://www.sygnia.co/webinars/ai-webinar-series-recordings/</link>
-      <description>&lt;p&gt;Join Sygnia experts for a two-part webinar series examining how AI-related threats are becoming an operational reality for many organizations and the practical approaches security teams should take to protect their business from them. &lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.sygnia.co/webinars/ai-webinar-series-recordings/"&gt;AI Webinar Series Recordings&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sygnia.co/webinars/ai-webinar-series-recordings/</guid>
-      <pubDate>Wed, 21 Oct 2026 11:53:21 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 18:01:25 +0000</lastBuildDate>
     <item>
       <title>php2shell: Two Critical PHP Vulnerabilities Expose Web Servers to Remote Code Execution</title>
       <link>https://www.sygnia.co/threat-reports-and-advisories/php2shell-two-critical-php-vulnerabilities-expose-web-servers-to-remote-code-execution/</link>
@@ -78,7 +62,23 @@
       <description>&lt;p&gt;See how advanced detection engineering and frontline incident response intelligence enable Sygnia MDR to uncover cloud threats that traditional security tools miss.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.sygnia.co/webinars/detecting-modern-cloud-attacks-why-traditional-detection-falls-short/"&gt;Detecting Modern Cloud Attacks: Why Traditional Detection Falls Short&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sygnia.co/webinars/detecting-modern-cloud-attacks-why-traditional-detection-falls-short/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:20:01 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 10:42:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Security Across the Enterprise: How to Keep Pace With AI-Enabled Threats</title>
+      <link>https://www.sygnia.co/blog/ai-security-across-the-enterprise-how-to-keep-pace-with-ai-enabled-threats/</link>
+      <description>&lt;p&gt;Discover how AI is reshaping cyber threats and introducing new enterprise risks. Explore practical steps to secure AI tools and agents, strengthen defenses, and maintain control as AI adoption accelerates.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.sygnia.co/blog/ai-security-across-the-enterprise-how-to-keep-pace-with-ai-enabled-threats/"&gt;AI Security Across the Enterprise: How to Keep Pace With AI-Enabled Threats&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sygnia.co/blog/ai-security-across-the-enterprise-how-to-keep-pace-with-ai-enabled-threats/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:07:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Detecting Silent Ransom Group: Warning Signs Law Firms Should Monitor</title>
+      <link>https://www.sygnia.co/blog/detecting-silent-ransom-group-warning-signs-law-firms-should-monitor/</link>
+      <description>&lt;p&gt;Can your firm detect a Silent Ransom Group attack before sensitive client data is stolen? Explore the warning signs across remote-access sessions, document repositories, and data transfers, and learn how to connect suspicious activity before it's too late.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.sygnia.co/blog/detecting-silent-ransom-group-warning-signs-law-firms-should-monitor/"&gt;Detecting Silent Ransom Group: Warning Signs Law Firms Should Monitor&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sygnia.co/blog/detecting-silent-ransom-group-warning-signs-law-firms-should-monitor/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:37:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
