@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 17:59:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:02:04 +0000</lastBuildDate>
     <item>
       <title>Plex2Shell: Plex Media Server SSRF to RCE - CVE-2026-96652</title>
       <link>https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</link>
@@ -65,18 +65,6 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/partners-have-spoken-sonicwall-earns-top-honors-across-the-ascii-event-series</guid>
     </item>
     <item>
-      <title>SonicOS 8.2.3 SD-WAN, BGP and OSPF Routing Features</title>
-      <link>https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</link>
-      <description>SonicOS 8.2.3 adds Hybrid SD-WAN, OSPF graceful restart, BGP ECMP, OAuth 2.0 alert email and a custom captive portal for Gen 8 firewalls.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</guid>
-    </item>
-    <item>
-      <title>SonicOS 8.2.3 Security: Secure Defaults and SaaS and AI Policy</title>
-      <link>https://www.sonicwall.com/blog/sonicos-8-2-3-security-secure-from-day-one</link>
-      <description>SonicOS 8.2.3 adds six secure defaults, SaaS and AI application objects, Security Insights and a protected firewall with encrypted backups.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-security-secure-from-day-one</guid>
-    </item>
-    <item>
       <title>Zammad Unauthenticated Session Leak to RCE - CVE-2026-102489</title>
       <link>https://www.sonicwall.com/blog/zammad-unauthenticated-websocket-session-leak-to-remote-code-execution</link>
       <description>Critical CVSS 9.8 Zammad flaw leaks session cookies to unauthenticated attackers, enabling admin takeover and RCE. SonicWall IPS signatures available.</description>
@@ -127,6 +115,18 @@
       <link>https://www.sonicwall.com/blog/security-is-a-promise-not-a-feature-from-secure-by-design-to-secure-by-default</link>
       <description>A leadership view on a year of Secure by Design progress at SonicWall, and why Secure by Default is the higher bar for customers and partners.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/security-is-a-promise-not-a-feature-from-secure-by-design-to-secure-by-default</guid>
+    </item>
+    <item>
+      <title>SonicOS 8.2.3 Security: Secure Defaults and SaaS and AI Policy</title>
+      <link>https://www.sonicwall.com/blog/sonicos-8-2-3-security-secure-from-day-one</link>
+      <description>SonicOS 8.2.3 adds six secure defaults, SaaS and AI application objects, Security Insights and a protected firewall with encrypted backups.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-security-secure-from-day-one</guid>
+    </item>
+    <item>
+      <title>SonicOS 8.2.3 SD-WAN, BGP and OSPF Routing Features</title>
+      <link>https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</link>
+      <description>SonicOS 8.2.3 adds Hybrid SD-WAN, OSPF graceful restart, BGP ECMP, OAuth 2.0 alert email and a custom captive portal for Gen 8 firewalls.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
