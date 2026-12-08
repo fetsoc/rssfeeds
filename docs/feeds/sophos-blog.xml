@@ -7,28 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 06:03:45 +0000</lastBuildDate>
-    <item>
-      <title>Malware in, verdict out: Sophos at AVAR 2026</title>
-      <link>https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</link>
-      <description>&lt;p&gt;Sophos X-Ops to present an AI-driven malware triage tool at the AVAR conference&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/malware-in-verdict-out-sophos-at-avar-2026</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The State of Ransomware in Enterprise 2026</title>
-      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</link>
-      <description>&lt;p&gt;Insights from 1,097 IT and cybersecurity leaders at enterprise organizations (1,001–5,000 employees) across 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Access granted: Backstage at an ARTEX financial campaign</title>
-      <link>https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</link>
-      <description>&lt;p&gt;Agentic offensive framework used to compromise more than 100 targeted organizations within approximately one month&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 18:02:56 +0000</lastBuildDate>
     <item>
       <title>Access Used Against You: How to Stop Identity-Based Attacks</title>
       <link>https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</link>
@@ -37,11 +16,18 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sophos named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</link>
-      <description>&lt;p&gt;A system built for the AI era.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-leader-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
+      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
+      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State of Ransomware in Healthcare 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
+      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AI and cryptography: What we know, what we don't, and what to do next</title>
@@ -58,18 +44,32 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
-      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
-      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Agentic AI framework drives web application attack</title>
+      <link>https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack</link>
+      <description>&lt;p&gt;The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The State of Ransomware in Healthcare 2026</title>
-      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
-      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sophos Appliance Integrity Monitoring: Embedded in Sophos Firewall and now available for OEM</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-appliance-integrity-monitoring-embedded-in-sophos-firewall-and-now-available-for-oem</link>
+      <description>&lt;p&gt;The unique defense technology that detects state-sponsored attacks is now available to all Linux-based appliance vendors.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-appliance-integrity-monitoring-embedded-in-sophos-firewall-and-now-available-for-oem</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Great Patch Surge: 2026 Vulnerabilities Are Straining Cyber Defenses</title>
+      <link>https://www.sophos.com/en-us/blog/the-great-patch-surge-2026-vulnerabilities-are-straining-cyber-defenses</link>
+      <description>&lt;p&gt;Vulnerability volume has roughly doubled this year. Critical flaws are leading the climb, and Cyber Defenses are strained beyond capacity.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-great-patch-surge-2026-vulnerabilities-are-straining-cyber-defenses</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sophos Named #1 for MDR and Firewall in G2 Winter 2027 Reports</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports</link>
+      <description>&lt;p&gt;Sophos ranks #1 Overall for MDR and Firewall in the G2 Winter 2027 Reports and is a Leader across EPP, EDR, XDR, MDR, and Firewall for the 18th straight period.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

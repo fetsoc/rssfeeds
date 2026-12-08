@@ -7,7 +7,14 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/expel-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 06:02:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:01:05 +0000</lastBuildDate>
+    <item>
+      <title>Security alert: Okta “support user” data theft</title>
+      <link>https://expel.com/blog/security-alert-okta-support-user-data-theft/</link>
+      <description>Okta recently determined an attacker stole user support system info in October 2023. Here’s what Okta customers need to do right now.</description>
+      <guid isPermaLink="false">https://expel.com/blog/security-alert-okta-support-user-data-theft/</guid>
+      <pubDate>Thu, 30 Nov 2023 21:30:03 +0000</pubDate>
+    </item>
     <item>
       <title>What outcomes can you expect from security-enabled innovation?</title>
       <link>https://expel.com/blog/what-outcomes-can-you-expect-from-security-enabled-innovation/</link>
@@ -336,13 +343,6 @@
       <description>Here's a look back on how Expel celebrated Pride Month, including creators you can follow to keep supporting the community.</description>
       <guid isPermaLink="false">https://expel.com/blog/a-recap-on-how-expel-celebrated-pride-month-2025/</guid>
       <pubDate>Tue, 01 Jul 2025 16:24:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>That's not MDR, it's a scapegoat</title>
-      <link>https://expel.com/blog/thats-not-mdr-its-a-scapegoat/</link>
-      <description>Discover why outsourcing alert triage falls short and how a human-AI collaborative approach can improve cybersecurity outcomes.</description>
-      <guid isPermaLink="false">https://expel.com/blog/thats-not-mdr-its-a-scapegoat/</guid>
-      <pubDate>Mon, 28 Jul 2025 14:30:18 +0000</pubDate>
     </item>
     <item>
       <title>When your keys go missing: getting real about identity threats</title>

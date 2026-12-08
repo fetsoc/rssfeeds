@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 06:03:43 +0000</lastBuildDate>
-    <item>
-      <title>Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics</title>
-      <link>https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/</link>
-      <description>&lt;p&gt;American trucking and logistics companies rely on digital platforms to verify carriers, onboard brokers, exchange documents, and coordinate freight. Cybercriminals increasingly exploit these routine business processes. ANY.RUN researchers investigated three campaigns targeting the US logistics sector: HelloFriends, NodeRemote, and Fake Freight Portals. Each uses familiar business interactions to steal sensitive data, deploy malware, or gain [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/"&gt;Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/</guid>
-      <pubDate>Tue, 17 Nov 2026 11:32:09 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 18:02:53 +0000</lastBuildDate>
     <item>
       <title>Run and Scale Your MSSP or SOC Like Never Before: Meet ANY.RUN’s Multi-Tenant Teamspace</title>
       <link>https://any.run/cybersecurity-blog/teamspace-for-soc-and-mssp/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/retail-group-success-story/"&gt;How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/retail-group-success-story/</guid>
       <pubDate>Mon, 07 Dec 2026 09:53:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027</title>
+      <link>https://any.run/cybersecurity-blog/ai-powered-cyberattacks-2026/</link>
+      <description>&lt;p&gt;AI agents are taking on increasingly complex tasks within cyberattacks, accelerating operations that previously required considerable time and human expertise. Meanwhile, SOC and MSSP analysts still spend hours investigating suspicious files, manually enriching alerts, correlating indicators, and preparing reports. This creates a growing imbalance between attackers and defenders. Adversaries can expand their operations without a [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/ai-powered-cyberattacks-2026/"&gt;AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/ai-powered-cyberattacks-2026/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:03:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
