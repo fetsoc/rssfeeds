@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/hunt-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 03:12:56 +0000</lastBuildDate>
-    <item>
-      <title>Exposed BYOB C2 Infrastructure Reveals a Multi-Stage Malware Deployment</title>
-      <link>https://hunt.io/blog/exposed-byob-c2-infrastructure-multi-stage-malware-deployment</link>
-      <description>Analysis of an exposed BYOB command-and-control server revealing droppers, stagers, payloads, persistence mechanisms, and supporting infrastructure uncovered through proactive threat hunting</description>
-      <guid isPermaLink="false">https://hunt.io/blog/exposed-byob-c2-infrastructure-multi-stage-malware-deployment</guid>
-      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 19:45:51 +0000</lastBuildDate>
     <item>
       <title>Hunting OpenClaw Exposures: CVE-2026-25253 in Internet-Facing AI Agent Gateways</title>
       <link>https://hunt.io/blog/cve-2026-25253-openclaw-ai-agent-exposure</link>
@@ -357,6 +350,13 @@
       <description>Three exposed open directories revealed a nine-country payment-fraud operation, from forged SMS sessions to a confirmed quarter-million-dollar in fraudulent payouts.</description>
       <guid isPermaLink="false">https://hunt.io/blog/operation-silent-payout-payment-fraud-latin-america</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Gentlemen's NVIDIA Leak Host and Its DcRat Cluster</title>
+      <link>https://hunt.io/blog/thegentlemen-nvidia-leak-host-dcrat-cluster</link>
+      <description>The Gentlemen tied an NVIDIA leak to its network. We pivoted one TLS certificate from that leak host across four servers to a live DcRat C2 cluster.</description>
+      <guid isPermaLink="false">https://hunt.io/blog/thegentlemen-nvidia-leak-host-dcrat-cluster</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

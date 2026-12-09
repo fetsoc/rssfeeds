@@ -7,13 +7,13 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 03:13:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:51:48 +0000</lastBuildDate>
     <item>
-      <title>Access Used Against You: How to Stop Identity-Based Attacks</title>
-      <link>https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</link>
-      <description>&lt;p&gt;Attackers no longer need to break in when they can log in. A stolen username and password, a hijacked session or a compromised admin account gives them the access of a legitimate user, and from there ransomware, data theft and fraud are far easier to carry out. This is why identity has become the new attack vector. Many of the most common cyber attacks now begin with a compromised identity rather than a software exploit. Security teams that focus only on the network edge and on malware detection can miss the moment an attacker walks through the front door with valid credentials. This article follows a single stolen login through an attack, shows why so many attack types share that starting point, and sets out how to protect, monitor and defend identities.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/access-used-against-you-how-to-stop-identity-based-attacks</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</link>
+      <description>&lt;p&gt;Sophos placed as a Visionary in its first appearance in the Magic Quadrant for Email Security.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
@@ -27,20 +27,6 @@
       <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
       <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI and cryptography: What we know, what we don't, and what to do next</title>
-      <link>https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</link>
-      <description>&lt;p&gt;What government statements tell us, what remains unknown, and what organizations can do now&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</link>
-      <description>&lt;p&gt;Sophos placed as a Visionary in its first appearance in the Magic Quadrant for Email Security.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -70,6 +56,20 @@
       <description>&lt;p&gt;Sophos ranks #1 Overall for MDR and Firewall in the G2 Winter 2027 Reports and is a Leader across EPP, EDR, XDR, MDR, and Firewall for the 18th straight period.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Inkling that looped transformers change the game for Mini Thinking Machines</title>
+      <link>https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</link>
+      <description>&lt;p&gt;This article was first posted on LinkedIn.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The VERDICT is in: Sophos at Black Hat Europe 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</link>
+      <description>&lt;p&gt;Sophos researcher to present demo of an LLM-driven autonomous pentesting agent&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/falconfeeds-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 03:13:51 +0000</lastBuildDate>
-    <item>
-      <title>SideWinder: The India-Linked APT Expanding from South Asia to Global Strategic Infrastructure</title>
-      <link>https://falconfeeds.io/blogs/sidewinder-decade-adaptive-espionage-south-asia-nuclear-infrastructure</link>
-      <description>Explore the evolution of SideWinder from a South Asian espionage actor to a global cyber threat targeting governments, maritime infrastructure, and nuclear facilities.</description>
-      <guid isPermaLink="false">https://falconfeeds.io/blogs/sidewinder-decade-adaptive-espionage-south-asia-nuclear-infrastructure</guid>
-      <pubDate>Fri, 29 May 2026 05:59:34 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 19:51:42 +0000</lastBuildDate>
     <item>
       <title>Semiconductor Sanctions &amp; the Cyber Espionage Nexus: How Export Controls Are Reshaping Global Cyber Conflict</title>
       <link>https://falconfeeds.io/blogs/semiconductor-sanctions-cyber-espionage-export-controls-geopolitics</link>
@@ -357,6 +350,13 @@
       <description>Explore cPanel PRO, DOMOVOY's emerging hosting compromise tool, its advertised capabilities, cybersecurity risks, detection methods, and mitigation strategies.</description>
       <guid isPermaLink="false">https://falconfeeds.io/blogs/cpanel-pro-hosting-compromise-cyber-threat</guid>
       <pubDate>Tue, 08 Dec 2026 07:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare ‘Code Red’ Hoax: How a Viral Breach Rumour Sparked Cybersecurity Panic</title>
+      <link>https://falconfeeds.io/blogs/cloudflare-code-red-hoax-breach-rumours</link>
+      <description>Investigate the Cloudflare Code Red hoax, @miladydart and @0xBriann breach claims, Sycek OSINT findings, and cybersecurity misinformation.</description>
+      <guid isPermaLink="false">https://falconfeeds.io/blogs/cloudflare-code-red-hoax-breach-rumours</guid>
+      <pubDate>Wed, 09 Dec 2026 15:24:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,28 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 03:13:53 +0000</lastBuildDate>
-    <item>
-      <title>Analysis of the GitHub “php2shell” Repository: Public PoCs and Defense Tools That Spread Immediately After the Disclosure of the PHP Vulnerability</title>
-      <link>https://asec.ahnlab.com/en/95944/</link>
-      <description>Overview Immediately after the PHP vulnerabilities CVE-2026-109618 and CVE-2026-109619 were disclosed on October 21, 2026, a large number of repositories named “php2shell” were created in a short period of time on GitHub, a code repository platform. Of the top 100 repositories (excluding forks) found by searching for “php2shell,” 99 addressed these vulnerabilities, and nearly all [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/95944/</guid>
-      <pubDate>Wed, 21 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RATatouille: Today’s Special: Impersonating Companies in Korea, Payments in Cryptocurrency</title>
-      <link>https://asec.ahnlab.com/en/96151/</link>
-      <description>While tracking infrastructure related to ValleyRAT, numerous suspicious websites were identified that impersonated companies and brands from Korea such as Doosan Robotics and Cheonjeong. The identified sites used the actual companies’ logos, promotional videos, and descriptions to disguise themselves as official websites. The websites offered features such as invitation-code-based registration, login, fee history inquiries, VIP [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96151/</guid>
-      <pubDate>Mon, 26 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Weak Link Identified by AI: October 2026, When the Outer Contact Point Collapsed</title>
-      <link>https://asec.ahnlab.com/en/96188/</link>
-      <description>Security Blind Spots Identified by AI The large-scale data breaches disclosed in quick succession in South Korea and Japan in October 2026 mostly originated not from internal core systems, but from peripheral entry points such as externally exposed web services, app backend APIs, and outsourced SaaS (services provided by third-party vendors via the cloud, such [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96188/</guid>
-      <pubDate>Tue, 27 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 19:51:46 +0000</lastBuildDate>
     <item>
       <title>September 2026 Infostealer Trend Report</title>
       <link>https://asec.ahnlab.com/en/96183/</link>
@@ -41,6 +20,13 @@
       <link>https://asec.ahnlab.com/en/96180/</link>
       <description>ASEC Blog를 통해 한 주간의 &amp;#8216;Ransom &amp;#38; Dark Web Issues&amp;#8217; &amp;#8211; 2026년 10월 5주차를 게시한다. &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; n0n Data Extortion Attack on a South Korean IT Services and Systems Integration Company Access to a South Korean Steel Pipe Manufacturer’s Production System Reported The Gentlemen Ransomware Attack on Vietnam’s National Airline</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96180/</guid>
+      <pubDate>Tue, 27 Oct 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Weak Link Identified by AI: October 2026, When the Outer Contact Point Collapsed</title>
+      <link>https://asec.ahnlab.com/en/96188/</link>
+      <description>Security Blind Spots Identified by AI The large-scale data breaches disclosed in quick succession in South Korea and Japan in October 2026 mostly originated not from internal core systems, but from peripheral entry points such as externally exposed web services, app backend APIs, and outsourced SaaS (services provided by third-party vendors via the cloud, such [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96188/</guid>
       <pubDate>Tue, 27 Oct 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -100,13 +86,6 @@
       <pubDate>Wed, 11 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>October 2026 Threat Trend Report on Ransomware</title>
-      <link>https://asec.ahnlab.com/en/96734/</link>
-      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean &amp;#038; Global ransomware issues. The statistics were compiled based on AhnLab detection names and publicly available information from DLS (Dedicated Leaks [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96734/</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>October 2026 Dark Web Threat Actor Trend Report</title>
       <link>https://asec.ahnlab.com/en/96586/</link>
       <description>Note The October 2026 Dark Web Threat Actor Trend Report focuses on hacktivists, deep web and dark web activities, and publicly reported cyberattack incidents. It was noted that the factual accuracy of some of the content is difficult to verify independently. Major Issue From a hacktivist perspective, some pro-Russian hacktivist groups claimed to have carried [&amp;#8230;]</description>
@@ -125,6 +104,13 @@
       <link>https://asec.ahnlab.com/en/96574/</link>
       <description>Note In October 2026, widespread instances of database leaks, the sale of accounts and credentials, and the disclosure of source code were observed on dark web and deep web forums. The government, public sector, defense, finance, healthcare, telecommunications, distribution, Education sector, manufacturing, energy, and IT sectors were the primary targets; however, due to the nature [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96574/</guid>
+      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>October 2026 Threat Trend Report on Ransomware</title>
+      <link>https://asec.ahnlab.com/en/96734/</link>
+      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean &amp;#038; Global ransomware issues. The statistics were compiled based on AhnLab detection names and publicly available information from DLS (Dedicated Leaks [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96734/</guid>
       <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -156,6 +142,13 @@
       <pubDate>Wed, 18 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)</title>
+      <link>https://asec.ahnlab.com/en/96686/</link>
+      <description>Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerability, named it “Java4Shell” and explained that if malformed Base64 input passes through high-speed processing code on certain CPUs, data can be written [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96686/</guid>
+      <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Attempts to Compromise Domestic Security Products via BYOVD: Beware of Malware Distribution Using Legitimate AI Tools to Disguise It</title>
       <link>https://asec.ahnlab.com/en/96708/</link>
       <description>Overview Recently, the AhnLab SEcurity intelligence Center (ASEC) identified an attempt to bypass domestic security solutions using BYOVD (Bring Your Own Vulnerable Driver) in malware that disguises itself as legitimate AI tools. The malware is distributed via a website disguised as a legitimate AI tool distribution page. Given that the site is in Korean and [&amp;#8230;]</description>
@@ -174,13 +167,6 @@
       <link>https://asec.ahnlab.com/en/96690/</link>
       <description>A Three-Line Summary for Those in a Hurry The PHP development team released a security update on November 19, 2026, that addressed seven critical-level vulnerabilities; no instances of these being exploited in actual attacks have been reported yet. Among these, request smuggling in environments that reuse connections between the web server and PHP-FPM, object injection [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96690/</guid>
-      <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)</title>
-      <link>https://asec.ahnlab.com/en/96686/</link>
-      <description>Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerability, named it “Java4Shell” and explained that if malformed Base64 input passes through high-speed processing code on certain CPUs, data can be written [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96686/</guid>
       <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -217,6 +203,20 @@
       <description>Overview Nginx2root, disclosed on November 18, 2026, is a set of RCE vulnerabilities discovered in nginx.&amp;#160; A threat actor can exploit these vulnerabilities to execute code within an Nginx worker process. According to research by Xint, combining this worker-level code execution with a separate Linux kernel SCTP vulnerability can grant the threat actor root privileges [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96989/</guid>
       <pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyber Threat Trends in 2026 and Outlook for 2027</title>
+      <link>https://asec.ahnlab.com/en/97035/</link>
+      <description>Overview Based on analyses by AhnLab TIP and ASEC, this report summarizes cyber threat trends from the fourth quarter of 2025 through the third quarter of 2026 and presents an outlook for 2027. In 2026, AI was integrated into attack planning and execution; accounts and supply chains were exploited as primary entry points; and the [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97035/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 2, December 2026</title>
+      <link>https://asec.ahnlab.com/en/97033/</link>
+      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 2, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens&amp;#8217; Personal Data MetaEncrypter Claims Ransomware Attacks on Two South [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97033/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
