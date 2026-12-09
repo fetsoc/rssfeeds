@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 18:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:13:38 +0000</lastBuildDate>
     <item>
       <title>Plex2Shell: Plex Media Server SSRF to RCE - CVE-2026-96652</title>
       <link>https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</link>
@@ -129,6 +129,11 @@
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</guid>
     </item>
     <item>
+      <title>Microsoft Security Bulletin Coverage for December 2026</title>
+      <link>https://www.sonicwall.com/blog/microsoft-security-bulletin-coverage-for-december-2026</link>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/microsoft-security-bulletin-coverage-for-december-2026</guid>
+    </item>
+    <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
       <link>https://www.sonicwall.com/blog/intellicom-netbiter-hostname-buffer-overflow-dec-22-2009</link>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/intellicom-netbiter-hostname-buffer-overflow-dec-22-2009</guid>
@@ -239,12 +244,6 @@
       <description>In this month's edition of SonicWall's Partner Power News, discover proof points for your next pitch, tools to grow your managed security practice, and two Partner Program dates that need your attention.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/partner-power-news-october-2026-get-ready-build-your-pitch-keep-customers-moving</guid>
       <pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PARTNER POWER NEWS - August 2026: Innovate. Protect. Succeed.</title>
-      <link>https://www.sonicwall.com/blog/partner-power-news---august-2026-innovate-protect-succeed</link>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/partner-power-news---august-2026-innovate-protect-succeed</guid>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Something Phishy This Way Comes: How the SonicWall SOC Proactively Defended Partners Against a New Attack</title>

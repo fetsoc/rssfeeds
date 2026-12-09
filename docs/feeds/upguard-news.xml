@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/upguard-news.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:51 +0000</lastBuildDate>
-    <item>
-      <title>RevSpring data breach exposes Social Security numbers and patient information</title>
-      <link>https://www.upguard.com/news/revspring-data-breach-2026-11-04</link>
-      <description>A data breach involving RevSpring was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/revspring-data-breach-2026-11-04</guid>
-      <pubDate>Fri, 06 Nov 2026 21:04:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 03:13:52 +0000</lastBuildDate>
     <item>
       <title>D-Link data breach: zero-day vulnerabilities found in DGS-3130 switches</title>
       <link>https://www.upguard.com/news/d-link-data-breach-2026-11-06</link>
@@ -357,6 +350,13 @@
       <description>A data breach involving California Department of Health Care Access and Information was reported in November 2026. See incident details and impact.</description>
       <guid isPermaLink="false">https://www.upguard.com/news/california-department-of-health-care-access-and-information-data-breach-2026-11-16</guid>
       <pubDate>Wed, 18 Nov 2026 21:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Statistics South Africa Data Breach – XP95 Security Attack Explained (2026)</title>
+      <link>https://www.upguard.com/news/statistics-south-africa-data-breach-2026-03-29</link>
+      <description>A data breach involving Statistics South Africa was reported in March 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/statistics-south-africa-data-breach-2026-03-29</guid>
+      <pubDate>Mon, 07 Dec 2026 23:06:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
