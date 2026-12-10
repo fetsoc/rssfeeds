@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 19:51:44 +0000</lastBuildDate>
-    <item>
-      <title>Smarter SOC Spending in 2027: Reduce Costs, Recover Capacity, Strengthen Detection</title>
-      <link>https://any.run/cybersecurity-blog/soc-budget-planning-2027/</link>
-      <description>&lt;p&gt;Cybersecurity budget planning for 2027 presents a growing challenge: security leaders must address emerging threats, expanding infrastructure, and increasing SOC workloads while keeping costs under control. According to IANS and Artico Search, 55% of CISOs reported flat or declining security budgets in 2026. Meanwhile, PwC&amp;#8217;s 2027 Global Digital Trust Insights found that 84% of surveyed [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/soc-budget-planning-2027/"&gt;Smarter SOC Spending in 2027: Reduce Costs, Recover Capacity, Strengthen Detection&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/soc-budget-planning-2027/</guid>
-      <pubDate>Thu, 19 Nov 2026 11:43:33 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 12:20:12 +0000</lastBuildDate>
     <item>
       <title>Holiday Lures, Real Threats: 5 Thanksgiving and Black Friday Campaigns from 2026</title>
       <link>https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/anyrun-and-torq-webinar-2026/"&gt;Scaling SOC Investigations With Less Manual Work: ANY.RUN and Torq Webinar Recap&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/anyrun-and-torq-webinar-2026/</guid>
       <pubDate>Wed, 09 Dec 2026 10:50:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries</title>
+      <link>https://any.run/cybersecurity-blog/annual-report-2026/</link>
+      <description>&lt;p&gt;Based on 5.9 million sandbox analyses, ANY.RUN&amp;#8216;s 2026 Threat Report examines how the cyber threat landscape evolved globally and across six industries: banking, government, manufacturing, technology, telecom, and logistics. While several major threat trends emerged across all six sectors, notable differences in malware composition, credential theft, phishing activity, and analyzed file formats highlight the need [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/annual-report-2026/"&gt;2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/annual-report-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:31:25 +0000</pubDate>
     </item>
   </channel>
 </rss>

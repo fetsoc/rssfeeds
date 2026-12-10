@@ -7,28 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/upguard-news.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 19:51:43 +0000</lastBuildDate>
-    <item>
-      <title>York University data breach exposes student IDs and financial data</title>
-      <link>https://www.upguard.com/news/york-university-data-breach-2026-11-08</link>
-      <description>A data breach involving York University was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/york-university-data-breach-2026-11-08</guid>
-      <pubDate>Mon, 09 Nov 2026 21:02:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic data breach: thousands of secrets exposed in public repositories</title>
-      <link>https://www.upguard.com/news/anthropic-data-breach-2026-11-07</link>
-      <description>A data breach involving Anthropic was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/anthropic-data-breach-2026-11-07</guid>
-      <pubDate>Mon, 09 Nov 2026 21:04:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>EZ Travel data breach exposes contact information for 690,000 customers</title>
-      <link>https://www.upguard.com/news/ez-travel-data-breach-2026-11-09</link>
-      <description>A data breach involving EZ Travel was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/ez-travel-data-breach-2026-11-09</guid>
-      <pubDate>Tue, 10 Nov 2026 01:02:43 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 12:20:11 +0000</lastBuildDate>
     <item>
       <title>HYFLOCK claims portail MINDEF data breach affecting troop information</title>
       <link>https://www.upguard.com/news/portail-mindef-data-breach-2026-11-09</link>
@@ -345,6 +324,13 @@
       <pubDate>Mon, 07 Dec 2026 23:06:32 +0000</pubDate>
     </item>
     <item>
+      <title>Thomson Reuters Breach Report – Company Denies Compromise (2026)</title>
+      <link>https://www.upguard.com/news/thomson-reuters-data-breach-2026-12-07</link>
+      <description>Canada's Cyber Centre flagged potential state-linked activity targeting Thomson Reuters. The company denies any compromise. See what we know.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/thomson-reuters-data-breach-2026-12-07</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:51 +0000</pubDate>
+    </item>
+    <item>
       <title>Wockhardt Data Breach – What We Know So Far (2026)</title>
       <link>https://www.upguard.com/news/wockhardt-data-breach-2026-12-08</link>
       <description>A data breach involving Wockhardt was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
@@ -357,6 +343,20 @@
       <description>A data breach involving East Midlands Ambulance Service NHS Trust was reported in December 2026. See incident details and recommended security measures.</description>
       <guid isPermaLink="false">https://www.upguard.com/news/east-midlands-ambulance-service-nhs-trust-data-breach-2026-12-08</guid>
       <pubDate>Wed, 09 Dec 2026 05:00:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Illinois Central College Data Breach – What We Know (2026)</title>
+      <link>https://www.upguard.com/news/illinois-central-college-data-breach-2026-12-08</link>
+      <description>A data breach involving Illinois Central College was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/illinois-central-college-data-breach-2026-12-08</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>PAI Pharma Data Breach – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/pai-pharma-data-breach-2026-12-08</link>
+      <description>A data breach involving PAI Pharma was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/pai-pharma-data-breach-2026-12-08</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

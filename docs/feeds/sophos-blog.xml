@@ -7,26 +7,19 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 19:51:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:20:14 +0000</lastBuildDate>
+    <item>
+      <title>AI and cryptography: What we know, what we don't, and what to do next</title>
+      <link>https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</link>
+      <description>&lt;p&gt;What government statements tell us, what remains unknown, and what organizations can do now&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security</title>
       <link>https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</link>
       <description>&lt;p&gt;Sophos placed as a Visionary in its first appearance in the Magic Quadrant for Email Security.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration</title>
-      <link>https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</link>
-      <description>&lt;p&gt;Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics &amp;amp; Incident Response teams can trace API attacks from reconnaissance through data exfiltration.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The State of Ransomware in Healthcare 2026</title>
-      <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</link>
-      <description>&lt;p&gt;Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -62,6 +55,13 @@
       <link>https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</link>
       <description>&lt;p&gt;This article was first posted on LinkedIn.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys</link>
+      <description>&lt;p&gt;The keys could allow attackers to execute code even on patched systems&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
