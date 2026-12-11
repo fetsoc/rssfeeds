@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:20:12 +0000</lastBuildDate>
-    <item>
-      <title>Handling Pre-Contract FCI and CUI</title>
-      <link>https://trustedsec.com/blog/handing-pre-contract-fci-and-cui</link>
-      <description>&amp;lt;p&amp;gt;CMMC requirements don’t exist before a contract does and that distinction matters. In this blog, we clarify what FCI and CUI obligations apply during the pre-contract solicitation phase, and where the line actually is.&amp;lt;/p&amp;gt;</description>
-      <guid isPermaLink="false">https://trustedsec.com/blog/handing-pre-contract-fci-and-cui</guid>
-      <pubDate>Tue, 20 Oct 2026 04:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:48:37 +0000</lastBuildDate>
     <item>
       <title>Trimarc, 18 Months Later at TrustedSec</title>
       <link>https://trustedsec.com/blog/trimarc-18-months-later-at-trustedsec</link>
@@ -77,6 +70,13 @@
       <description>&amp;lt;p&amp;gt;We are wrapping up 2026, The Security Blog version. See what topped the charts this year and catch up on what you may have missed!&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/top-10-blogs-of-2026</guid>
       <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS: CVE-2026-142748, Detection, and Response</title>
+      <link>https://trustedsec.com/blog/nemesiis-detection-and-response</link>
+      <description>&amp;lt;p&amp;gt;NemesIIS allows an unauthenticated attacker to execute code through ASP.NET Framework&amp;amp;#039;s runtime compilation pipeline. A single crafted HTTP request can cause the server to compile attacker-controlled source and run…&amp;lt;/p&amp;gt;</description>
+      <guid isPermaLink="false">https://trustedsec.com/blog/nemesiis-detection-and-response</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,19 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:19:11 +0000</lastBuildDate>
-    <item>
-      <title>8 Best Social Media Brand Protection Tools in 2026</title>
-      <link>https://www.netcraft.com/blog/best-social-media-brand-protection-tools</link>
-      <description>Compare 8 leading social media brand protection tools for detecting impersonation, scams, fake accounts, and other social threats - see which best fits your needs.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/best-social-media-brand-protection-tools</guid>
-    </item>
-    <item>
-      <title>Nobody Claimed Ox Alpha, So Its Impersonators Went Unchallenged</title>
-      <link>https://www.netcraft.com/blog/nobody-claimed-ox-alpha-impersonators</link>
-      <description>When Ox Alpha launched anonymously, impersonators rushed in. Learn how stealth AI releases can create security risks, data exposure, and brand abuse.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/nobody-claimed-ox-alpha-impersonators</guid>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:47:17 +0000</lastBuildDate>
     <item>
       <title>Readiness Checklist for Australia's SPF</title>
       <link>https://www.netcraft.com/blog/spf-readiness-checklist-self-assess-against-australia-s-six-scam-prevention-principles</link>
@@ -241,6 +229,18 @@
       <link>https://www.netcraft.com/blog/social-engineering-attack-examples</link>
       <description>Six social engineering attack examples from Netcraft investigations, with the trusted identity, requested action, and infrastructure behind each lure.</description>
       <guid isPermaLink="false">https://www.netcraft.com/blog/social-engineering-attack-examples</guid>
+    </item>
+    <item>
+      <title>How Telegram is Changed in 2026 and Why it Matters</title>
+      <link>https://www.netcraft.com/blog/how-telegram-is-changing-and-why-it-matters</link>
+      <description>Telegram powers phishing exfiltration, phish kit sales, and stolen data markets. See how new widgets and AI-built malware could change the scam threat.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/how-telegram-is-changing-and-why-it-matters</guid>
+    </item>
+    <item>
+      <title>CEO Impersonation: Steps to Take in the First Hour</title>
+      <link>https://www.netcraft.com/blog/your-ceo-is-being-impersonated.-what-should-you-do-next</link>
+      <description>You've spotted an impersonation attack. Here's how to contain the attack, remove the infrastructure behind it, and catch the next one first.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/your-ceo-is-being-impersonated.-what-should-you-do-next</guid>
     </item>
     <item>
       <title>Active Defense Blueprint: 2026 Digital Risk Strategy</title>

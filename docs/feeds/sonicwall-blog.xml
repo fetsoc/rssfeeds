@@ -7,13 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:19:06 +0000</lastBuildDate>
-    <item>
-      <title>Plex2Shell: Plex Media Server SSRF to RCE - CVE-2026-96652</title>
-      <link>https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</link>
-      <description>Critical CVSS 9.8 Plex2Shell chain turns unauthenticated SSRF in Plex Media Server into arbitrary code execution. SonicWall IPS signatures available.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/plex2shell-plex-media-server-exploit-chain-ssrf-to-arbitrary-code-execution</guid>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:47:12 +0000</lastBuildDate>
     <item>
       <title>Node2Shell: Node.js Brotli OOB Write RCE - CVE-2026-111497</title>
       <link>https://www.sonicwall.com/blog/node2shell-node-js-brotli-decoder-out-of-bounds-write-remote-code-execution</link>
@@ -127,6 +121,18 @@
       <link>https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</link>
       <description>SonicOS 8.2.3 adds Hybrid SD-WAN, OSPF graceful restart, BGP ECMP, OAuth 2.0 alert email and a custom captive portal for Gen 8 firewalls.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/sonicos-8-2-3-networking-flexible-as-you-grow</guid>
+    </item>
+    <item>
+      <title>Partner Power News December 2026 | Gen 8 &amp; AI Security</title>
+      <link>https://www.sonicwall.com/blog/partner-power-news-december-2026-move-customers-to-gen-8-open-new-security-conversations</link>
+      <description>Partner Power News December 2026: Start with Secure Check, prioritize Gen 6 replacements, use Gen 8 offers, and prepare for AI security and PQC questions.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/partner-power-news-december-2026-move-customers-to-gen-8-open-new-security-conversations</guid>
+    </item>
+    <item>
+      <title>TZ80 10-Year Unlocked SKU: Firewall With No Renewals</title>
+      <link>https://www.sonicwall.com/blog/one-firewall-ten-years-zero-connectivity-renewals-the-tz80-10-year-unlocked-sku</link>
+      <description>The SonicWall TZ80 10-year unlocked SKU (03-SSC-9685) gives MSPs firewall, site-to-site VPN and remote access VPN for 10 years, with no connectivity renewals.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/one-firewall-ten-years-zero-connectivity-renewals-the-tz80-10-year-unlocked-sku</guid>
     </item>
     <item>
       <title>Microsoft Security Bulletin Coverage for December 2026</title>
@@ -299,13 +305,6 @@
       <description>SonicWall Unified Insights delivers cross-product security visibility and greater efficiency with a single pane of glass.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/unified-insights-capture-security-center</guid>
       <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-7544: Attackers Weaponize Tenda AC1206 Router Vulnerability to Deploy Mirai-Related Malware</title>
-      <link>https://www.sonicwall.com/blog/attackers-target-mlflow-ai-model-registry-to-exfiltrate-server-files-via-path-traversal</link>
-      <description>The SonicWall Capture Labs threat research team has identified active exploitation attempts targeting CVE-2025-7544, a critical stack-based buffer overflow vulnerability affecting Tenda AC1206 routers</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/attackers-target-mlflow-ai-model-registry-to-exfiltrate-server-files-via-path-traversal</guid>
-      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>CVE-2025-7544: Attackers Weaponize Tenda AC1206 Router Vulnerability to Deploy Mirai-Related Malware</title>

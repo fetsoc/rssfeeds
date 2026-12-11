@@ -7,13 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/team-cymru-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:19:15 +0000</lastBuildDate>
-    <item>
-      <title>Unveiling Gamaredon: Understanding Victimology Through Recon</title>
-      <link>https://www.team-cymru.com/post/gamaredon-an-insight-into-victimology-using-augury</link>
-      <description>Uncover the tactics of Gamaredon cyberattacks and gain a deeper understanding of victimology through reconnaissance. Explore the latest insights and analysis.</description>
-      <guid isPermaLink="false">https://www.team-cymru.com/post/gamaredon-an-insight-into-victimology-using-augury</guid>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:47:18 +0000</lastBuildDate>
     <item>
       <title>Operationalizing MITRE ATT&amp;CK: From Raw Intel to Validation</title>
       <link>https://www.team-cymru.com/post/from-raw-intelligence-to-validation-thoughts-on-operationalizing-mitre-from-a-cyber-threat-intelligence-director</link>
@@ -169,6 +163,12 @@
       <link>https://www.team-cymru.com/post/celebrating-a-milestone-over-1-5-billion-daily-queries-on-our-ip-to-asn-mapping-service</link>
       <description>Team Cymru’s IP to ASN service now handles 1.5B+ daily queries—thanks to our community for supporting our mission to save and improve human lives.</description>
       <guid isPermaLink="false">https://www.team-cymru.com/post/celebrating-a-milestone-over-1-5-billion-daily-queries-on-our-ip-to-asn-mapping-service</guid>
+    </item>
+    <item>
+      <title>C2 Tracking: Follow Servers When Fingerprints Change</title>
+      <link>https://www.team-cymru.com/post/c2-tracking-changing-fingerprints</link>
+      <description>C2 tracking gets harder when certificates and banners rotate. See how traffic patterns exposed Ligolo-ng, VShell and Sliver servers and their victims.</description>
+      <guid isPermaLink="false">https://www.team-cymru.com/post/c2-tracking-changing-fingerprints</guid>
     </item>
     <item>
       <title>From C2 Detection to Victim Identification | Team Cymru</title>
