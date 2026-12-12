@@ -7,56 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:48:39 +0000</lastBuildDate>
-    <item>
-      <title>Agentic AI framework drives web application attack</title>
-      <link>https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack</link>
-      <description>&lt;p&gt;The attack exploited a vulnerable internet-facing web application and used legitimate SQL Server functionality to execute commands, move between systems, and establish persistence&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sophos Appliance Integrity Monitoring: Embedded in Sophos Firewall and now available for OEM</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-appliance-integrity-monitoring-embedded-in-sophos-firewall-and-now-available-for-oem</link>
-      <description>&lt;p&gt;The unique defense technology that detects state-sponsored attacks is now available to all Linux-based appliance vendors.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-appliance-integrity-monitoring-embedded-in-sophos-firewall-and-now-available-for-oem</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Great Patch Surge: 2026 Vulnerabilities Are Straining Cyber Defenses</title>
-      <link>https://www.sophos.com/en-us/blog/the-great-patch-surge-2026-vulnerabilities-are-straining-cyber-defenses</link>
-      <description>&lt;p&gt;Vulnerability volume has roughly doubled this year. Critical flaws are leading the climb, and Cyber Defenses are strained beyond capacity.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-great-patch-surge-2026-vulnerabilities-are-straining-cyber-defenses</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sophos Named #1 for MDR and Firewall in G2 Winter 2027 Reports</title>
-      <link>https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports</link>
-      <description>&lt;p&gt;Sophos ranks #1 Overall for MDR and Firewall in the G2 Winter 2027 Reports and is a Leader across EPP, EDR, XDR, MDR, and Firewall for the 18th straight period.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Inkling that looped transformers change the game for Mini Thinking Machines</title>
-      <link>https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</link>
-      <description>&lt;p&gt;This article was first posted on LinkedIn.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The VERDICT is in: Sophos at Black Hat Europe 2026</title>
-      <link>https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</link>
-      <description>&lt;p&gt;Sophos researcher to present demo of an LLM-driven autonomous pentesting agent&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys</link>
-      <description>&lt;p&gt;The keys could allow attackers to execute code even on patched systems&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 04:55:10 +0000</lastBuildDate>
     <item>
       <title>The State of Ransomware in Manufacturing and Production 2026</title>
       <link>https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2026</link>
@@ -70,6 +21,55 @@
       <description>&lt;p&gt;In a follow-up to our OpenClaw experiment, we tested ARTEX on the same legacy network&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ARTEX: what Sophos MDR is seeing, and what we're doing about it</title>
+      <link>https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it</link>
+      <description>&lt;p&gt;ARTEX highlights the emerging risks of agentic AI-powered cyberattacks. Learn how Sophos MDR hunts, detects, and responds to these threats, and five practical steps to strengthen your defences.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS - Check your servers with Sophos AI Threat Hunter</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</link>
+      <description>&lt;p&gt;You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don&amp;apos;t need to wait for an analyst.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) – Sophos MDR Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

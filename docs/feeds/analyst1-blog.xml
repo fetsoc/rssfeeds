@@ -7,7 +7,13 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/analyst1-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 19:50:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:54:08 +0000</lastBuildDate>
+    <item>
+      <title>Resources</title>
+      <link>https://analyst1.com/resources/</link>
+      <description>Analyst1 offers insights and the latest trends in cybersecurity: Case Studies, Datasheets, Digital Reports, White Papers, and other resources</description>
+      <guid isPermaLink="false">https://analyst1.com/resources/</guid>
+    </item>
     <item>
       <title>Analyst1 for Healthcare</title>
       <link>https://analyst1.com/analyst1-for-healthcare/</link>
@@ -30,32 +36,18 @@
       <pubDate>Wed, 30 Sep 2020 09:09:47 +0000</pubDate>
     </item>
     <item>
-      <title>A Day in the Life of a Cyber Threat Analyst: Underutilized, Under-resourced, and Overworked</title>
-      <link>https://analyst1.com/a-day-in-the-life-of-a-cyber-threat-analyst-underutilized-under-resourced-and-overworked/</link>
-      <description>Uncover the life of a cyber threat analyst: underutilized, under-resourced, and overworked. Learn about their daily struggles in defending networks.</description>
-      <guid isPermaLink="false">https://analyst1.com/a-day-in-the-life-of-a-cyber-threat-analyst-underutilized-under-resourced-and-overworked/</guid>
-      <pubDate>Wed, 30 Sep 2020 09:09:58 +0000</pubDate>
+      <title>Lies from the DarkSide: Ransomware Gang Lied About Pipeline Attack</title>
+      <link>https://analyst1.com/lies-from-the-darkside-ransomware-gang-lied-about-pipeline-attack/</link>
+      <description>Exposing the truth behind the ransomware attack on Colonial Pipeline. Learn about DarkSide's intentional targeting and deceptive tactics.</description>
+      <guid isPermaLink="false">https://analyst1.com/lies-from-the-darkside-ransomware-gang-lied-about-pipeline-attack/</guid>
+      <pubDate>Fri, 14 May 2021 01:01:34 +0000</pubDate>
     </item>
     <item>
-      <title>Industry Luminary joins Analyst1 as Chief Security Strategist</title>
-      <link>https://analyst1.com/industry-luminary-joins-analyst1-as-chief-security-strategist/</link>
-      <description>Jon DiMaggio takes on the role of Chief Security Strategist at Analyst1, spearheading research and strategy for the leading threat intelligence firm.</description>
-      <guid isPermaLink="false">https://analyst1.com/industry-luminary-joins-analyst1-as-chief-security-strategist/</guid>
-      <pubDate>Wed, 11 Nov 2020 01:01:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ransom Mafia - Analysis of the World's First Ransomware Cartel</title>
-      <link>https://analyst1.com/ransom-mafia-analysis-of-the-worlds-first-ransomware-cartel/</link>
-      <description>Unmasking the First Ransomware Cartel: Explore the Twisted Spider gang's partnership with other attackers, a greater threat to cybersecurity.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransom-mafia-analysis-of-the-worlds-first-ransomware-cartel/</guid>
-      <pubDate>Wed, 07 Apr 2021 01:01:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ransomware Gangs Move Toward Efficient Self-Automated Attacks</title>
-      <link>https://analyst1.com/ransomware-gangs-move-toward-efficient-self-automated-attacks/</link>
-      <description>Discover the evolving threat of self-automated ransomware attacks by gangs. Learn how efficiency and speed are increasing the risk to enterprise organizations.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransomware-gangs-move-toward-efficient-self-automated-attacks/</guid>
-      <pubDate>Fri, 30 Apr 2021 01:01:58 +0000</pubDate>
+      <title>New Ransomware Turns to Disruption and Sabotage</title>
+      <link>https://analyst1.com/new-ransomware-turns-to-disruption-and-sabotage/</link>
+      <description>New Ransomware: RyukRans - a destructive variant that overwrites victim data. Explore the implications of this emerging cyber threat on Analyst1.</description>
+      <guid isPermaLink="false">https://analyst1.com/new-ransomware-turns-to-disruption-and-sabotage/</guid>
+      <pubDate>Tue, 01 Jun 2021 01:01:07 +0000</pubDate>
     </item>
     <item>
       <title>Be the 1 to Put Skin in the Game</title>
@@ -72,18 +64,25 @@
       <pubDate>Mon, 21 Jun 2021 01:01:28 +0000</pubDate>
     </item>
     <item>
-      <title>Nation-State Ransomware Report: A Webinar Briefing</title>
-      <link>https://analyst1.com/nation-state-ransomware-report-a-webinar-briefing/</link>
-      <description>Unveiling state-sponsored ransomware threats tied to Russia. Jon DiMaggio presents findings on Colonial Pipeline, EvilCorp, Sidoh malware, and more.</description>
-      <guid isPermaLink="false">https://analyst1.com/nation-state-ransomware-report-a-webinar-briefing/</guid>
-      <pubDate>Mon, 15 Nov 2021 01:01:22 +0000</pubDate>
+      <title>A History of REvil</title>
+      <link>https://analyst1.com/a-history-of-revil/</link>
+      <description>Discover the untold story of REvil ransomware hackers in this comprehensive executive summary. Learn their tactics and gain insights to combat their threats.</description>
+      <guid isPermaLink="false">https://analyst1.com/a-history-of-revil/</guid>
+      <pubDate>Wed, 23 Feb 2022 01:01:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Rise and Rebranding of Ransomware in 2021</title>
-      <link>https://analyst1.com/the-rise-and-rebranding-of-ransomware-in-2021/</link>
-      <description>Ransomware dominated headlines in 2021. Learn about some of the highest-profile attacks from the last year and ready your organization for 2022.</description>
-      <guid isPermaLink="false">https://analyst1.com/the-rise-and-rebranding-of-ransomware-in-2021/</guid>
-      <pubDate>Wed, 15 Dec 2021 01:01:18 +0000</pubDate>
+      <title>A Behind the Scenes Look into Investigating Conti Leaks</title>
+      <link>https://analyst1.com/a-behind-the-scenes-look-into-investigating-conti-leaks/</link>
+      <description>Uncover Conti leaks, delve into the investigation, and explore the shocking revelations behind one of the most successful ransomware gangs.</description>
+      <guid isPermaLink="false">https://analyst1.com/a-behind-the-scenes-look-into-investigating-conti-leaks/</guid>
+      <pubDate>Mon, 21 Mar 2022 01:01:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why North Korea Steals Money</title>
+      <link>https://analyst1.com/why-north-korea-steals-money/</link>
+      <description>Discover how North Korea steals money through cyberattacks, cryptocurrency theft, and ransomware. Uncover their motives, spending habits, and global response.</description>
+      <guid isPermaLink="false">https://analyst1.com/why-north-korea-steals-money/</guid>
+      <pubDate>Tue, 05 Apr 2022 01:01:44 +0000</pubDate>
     </item>
     <item>
       <title>The Colonial Pipeline Ransomware Attack, One Year Later</title>
@@ -91,20 +90,6 @@
       <description>Reflecting on the Colonial Pipeline Ransomware Attack: Explore the repercussions, government response, and evolving tactics in the fight against ransomware.</description>
       <guid isPermaLink="false">https://analyst1.com/the-colonial-pipeline-ransomware-attack-one-year-later/</guid>
       <pubDate>Tue, 10 May 2022 01:01:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Is A SOAR Solution In Cybersecurity? Features, Benefits &amp; Leading Technology</title>
-      <link>https://analyst1.com/soar-solutions/</link>
-      <description>During the first half of 2022, there were 236.1 million cyberattacks worldwide. In the United States alone, thousands of ransomware attacks occur on a daily basis. To fight cyber threats, Security Orchestration, Automation and Response (SOAR) solutions are a must. SOAR platforms allow you to detect, analyze and respond to security threats and incidents, while […]</description>
-      <guid isPermaLink="false">https://analyst1.com/soar-solutions/</guid>
-      <pubDate>Fri, 15 Jul 2022 23:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Threat Detection Software 101: A Beginner’s Guide To Cybersecurity</title>
-      <link>https://analyst1.com/threat-detection-software/</link>
-      <description>Cybercrime in the U.S. is expected to reach $10.5 trillion in global damages in 2025. Whether you run a thriving startup or a large corporation, you need a security strategy that serves as the first line of defense against cybercriminals, who are looking to steal sensitive data or hold your system hostage. This is where […]</description>
-      <guid isPermaLink="false">https://analyst1.com/threat-detection-software/</guid>
-      <pubDate>Fri, 15 Jul 2022 23:01:00 +0000</pubDate>
     </item>
     <item>
       <title>Ransomware Diaries: Volume 1</title>
@@ -121,13 +106,6 @@
       <pubDate>Sat, 22 Apr 2023 10:52:05 +0000</pubDate>
     </item>
     <item>
-      <title>Ransomware Diaries Volume 3: LockBit’s Secrets</title>
-      <link>https://analyst1.com/ransomware-diaries-volume-3-lockbits-secrets/</link>
-      <description>In "LockBit's Secrets", Jon DiMaggio will show the state of LockBit's criminal program and demonstrate with evidence-backed analysis that he is hiding critical issues in its organization.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransomware-diaries-volume-3-lockbits-secrets/</guid>
-      <pubDate>Tue, 15 Aug 2023 12:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Audio Version – Ransomware Diaries: Volume 3</title>
       <link>https://analyst1.com/audio-version-ransomware-diaries-volume-3/</link>
       <description>Analyst1 is releasing an audio version of the Ransomware Diaries: Volume 3. Listen to Jon tell his story with additional details only found in the audio version.</description>
@@ -135,60 +113,60 @@
       <pubDate>Tue, 15 Aug 2023 19:59:08 +0000</pubDate>
     </item>
     <item>
-      <title>On-Demand Webinar: Unveiling LockBit’s Secrets: Unmasking the Truth Behind a Notorious Ransomware Operation</title>
-      <link>https://analyst1.com/on-demand-webinar-unveiling-lockbits-secrets-unmasking-the-truth-behind-a-notorious-ransomware-operation/</link>
-      <description>Join the author of Ransomware Diaries: Volume 2- A Ransomware Hacker Origin Story, Jon DiMaggio, for a dive into the ramifications Bassterlord has faced since his story came out.</description>
-      <guid isPermaLink="false">https://analyst1.com/on-demand-webinar-unveiling-lockbits-secrets-unmasking-the-truth-behind-a-notorious-ransomware-operation/</guid>
-      <pubDate>Tue, 29 Aug 2023 19:52:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spear Phishing vs. Phishing: What’s the Difference?</title>
-      <link>https://analyst1.com/spear-phishing-vs-phishing/</link>
+      <title>All You Need To Know About the Global Cyberattack on the US Government</title>
+      <link>https://analyst1.com/global-cyberattack-on-the-us-government/</link>
       <description>Find our analysis of what happened during a global cyberattack on the US government + explore how you can protect your network with Analyst1.</description>
-      <guid isPermaLink="false">https://analyst1.com/spear-phishing-vs-phishing/</guid>
-      <pubDate>Thu, 12 Oct 2023 16:47:23 +0000</pubDate>
+      <guid isPermaLink="false">https://analyst1.com/global-cyberattack-on-the-us-government/</guid>
+      <pubDate>Wed, 13 Sep 2023 20:32:03 +0000</pubDate>
     </item>
     <item>
-      <title>Why ‘Made in the USA’ Matters in Cybersecurity</title>
-      <link>https://analyst1.com/why-made-in-the-usa-matters-in-cybersecurity/</link>
-      <description>Discover why choosing U.S.-made cybersecurity tools is vital for data security, quality control, and addressing geopolitical risks.</description>
-      <guid isPermaLink="false">https://analyst1.com/why-made-in-the-usa-matters-in-cybersecurity/</guid>
-      <pubDate>Wed, 06 Dec 2023 14:38:48 +0000</pubDate>
+      <title>Cyber Threat Intelligence Best Practices</title>
+      <link>https://analyst1.com/cyber-threat-intelligence-best-practices/</link>
+      <description>The primary goal of any cybersecurity program is to protect the confidentiality, integrity, and availability of information assets from cyber threats and vulnerabilities. Analyst1 goes beyond threat hunting to turn intelligence into action.</description>
+      <guid isPermaLink="false">https://analyst1.com/cyber-threat-intelligence-best-practices/</guid>
+      <pubDate>Mon, 13 Nov 2023 17:12:09 +0000</pubDate>
     </item>
     <item>
-      <title>Lockbit, The Largest Cybergang Ever (An Inside Look)</title>
-      <link>https://analyst1.com/lockbit-the-largest-cybergang-ever-an-inside-look/</link>
-      <description>Explore the rise and fall of Lockbit, the world's most notorious ransomware gang, through the lens of cybersecurity experts at Analyst1.</description>
-      <guid isPermaLink="false">https://analyst1.com/lockbit-the-largest-cybergang-ever-an-inside-look/</guid>
-      <pubDate>Wed, 07 Feb 2024 16:16:47 +0000</pubDate>
+      <title>Think Like an Attacker Day: How to Get the Most Out of Threat Intelligence Data</title>
+      <link>https://analyst1.com/webinar-how-to-get-the-most-of-out-threat-intelligence-data/</link>
+      <description>Analyst1, in collaboration with Mandiant, actively contributed to a panel discussion during Dark Reading’s virtual event, "Think Like an Attacker Day," held on November 16, 2023. The panel, titled "How to Extract Maximum Value from Threat Intelligence Data," delves into the intricate landscape of threat intelligence feeds, which are integrated into numerous security tools and services.</description>
+      <guid isPermaLink="false">https://analyst1.com/webinar-how-to-get-the-most-of-out-threat-intelligence-data/</guid>
+      <pubDate>Fri, 15 Dec 2023 17:01:15 +0000</pubDate>
     </item>
     <item>
-      <title>Unfinished Business</title>
-      <link>https://analyst1.com/unfinished-business/</link>
+      <title>What is MITRE ATT&amp;CK?</title>
+      <link>https://analyst1.com/what-is-mitre-attck/</link>
+      <description>2023's cyber threat rise meets its match in the MITRE ATT&amp;CK framework. Discover how it's pivotal for tackling sophisticated cyber challenges</description>
+      <guid isPermaLink="false">https://analyst1.com/what-is-mitre-attck/</guid>
+      <pubDate>Wed, 07 Feb 2024 16:46:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Evolving Cyber Threat Landscape</title>
+      <link>https://analyst1.com/the-evolving-cyber-threat-landscape/</link>
+      <description>The shift from considering threat intelligence platforms as optional to seeing them as operational is not just a trend but a necessity. This urgency comes mainly from significant cyber events demonstrating cyber threats’ ever-evolving and increasingly sophisticated nature. A few incidents and developments have stood out in the last twelve months and have impacted how […]</description>
+      <guid isPermaLink="false">https://analyst1.com/the-evolving-cyber-threat-landscape/</guid>
+      <pubDate>Wed, 08 May 2024 18:49:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Psychology Behind “Trolling” Ransomware Gangs – And Why Law Enforcement Agencies Should Keep Doing It</title>
+      <link>https://analyst1.com/trolling-ransomware-gangs/</link>
       <description>This report uncovers insights into the extortion activity in 2023, incorporating data observed across Data Leak Sites (DLS) and human-driven techniques used by actors.</description>
-      <guid isPermaLink="false">https://analyst1.com/unfinished-business/</guid>
-      <pubDate>Sun, 05 May 2024 20:47:32 +0000</pubDate>
+      <guid isPermaLink="false">https://analyst1.com/trolling-ransomware-gangs/</guid>
+      <pubDate>Thu, 23 May 2024 17:06:48 +0000</pubDate>
     </item>
     <item>
-      <title>Ransomware Diaries Volume 5: Unmasking LockBit</title>
-      <link>https://analyst1.com/ransomware-diaries-volume-5-unmasking-lockbit-2/</link>
-      <description>Jon DiMaggio will explore how RansomedVC has redefined the boundaries of cybercrime by combining propaganda, influence campaigns, and misinformation.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransomware-diaries-volume-5-unmasking-lockbit-2/</guid>
-      <pubDate>Tue, 07 May 2024 15:34:51 +0000</pubDate>
+      <title>10 Reasons You Need a TIP Now</title>
+      <link>https://analyst1.com/10-reasons-you-need-a-tip-now/</link>
+      <description>Discover the top 10 reasons why your organization needs a threat intelligence platform to improve its security posture.</description>
+      <guid isPermaLink="false">https://analyst1.com/10-reasons-you-need-a-tip-now/</guid>
+      <pubDate>Thu, 23 May 2024 17:47:20 +0000</pubDate>
     </item>
     <item>
-      <title>ON DEMAND: Behind Enemy Lines: Finally the Unmasking of LockBit</title>
-      <link>https://analyst1.com/behind-enemy-lines-finally-the-unmasking-of-lockbit/</link>
-      <description>This session is a must-attend for professionals looking to understand how the notorious LockBit was finally unmasked!</description>
-      <guid isPermaLink="false">https://analyst1.com/behind-enemy-lines-finally-the-unmasking-of-lockbit/</guid>
-      <pubDate>Tue, 28 May 2024 16:21:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>“We Are Sorry!”: Rethinking the Rare Performance of Ransomware Gang Apologies</title>
-      <link>https://analyst1.com/we-are-sorry-rethinking-the-rare-performance-of-ransomware-gang-apologies/</link>
-      <description>This article dives into why its important to understand the psychology behind a threat actor that apologizes.</description>
-      <guid isPermaLink="false">https://analyst1.com/we-are-sorry-rethinking-the-rare-performance-of-ransomware-gang-apologies/</guid>
-      <pubDate>Tue, 30 Jul 2024 13:31:00 +0000</pubDate>
+      <title>Is it time to replace your legacy TIP?</title>
+      <link>https://analyst1.com/is-it-time-to-replace-your-legacy-tip/</link>
+      <description>Discover why replacing your legacy threat intelligence platform is critical to improving your attack surface security.</description>
+      <guid isPermaLink="false">https://analyst1.com/is-it-time-to-replace-your-legacy-tip/</guid>
+      <pubDate>Thu, 23 May 2024 17:59:37 +0000</pubDate>
     </item>
     <item>
       <title>Why Threat Actors Matter</title>
@@ -205,25 +183,25 @@
       <pubDate>Tue, 20 Aug 2024 14:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Double Trouble: Ransomware &amp; Hacktivism Collaboration, Fact or Fiction?</title>
+      <link>https://analyst1.com/double-trouble-ransomware-hacktivism-collaboration-fact-or-fiction/</link>
+      <description>Understanding the true difference between Hacktivism and Hacktivism like groups can be hard to see - dive in here to learn more.</description>
+      <guid isPermaLink="false">https://analyst1.com/double-trouble-ransomware-hacktivism-collaboration-fact-or-fiction/</guid>
+      <pubDate>Thu, 22 Aug 2024 15:38:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Cheap and Devastating “Mechanisms of Persuasion” of a Futurist Cybercriminal Attack Model</title>
+      <link>https://analyst1.com/the-cheap-and-devastating-mechanisms-of-persuasion-of-a-futurist-cybercriminal-attack-model/</link>
+      <description>This article dives into why its important to understand the psychology behind a threat actor that apologizes.</description>
+      <guid isPermaLink="false">https://analyst1.com/the-cheap-and-devastating-mechanisms-of-persuasion-of-a-futurist-cybercriminal-attack-model/</guid>
+      <pubDate>Thu, 26 Sep 2024 18:06:32 +0000</pubDate>
+    </item>
+    <item>
       <title>Audio Version – Ransomware Diaries: Volume 6</title>
       <link>https://analyst1.com/audio-version-ransomware-diaries-volume-6/</link>
       <description>Analyst1 is releasing an audio version of the Ransomware Diaries: Volume 6. Listen today!</description>
       <guid isPermaLink="false">https://analyst1.com/audio-version-ransomware-diaries-volume-6/</guid>
       <pubDate>Sat, 23 Nov 2024 18:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Threat Intelligence Lifecycle</title>
-      <link>https://analyst1.com/threat-intelligence-lifecycle-1/</link>
-      <description>Discover the implications of the new Executive Order for the future of cybersecurity. Learn how Analyst1 is leading the way in addressing the evolving threats.</description>
-      <guid isPermaLink="false">https://analyst1.com/threat-intelligence-lifecycle-1/</guid>
-      <pubDate>Mon, 09 Dec 2024 15:28:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Threat Intelligence Lifecycle</title>
-      <link>https://analyst1.com/threat-intelligence-lifecycle-3/</link>
-      <description>Discover the implications of the new Executive Order for the future of cybersecurity. Learn how Analyst1 is leading the way in addressing the evolving threats.</description>
-      <guid isPermaLink="false">https://analyst1.com/threat-intelligence-lifecycle-3/</guid>
-      <pubDate>Thu, 16 Jan 2025 19:02:58 +0000</pubDate>
     </item>
     <item>
       <title>Ransomware &amp; Extortion Activity in 2024: A Year in Review</title>
@@ -233,6 +211,13 @@
       <pubDate>Thu, 23 Jan 2025 14:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Analyst1's Buyers Guide to Threat Intelligence Platforms</title>
+      <link>https://analyst1.com/analyst1s-buyers-guide-to-threat-intelligence-platforms/</link>
+      <description>Discover how to choose the right threat intelligence platform with Analyst1’s comprehensive buyer’s guide. Make smarter cybersecurity choices</description>
+      <guid isPermaLink="false">https://analyst1.com/analyst1s-buyers-guide-to-threat-intelligence-platforms/</guid>
+      <pubDate>Wed, 29 Jan 2025 16:42:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Babuk Impersonators Leverage a Brand Name &amp; Previously Stolen Data to Engage in Re-Extortions</title>
       <link>https://analyst1.com/babuk-impersonators-leverage-a-brand-name-previously-stolen-data-to-engage-in-re-extortions/</link>
       <description>From phishing scams to targeting defense contractors, RedLine caused massive damage worldwide. Read the full story now!</description>
@@ -240,11 +225,11 @@
       <pubDate>Tue, 11 Feb 2025 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Analyst1 Named to Inc. 5000 Mid-Atlantic Fastest-Growing Companies List for Second Consecutive Year</title>
-      <link>https://analyst1.com/analyst1-named-to-inc-5000-mid-atlantic-fastest-growing-companies-list-for-second-consecutive-year/</link>
-      <description>Analyst1 ranked #86 on the 2025 Inc. 5000 Regionals: Mid-Atlantic list for a second consecutive year.</description>
-      <guid isPermaLink="false">https://analyst1.com/analyst1-named-to-inc-5000-mid-atlantic-fastest-growing-companies-list-for-second-consecutive-year/</guid>
-      <pubDate>Thu, 10 Apr 2025 13:00:00 +0000</pubDate>
+      <title>Inside BlackBasta: Actor Profiles, Extortion Tactics &amp; Finances</title>
+      <link>https://analyst1.com/inside-blackbasta-actor-profiles-extortion-tactics-finances/</link>
+      <description>From phishing scams to targeting defense contractors, RedLine caused massive damage worldwide. Read the full story now!</description>
+      <guid isPermaLink="false">https://analyst1.com/inside-blackbasta-actor-profiles-extortion-tactics-finances/</guid>
+      <pubDate>Tue, 08 Apr 2025 13:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Analyst1 for the Enterprise</title>
@@ -261,11 +246,25 @@
       <pubDate>Thu, 24 Apr 2025 13:11:30 +0000</pubDate>
     </item>
     <item>
-      <title>Ransomware-Centric Collection and Threat Profiling</title>
-      <link>https://analyst1.com/ransomware-centric-collection-and-threat-profiling/</link>
-      <description>Discover how ransomware-centric threat profiling helps you understand attacker behavior, infrastructure, and tactics. Check it out now.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransomware-centric-collection-and-threat-profiling/</guid>
-      <pubDate>Mon, 02 Jun 2025 21:49:16 +0000</pubDate>
+      <title>LockBit Got Hacked. Again: Uncovering Insights Into the Leaked Data</title>
+      <link>https://analyst1.com/lockbit-got-hacked-again-uncovering-insights-into-the-leaked-data/</link>
+      <description>After being dismantled by Operation Cronos, LockBit is hit again—this time with a massive internal leak! Check it out now.</description>
+      <guid isPermaLink="false">https://analyst1.com/lockbit-got-hacked-again-uncovering-insights-into-the-leaked-data/</guid>
+      <pubDate>Thu, 15 May 2025 13:07:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analyst1 Company Overview</title>
+      <link>https://analyst1.com/company-overview/</link>
+      <description>Analyst1 | Discover the full company overview and learn how you can transform the way you manage cyber threats.</description>
+      <guid isPermaLink="false">https://analyst1.com/company-overview/</guid>
+      <pubDate>Thu, 22 May 2025 18:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anticipate the Attack: How ATI Is Redefining Cyber Defense</title>
+      <link>https://analyst1.com/anticipate-the-attack-how-ati-is-redefining-cyber-defense/</link>
+      <description>Learn how Automated Threat Intelligence (ATI) helps detect social engineering attacks, reduce dwell time, &amp; improve cyber threat response. Discover why ATI is critical for modern cybersecurity strategies.</description>
+      <guid isPermaLink="false">https://analyst1.com/anticipate-the-attack-how-ati-is-redefining-cyber-defense/</guid>
+      <pubDate>Tue, 10 Jun 2025 16:33:53 +0000</pubDate>
     </item>
     <item>
       <title>Leading University Protects Its Research with Help From Analyst1</title>
@@ -275,6 +274,20 @@
       <pubDate>Wed, 25 Jun 2025 18:57:00 +0000</pubDate>
     </item>
     <item>
+      <title>Analyst1 for Energy</title>
+      <link>https://analyst1.com/analyst1-for-energy/</link>
+      <description>Discover how Analyst1 helps energy organizations detect threats faster, streamline workflows, and protect high-value industrial environments.</description>
+      <guid isPermaLink="false">https://analyst1.com/analyst1-for-energy/</guid>
+      <pubDate>Fri, 27 Jun 2025 20:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>When the Hunter Becomes the Hunted: The Art and Risk of Threat Actor Engagement</title>
+      <link>https://analyst1.com/when-the-hunter-becomes-the-hunted-the-art-and-risk-of-threat-actor-engagement/</link>
+      <description>The risk of threat actor engagement is now higher than ever - but the reward might be work the risk. Check out why now.</description>
+      <guid isPermaLink="false">https://analyst1.com/when-the-hunter-becomes-the-hunted-the-art-and-risk-of-threat-actor-engagement/</guid>
+      <pubDate>Wed, 09 Jul 2025 13:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Analyst1 for Health Care</title>
       <link>https://analyst1.com/analyst1-for-health-care/</link>
       <description>Explore how Analyst1 delivers real-time threat visibility, automated mitigation, and mission-ready security for healthcare networks.</description>
@@ -282,39 +295,60 @@
       <pubDate>Wed, 09 Jul 2025 20:25:00 +0000</pubDate>
     </item>
     <item>
-      <title>Devman's RaaS Launch: The Affiliate Who Aims to Become the Boss</title>
-      <link>https://analyst1.com/devmans-raas-launch-the-affiliate-who-aims-to-become-the-boss/</link>
-      <description>Jon DiMaggio interviews the new affiliate who aims to be the boss: Devman. Dive into the exploration of this new syndicate now.</description>
-      <guid isPermaLink="false">https://analyst1.com/devmans-raas-launch-the-affiliate-who-aims-to-become-the-boss/</guid>
-      <pubDate>Wed, 15 Oct 2025 15:02:37 +0000</pubDate>
+      <title>Don't Be Afraid of Spiders: Rethinking Scattered Spider Behavioral Vulnerabilities</title>
+      <link>https://analyst1.com/dont-be-afraid-of-spiders-rethinking-scattered-spider-behavioral-vulnerabilities/</link>
+      <description>This blog dives into rethinking how Scattered Spider has vulnerabilities based simply on their behavior. Check it out today!</description>
+      <guid isPermaLink="false">https://analyst1.com/dont-be-afraid-of-spiders-rethinking-scattered-spider-behavioral-vulnerabilities/</guid>
+      <pubDate>Mon, 06 Oct 2025 16:38:24 +0000</pubDate>
     </item>
     <item>
-      <title>Ransomware &amp; Extortion Activity</title>
-      <link>https://analyst1.com/ransomware-extortion-activity/</link>
-      <description>A 2025 ransomware year-in-review covering data leak site growth, extortion-only models, insider collaboration, and evolving global threats.</description>
-      <guid isPermaLink="false">https://analyst1.com/ransomware-extortion-activity/</guid>
-      <pubDate>Wed, 18 Feb 2026 14:23:00 +0000</pubDate>
+      <title>Unlocking Cybersecurity</title>
+      <link>https://analyst1.com/unlocking-cybersecurity/</link>
+      <description>Unlock proactive cybersecurity with threat intelligence strategies for leaders navigating modern cyber threats.</description>
+      <guid isPermaLink="false">https://analyst1.com/unlocking-cybersecurity/</guid>
+      <pubDate>Tue, 16 Dec 2025 15:57:49 +0000</pubDate>
     </item>
     <item>
-      <title>Analyst1 Named to Inc. 5000 Mid-Atlantic Fastest-Growing Companies List for Third Consecutive Year</title>
-      <link>https://analyst1.com/analyst1-named-to-inc-5000-mid-atlantic-fastest-growing-companies-list-for-third-consecutive-year/</link>
-      <description>Analyst1 named to Inc. 5000 Mid-Atlantic list for the third year, highlighting growth and innovation in threat intelligence operations.</description>
-      <guid isPermaLink="false">https://analyst1.com/analyst1-named-to-inc-5000-mid-atlantic-fastest-growing-companies-list-for-third-consecutive-year/</guid>
-      <pubDate>Tue, 31 Mar 2026 17:27:07 +0000</pubDate>
+      <title>RECORDING: Powering Resilience</title>
+      <link>https://analyst1.com/powering-resilience-how-analyst1-dragos-strengthen-threat-defense-for-the-energy-sector/</link>
+      <description>Learn how Analyst1 and Dragos boost energy sector cyber resilience with threat intel, OT visibility, and faster mitigation.</description>
+      <guid isPermaLink="false">https://analyst1.com/powering-resilience-how-analyst1-dragos-strengthen-threat-defense-for-the-energy-sector/</guid>
+      <pubDate>Thu, 29 Jan 2026 18:43:04 +0000</pubDate>
     </item>
     <item>
-      <title>Bring Your Own AI</title>
-      <link>https://analyst1.com/byoai/</link>
-      <description>Not another black box. A smarter way to use AI in threat intelligence—built on control, flexibility, and trust.</description>
-      <guid isPermaLink="false">https://analyst1.com/byoai/</guid>
-      <pubDate>Thu, 02 Apr 2026 15:34:35 +0000</pubDate>
+      <title>Minutes to Mitigation</title>
+      <link>https://analyst1.com/minutes-to-mitigation/</link>
+      <description>Analyst1 platform overview for automated cyber threat response, integrated workflows, and intelligence-driven security operations.</description>
+      <guid isPermaLink="false">https://analyst1.com/minutes-to-mitigation/</guid>
+      <pubDate>Sat, 07 Mar 2026 19:49:06 +0000</pubDate>
     </item>
     <item>
-      <title>Automation will solve everything.</title>
-      <link>https://analyst1.com/automation-will-solve-everything/</link>
-      <description>Learn how to automate threat intelligence safely by using trust-based workflows, context-rich data, and risk-aligned security decisions.</description>
-      <guid isPermaLink="false">https://analyst1.com/automation-will-solve-everything/</guid>
-      <pubDate>Tue, 02 Jun 2026 17:09:08 +0000</pubDate>
+      <title>Financial Threat Intelligence Operationalized</title>
+      <link>https://analyst1.com/financial-threat-intelligence-operationalized/</link>
+      <description>The Financial Sector Is the #1 Target. Defend It Like One. Banks, insurers, and capital markets firms face a threat landscape unlike any other industry — nation-state actors, sophisticated ransomware gangs, and relentless fraud campaigns aimed directly at the data and systems that move money. Analyst1’s Operationalized Threat Intelligence Platform gives financial security teams the […]</description>
+      <guid isPermaLink="false">https://analyst1.com/financial-threat-intelligence-operationalized/</guid>
+      <pubDate>Tue, 17 Mar 2026 22:51:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>RECORDED WEBINAR: The 2026 Threat Landscape</title>
+      <link>https://analyst1.com/live-webinar-the-2026-threat-landscape/</link>
+      <description>2026 cybersecurity outlook: top threats, regulatory risk, and Minutes to Mitigation KPIs for CISOs. Join Analyst1 + Replica Cyber.</description>
+      <guid isPermaLink="false">https://analyst1.com/live-webinar-the-2026-threat-landscape/</guid>
+      <pubDate>Fri, 27 Mar 2026 16:47:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Source Is Not Enough</title>
+      <link>https://analyst1.com/one-source-is-not-enough/</link>
+      <description>Why multi-source threat intelligence matters and how connecting external reporting with internal signals drives confident security decisions.</description>
+      <guid isPermaLink="false">https://analyst1.com/one-source-is-not-enough/</guid>
+      <pubDate>Tue, 26 May 2026 18:05:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Precise Filters</title>
+      <link>https://analyst1.com/introducing-precise-filters/</link>
+      <description>Stop writing queries. Start finding intelligence with precise filters that adapt from simple searches to complex investigations.</description>
+      <guid isPermaLink="false">https://analyst1.com/introducing-precise-filters/</guid>
+      <pubDate>Mon, 08 Jun 2026 18:22:34 +0000</pubDate>
     </item>
     <item>
       <title>Analyst1 Releases Version 2.15.0</title>
@@ -322,41 +356,6 @@
       <description>Analyst1 Releases Version 2.15.0 with Powerful New Filtering, CrowdStrike Integration, and Enhanced Security</description>
       <guid isPermaLink="false">https://analyst1.com/analyst1-releases-version-2-15-0/</guid>
       <pubDate>Thu, 25 Jun 2026 16:34:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Analyst1 Named to the 2026 Inc. 5000 List, the Most Prestigious Ranking of America’s Fastest-Growing Private Companies</title>
-      <link>https://analyst1.com/analyst1-named-to-the-2026-inc-5000-list/</link>
-      <description>Analyst1 has been ranked No. 4091 on the 2026 Inc. 5000 list, list of fastest-growing private companies in America.</description>
-      <guid isPermaLink="false">https://analyst1.com/analyst1-named-to-the-2026-inc-5000-list/</guid>
-      <pubDate>Tue, 25 Aug 2026 14:54:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to Stop Drowning in Threat Feeds</title>
-      <link>https://analyst1.com/how-to-stop-drowning-in-threat-feeds/</link>
-      <description>Eliminate threat intelligence feed overload &amp; noise. Deduplicate indicators, normalize data, and focus analysts on actual risk.</description>
-      <guid isPermaLink="false">https://analyst1.com/how-to-stop-drowning-in-threat-feeds/</guid>
-      <pubDate>Thu, 03 Sep 2026 20:48:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Air Gap Isn't Going Anywhere</title>
-      <link>https://analyst1.com/the-air-gap-isnt-going-anywhere/</link>
-      <description>A 2025 ransomware year-in-review covering data leak site growth, extortion-only models, insider collaboration, and evolving global threats.</description>
-      <guid isPermaLink="false">https://analyst1.com/the-air-gap-isnt-going-anywhere/</guid>
-      <pubDate>Fri, 11 Sep 2026 15:16:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Analyst1 Releases Version 2.16.0</title>
-      <link>https://analyst1.com/analyst1-releases-version-2-16-0/</link>
-      <description>Explore Analyst1 version 2.16.0, featuring centralized credential management, HashiCorp Vault authentication, and a new SentinelOne integration.</description>
-      <guid isPermaLink="false">https://analyst1.com/analyst1-releases-version-2-16-0/</guid>
-      <pubDate>Fri, 25 Sep 2026 14:47:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Threat Briefings Take So Long(And How to Fix It)</title>
-      <link>https://analyst1.com/why-threat-briefings-take-so-longand-how-to-fix-it/</link>
-      <description>Our document templates provide a structure to help organize what matters. Get threat intelligence reporting and briefing bottleneck relief.</description>
-      <guid isPermaLink="false">https://analyst1.com/why-threat-briefings-take-so-longand-how-to-fix-it/</guid>
-      <pubDate>Thu, 29 Oct 2026 16:33:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

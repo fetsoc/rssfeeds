@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/team-cymru-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:47:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:53:42 +0000</lastBuildDate>
     <item>
       <title>Operationalizing MITRE ATT&amp;CK: From Raw Intel to Validation</title>
       <link>https://www.team-cymru.com/post/from-raw-intelligence-to-validation-thoughts-on-operationalizing-mitre-from-a-cyber-threat-intelligence-director</link>
