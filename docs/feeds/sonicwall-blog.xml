@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 21:21:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:59:24 +0000</lastBuildDate>
     <item>
       <title>Node2Shell: Node.js Brotli OOB Write RCE - CVE-2026-111497</title>
       <link>https://www.sonicwall.com/blog/node2shell-node-js-brotli-decoder-out-of-bounds-write-remote-code-execution</link>
