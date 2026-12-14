@@ -7,12 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/cyjax-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 10:59:28 +0000</lastBuildDate>
-    <item>
-      <title>Cyber (non)cooperation in the Gulf - CYJAX</title>
-      <link>https://www.cyjax.com/resources/blog/cyber-noncooperation-in-the-gulf</link>
-      <guid isPermaLink="false">https://www.cyjax.com/resources/blog/cyber-noncooperation-in-the-gulf</guid>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 02:59:51 +0000</lastBuildDate>
     <item>
       <title>Cryptocurrency Threat Landscape Report – Q2 2023 - CYJAX</title>
       <link>https://www.cyjax.com/resources/blog/cryptocurrency-threat-landscape-report-q2-2023</link>
@@ -174,6 +169,12 @@
       <title>Living Up to Its Name: Alleged Extortion Group LeakedData Begins to Leak Data - CYJAX</title>
       <link>https://www.cyjax.com/resources/blog/alleged-extortion-group-leakeddata-begins-to-leak-data</link>
       <guid isPermaLink="false">https://www.cyjax.com/resources/blog/alleged-extortion-group-leakeddata-begins-to-leak-data</guid>
+    </item>
+    <item>
+      <title>AI-Powered Phishing: Why Convincing Emails Are Becoming Harder to Spot  - CYJAX</title>
+      <link>https://www.cyjax.com/resources/blog/ai-powered-phishing-why-convincing-emails-are-becoming-harder-to-spot</link>
+      <description>AI has removed the spelling mistakes and clumsy phrasing that people were taught to look for in phishing emails. This blog explains what has changed, what the ASOS incident and the European fridge attacks show about misplaced trust, and how UK organisations can protect staff in the office and at home.</description>
+      <guid isPermaLink="false">https://www.cyjax.com/resources/blog/ai-powered-phishing-why-convincing-emails-are-becoming-harder-to-spot</guid>
     </item>
     <item>
       <title>AI Is Fast – But Humans Are Smarter: Why Analyst Insight Still Wins in Cybersecurity  - CYJAX</title>
