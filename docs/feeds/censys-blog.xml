@@ -7,20 +7,160 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 04:54:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:01:35 +0000</lastBuildDate>
+    <item>
+      <title>The TL;DR on Certificate Hygiene and Why It’s Important for your Website Availability - Censys</title>
+      <link>https://censys.com/blog/cert-hygiene-and-website-availability/</link>
+      <description>Have you ever visited a website and you see this instead of the webpage? If you’re like most folks, you do what your browser says and you “STOP!” What does a warning like this tell you anyway? Well, it can be a number of things, which we will flush out in more detail later in […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/cert-hygiene-and-website-availability/</guid>
+      <pubDate>Fri, 05 Mar 2021 21:09:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Custom attribution for your attack surface using the Censys Python CLI - Censys</title>
+      <link>https://censys.com/blog/custom-attribution-for-your-attack-surface-using-the-censys-python-cli/</link>
+      <description>Overview Censys has introduced a new add-seeds CLI command for the censys-python project that enables customers to automate adding seeds to their attack surface based on search terms from Censys Search. This is an extremely powerful means of customizing your attack surface. Finding unknowns is hard An organization’s attack surface can be complex. With hosts […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/custom-attribution-for-your-attack-surface-using-the-censys-python-cli/</guid>
+      <pubDate>Thu, 19 Aug 2021 19:32:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>1, 2, 3 Owned: New Microsoft Exchange Vulnerabilities - Censys</title>
+      <link>https://censys.com/blog/new-microsoft-exchange-vulnerabilities-proxyshell-blog/</link>
+      <description>Chained vulnerabilities lead to remote command execution Authors: Mark Ellzey, Greg Gaylor  What is the Issue? The ProxyLogon vulnerabilities, publicly disclosed in March and discussed in our blog post Microsoft Exchange 0-day Vulnerabilities, have since been patched, but a similar Microsoft Exchange attack has been discovered. DEVCORE Researcher “Orange Tsai” published their findings of a […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/new-microsoft-exchange-vulnerabilities-proxyshell-blog/</guid>
+      <pubDate>Tue, 24 Aug 2021 19:30:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Censys Blue Team Series: How to Increase Network Alert Triage Efficiency with Censys ASM’s Outside-In Visibility - Censys</title>
+      <link>https://censys.com/blog/how-to-increase-network-alert-triage-efficiency-with-censys-attack-surface-management-platform/</link>
+      <description>Issue: The mapping of external Network Address Translations (NATs) to internal infrastructure can be challenging for defenders. Oftentimes requiring complex data joins across multiple disparate logging resources. This gap of visibility presents itself when investigating threat signatures that hit external NATs and are routed to underlying infrastructure. In most cases just knowing if the underlying […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/how-to-increase-network-alert-triage-efficiency-with-censys-attack-surface-management-platform/</guid>
+      <pubDate>Fri, 08 Oct 2021 07:06:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Think Like an Attacker: The Importance of ASM in SaaS Cloud Security - Censys</title>
+      <link>https://censys.com/blog/think-like-an-attacker-the-importance-of-asm-in-saas-cloud-security/</link>
+      <description>Cyber attackers are crawling the Internet constantly, looking for any vulnerabilities to exploit within organizations’ Internet-facing and cloud assets. Organizations and their security teams implement cloud data protection solutions, but unknown — and unsecured — assets remain. How can companies prevent and protect from attacks in a comprehensive way? They need to think like an […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/think-like-an-attacker-the-importance-of-asm-in-saas-cloud-security/</guid>
+      <pubDate>Wed, 13 Jul 2022 17:20:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>At Censys, Innovation Takes Center Stage - Censys</title>
+      <link>https://censys.com/blog/at-censys-innovation-takes-center-stage/</link>
+      <description>The air was electric at Censys’ first in-person all-company event since the pandemic. It was also our first all-out multi-day hackathon event. This year’s theme: Integrate &amp; Innovate. Engineers from all teams came together in exciting new ways, even roping in some sales, marketing, and product folks along the way. This week, we eschewed tradition […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/at-censys-innovation-takes-center-stage/</guid>
+      <pubDate>Wed, 20 Jul 2022 17:41:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russian Ransomware C2 Network Discovered in Censys Data - Censys</title>
+      <link>https://censys.com/blog/russian-ransomware-c2-network-discovered-in-censys-data/</link>
+      <description>Around June 24 2022, out of over 4.7 million hosts Censys observed in Russia, Censys discovered two Russian hosts containing an exploitation tool, Metasploit, and Command and Control (C2) tool, Deimos C2. Historical analysis indicated one of these Russian hosts also used the tool PoshC2. These tools allow penetration testers and hackers to gain access […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/russian-ransomware-c2-network-discovered-in-censys-data/</guid>
+      <pubDate>Thu, 21 Jul 2022 15:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Closing the Security Gap with ASM: Start with Complete Visibility - Censys</title>
+      <link>https://censys.com/blog/close-security-gaps-attack-surface-management/</link>
+      <description>Information Technology (IT) and Information Security (IS) teams have a number of predetermined steps and workflows in place for threat detection and response. Unfortunately, these workflows are often limited by common factors and are not as seamless or effective as they could be with the right tools in place. In fact, many IS and IT […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/close-security-gaps-attack-surface-management/</guid>
+      <pubDate>Fri, 22 Jul 2022 16:37:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Understanding the ASM Alphabet Soup - Censys</title>
+      <link>https://censys.com/blog/censys-glossary/</link>
+      <description>If you were at Black Hat this year, or if you’ve been doing your homework online on the Internet at all, you’ve probably terms like EASM, ASM, Exposure Management, Attack Surface, and the many other variations that seem to be coming out of the woodwork. Are these tools? Capabilities? Or just the latest marketing […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/censys-glossary/</guid>
+      <pubDate>Sat, 17 Sep 2022 00:04:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uncover More with Attack Surface Management Inventory Search - Censys</title>
+      <link>https://censys.com/blog/attack-surface-management-inventory-search/</link>
+      <description>A brief history of Censys Search Censys continually scans the entire public IPv4 address space using automatic protocol detection to present the most accurate representation of the internet’s current state. This means that we see the internet for what it is: the good, the bad, and the ugly. Just this year we launched a report […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/attack-surface-management-inventory-search/</guid>
+      <pubDate>Fri, 23 Sep 2022 16:29:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Censys ASM Delivers ROI for an International Real Estate Company - Censys</title>
+      <link>https://censys.com/blog/how-censys-asm-delivers-roi-for-an-international-real-estate-company/</link>
+      <description>When a public real estate company realized they lacked a comprehensive cloud inventory and found evidence of infection, they leveraged the Censys Attack Surface Management platform to gain greater visibility into all of their Internet-based assets. Since partnering with Censys, the company achieved a full view of their attack surface and generated significant ROI. Key […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/how-censys-asm-delivers-roi-for-an-international-real-estate-company/</guid>
+      <pubDate>Mon, 03 Oct 2022 16:35:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Evolution of the Zero Trust Framework: The Origins - Censys</title>
+      <link>https://censys.com/blog/the-evolution-of-the-zero-trust-framework-the-origins/</link>
+      <description>For anyone who has been in the cybersecurity or tech industries for any amount of time, a year or two can feel like an eternity, and a decade tends to leave behind enough techno-fossils to fill countless warehouses.  It is therefore hard to believe that the conversation surrounding zero trust has now been taking […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/the-evolution-of-the-zero-trust-framework-the-origins/</guid>
+      <pubDate>Tue, 11 Oct 2022 02:28:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>In Support of the New CISA Directive (What It Means &amp; How to Take Action) - Censys</title>
+      <link>https://censys.com/blog/in-support-of-the-new-cisa-directive/</link>
+      <description>Earlier this month, the federal government’s Cybersecurity and Infrastructure Security Agency (CISA) issued Binding Operational Directive 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks. The directive applies to all Federal Civilian Executive Branch systems and the agencies operating those systems. CISA states that their directive is an effort to make more measurable progress […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/in-support-of-the-new-cisa-directive/</guid>
+      <pubDate>Thu, 13 Oct 2022 15:21:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Latest CISA Directive Highlights Importance of Attack Surface Visibility - Censys</title>
+      <link>https://censys.com/blog/latest-cisa-directive-highlights-importance-of-attack-surface-visibility/</link>
+      <description>Latest CISA Directive Highlights Importance of Attack Surface Visibility By Brad Brooks, Chief Executive Officer, Censys Earlier this week, the Cybersecurity and Infrastructure Security Agency (CISA) issued a new binding operational directive (BOD) requiring federal civilian agencies to enhance protections for devices on government information systems that use network protocols for remote management over public […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/latest-cisa-directive-highlights-importance-of-attack-surface-visibility/</guid>
+      <pubDate>Fri, 16 Jun 2023 18:44:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>June 20: Improper Authentication Vulnerability in ASUS Routers - Censys</title>
+      <link>https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</link>
+      <description>Critical ASUS router vulnerability CVE-2024-3080 (CVSS 9.8) exposes 157K+ devices to authentication bypass. See affected models, global exposure data, and detection queries from Censys.</description>
+      <guid isPermaLink="false">https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</guid>
+      <pubDate>Thu, 20 Jun 2024 22:07:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>How the New White House Executive Order Can Up-Level the U.S. Cyber Game - Censys</title>
+      <link>https://censys.com/blog/how-the-new-white-house-executive-order-can-up-level-the-us-cyber-game/</link>
+      <description>Biden's cybersecurity executive order strengthens federal software supply chain security. Learn how new government policies address critical infrastructure cyber risks and threats.</description>
+      <guid isPermaLink="false">https://censys.com/blog/how-the-new-white-house-executive-order-can-up-level-the-us-cyber-game/</guid>
+      <pubDate>Thu, 16 Jan 2025 21:00:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>CARISMATICA Cybersecurity Hackathon: Using Censys to Identify Vulnerable Medical Services - Censys</title>
+      <link>https://censys.com/blog/carismatica-cybersecurity-hackathon-using-censys-to-identify-vulnerable-medical-services/</link>
+      <description>Well, hello there! We are Prof. Dr. Pere Tuset-Peiró from TecnoCampus Mataró (Spain), and Prof. Dr. Michael Pilgermann from the Brandenburg University of Applied Sciences (Germany), and today we are writing this invited post on the Censys Blog to share with you our experience organizing a hackathon focused on cybersecurity in the medical domain and […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/carismatica-cybersecurity-hackathon-using-censys-to-identify-vulnerable-medical-services/</guid>
+      <pubDate>Thu, 30 Jan 2025 17:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Securing the Signal and Protecting the Grid: Facing the Cybersecurity Risks Across Telecom - Censys</title>
+      <link>https://censys.com/blog/securing-the-signal-and-protecting-the-grid-facing-the-cybersecurity-risks-across-telecom/</link>
+      <description>As 2024 came to a close, the Cybersecurity and Infrastructure Security Agency (CISA), the FBI, the National Security Agency, and partner agencies in New Zealand, Australia, and Canada released a joint statement warning that Salt Typhoon, a Chinese APT group, was targeting major global telecommunications providers. As many as 80 telecommunications companies and internet service […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/securing-the-signal-and-protecting-the-grid-facing-the-cybersecurity-risks-across-telecom/</guid>
+      <pubDate>Mon, 03 Feb 2025 21:34:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unpacking the BADBOX Botnet with Censys - Censys</title>
+      <link>https://censys.com/blog/unpacking-the-badbox-botnet/</link>
+      <description>Executive Summary: BADBOX is a newly discovered botnet targeting both off-brand and well-known Android devices—often with malware that potentially came pre-installed from the factory or further down in the supply chain. Over 190,000 infected devices have been observed so far, including higher-end models like Yandex 4K QLED TVs. Using Censys, I identified a suspicious SSL/TLS […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/unpacking-the-badbox-botnet/</guid>
+      <pubDate>Tue, 04 Feb 2025 19:05:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Lurking Threat of Edge Security Products - Censys</title>
+      <link>https://censys.com/blog/the-lurking-threat-of-edge-security-products/</link>
+      <description>The internet is dark and full of terrors, a fact that has been driven home in the last few weeks by the steady stream of serious vulnerabilities in edge security products. The same products that are meant to protect networks from threats have become favorite targets for attackers, who are often finding them to be […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/the-lurking-threat-of-edge-security-products/</guid>
+      <pubDate>Thu, 20 Feb 2025 20:29:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Realistic Is Netflix's Zero Day? - Censys</title>
+      <link>https://censys.com/blog/how-realistic-is-netflixs-zero-day/</link>
+      <description>Computers are terrifying machines and almost no one actually knows how they work. Some people know how some parts of computers work, but you know who definitely do not know how computers work? The plotters and schemers in Netflix’s Zero Day. If you’re reading this, you’ve probably seen Hackers and The Net and WarGames and […]</description>
+      <guid isPermaLink="false">https://censys.com/blog/how-realistic-is-netflixs-zero-day/</guid>
+      <pubDate>Tue, 04 Mar 2025 18:05:07 +0000</pubDate>
+    </item>
     <item>
       <title>Highway Robbery 2.0: How Attackers Are Exploiting Toll Systems in Phishing Scams - Censys</title>
       <link>https://censys.com/blog/highway-robbery-2-0/</link>
       <description>Introduction A few weeks ago, I started getting messages from friends and family: “Why is E-ZPass texting me from a UK number?” “Hey, is this legit?” “Did I forget to pay a toll?” At first glance, it was just another run-of-the-mill SMS phishing scam—fake toll payment alerts designed to steal credit card details. But as […]</description>
       <guid isPermaLink="false">https://censys.com/blog/highway-robbery-2-0/</guid>
       <pubDate>Fri, 07 Mar 2025 22:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>On the Internet, Everything Old is Exploitable Again - Censys</title>
-      <link>https://censys.com/blog/on-the-internet-everything-old-is-exploitable-again/</link>
-      <description>Keeping up with the constant stream of vulnerability disclosures and news of zero day exploits is a Sisyphean task and one that even the most well-resourced security teams can’t realistically take on. And while shiny new bugs attract attention and clicks, new data on mass exploitation activity shows that many attackers are targeting older, known […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/on-the-internet-everything-old-is-exploitable-again/</guid>
-      <pubDate>Mon, 10 Mar 2025 21:24:22 +0000</pubDate>
     </item>
     <item>
       <title>Hey, that's not my server! - Censys</title>
@@ -35,20 +175,6 @@
       <description>On March 13, 2025, Juniper published an interesting article about a malware infection found on a set of Juniper MX routers that they were made aware of in July 2024. They have dubbed the campaign “RedPenguin.” This incident was fascinating because it looked incredibly advanced and required a deep understanding of Juniper routers’ operating system […]</description>
       <guid isPermaLink="false">https://censys.com/blog/junos-and-redpenguin/</guid>
       <pubDate>Fri, 14 Mar 2025 21:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>IngressNightmare: Kubernaughty Kubernetes - Censys</title>
-      <link>https://censys.com/blog/ingress-nightmare/</link>
-      <description>Summary Location of exposed NGINX ingress controllers Details On March 24, 2025, researchers at wiz.io released some details about an RCE in Kubernetes, specifically in the Kubernetes NGINX ingress controller. While their blog post details this vulnerability very well, and I highly suggest checking it out (as I don’t want to repeat what has already […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/ingress-nightmare/</guid>
-      <pubDate>Tue, 25 Mar 2025 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lucid Phishing Platform Drives Toll Scam Campaigns - Censys</title>
-      <link>https://censys.com/blog/lucid-phishing-platform-drives-toll-scam-campaigns/</link>
-      <description>Those text messages about unpaid tolls that have been hitting users’ phones in waves for the last few months aren’t just annoying, they’re the end product of a massive phishing operation that utilizes device farms and a new phishing-as-a-service (PhAAS) platform to produce thousands upon thousands of scam messages each day.  About a year ago, researchers […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/lucid-phishing-platform-drives-toll-scam-campaigns/</guid>
-      <pubDate>Thu, 03 Apr 2025 13:35:00 +0000</pubDate>
     </item>
     <item>
       <title>Salt Typhoon Attacks Highlight Need for Advanced Defenses - Censys</title>
@@ -79,11 +205,11 @@
       <pubDate>Wed, 23 Apr 2025 10:48:00 +0000</pubDate>
     </item>
     <item>
-      <title>Google Data Shows Fewer Zero Days in 2024, But More Targeting of Enterprises - Censys</title>
-      <link>https://censys.com/blog/google-data-shows-fewer-zero-days-in-2024-but-more-targeting-of-enterprises/</link>
-      <description>Zero days attract a huge amount of attention in the security community, an amount that is completely disproportionate to how many of these vulnerabilities emerge each year and how often they’re actually used in attacks. They’re the Cybertrucks of security. They’re famously bad, but aren’t actually used very often. But zero days are still out […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/google-data-shows-fewer-zero-days-in-2024-but-more-targeting-of-enterprises/</guid>
-      <pubDate>Thu, 01 May 2025 13:22:00 +0000</pubDate>
+      <title>Evidence-Based Security Is Just Better Security: How to Accelerate Your Risk Triage and Response - Censys</title>
+      <link>https://censys.com/blog/evidence-based-security-is-just-better-security-how-to-accelerate-your-risk-triage-and-response/</link>
+      <description>Censys Risk Evidence cuts alert triage time by explaining why risks fired with clear, linked scan data. Reduce false positives and accelerate threat detection in your SOC.</description>
+      <guid isPermaLink="false">https://censys.com/blog/evidence-based-security-is-just-better-security-how-to-accelerate-your-risk-triage-and-response/</guid>
+      <pubDate>Tue, 06 May 2025 21:24:00 +0000</pubDate>
     </item>
     <item>
       <title>The Importance of Poppin’ Fresh Data - Censys</title>
@@ -93,13 +219,6 @@
       <pubDate>Fri, 16 May 2025 15:31:00 +0000</pubDate>
     </item>
     <item>
-      <title>TikTok and Malware - Censys</title>
-      <link>https://censys.com/blog/tiktok-and-malware/</link>
-      <description>Thanks to TrendMicro, we now know that threat actors are targeting TikTok users with info-stealing malware using AI-generated videos as a delivery mechanism. These videos masquerade as tutorials for unlocking pirated software, but in reality, they trick viewers into executing PowerShell commands that download malware such as Vidar and StealC. What makes this concerning is […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/tiktok-and-malware/</guid>
-      <pubDate>Tue, 27 May 2025 17:13:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ASM CVE Exploit Context: A Smarter Way to Prioritize Vulnerabilities - Censys</title>
       <link>https://censys.com/blog/asm-cve-exploit-context/</link>
       <description>Putting Exploits into Context  Understanding which vulnerabilities matter most can be a daunting task. The new CVE Exploit Context feature in Censys ASM changes that by offering clear, actionable insight into which CVEs are truly dangerous and exploited by attackers in the wild. What Is CVE Exploit Context?  CVE Exploit Context delivers  threat intelligence context on […]</description>
@@ -107,11 +226,11 @@
       <pubDate>Tue, 17 Jun 2025 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>2025 State of the Internet: Malware Investigations - Censys</title>
-      <link>https://censys.com/blog/2025-state-of-the-internet-malware-investigations/</link>
-      <description>**Discover how Censys Research uncovered BeaverTail, Wainscot malware &amp; Secret Blizzard APT infrastructure. Key findings from the 2025 State of the Internet Report.**</description>
-      <guid isPermaLink="false">https://censys.com/blog/2025-state-of-the-internet-malware-investigations/</guid>
-      <pubDate>Wed, 30 Jul 2025 17:14:00 +0000</pubDate>
+      <title>Maximize Cloud Visibility and Security: How the Censys ASM + Wiz Integration Closes the Gaps - Censys</title>
+      <link>https://censys.com/blog/maximize-cloud-visibility-and-security-how-the-censys-asm-wiz-integration-closes-the-gaps/</link>
+      <description>Discover how Censys ASM + Wiz integration solves cloud visibility gaps, reduces attack surface risk, and secures exposed assets across AWS, Azure &amp; GCP environments.</description>
+      <guid isPermaLink="false">https://censys.com/blog/maximize-cloud-visibility-and-security-how-the-censys-asm-wiz-integration-closes-the-gaps/</guid>
+      <pubDate>Mon, 28 Jul 2025 17:56:00 +0000</pubDate>
     </item>
     <item>
       <title>Streamline Security Operations with the New Censys Chrome Extension - Censys</title>
@@ -135,20 +254,6 @@
       <pubDate>Mon, 04 Aug 2025 14:04:00 +0000</pubDate>
     </item>
     <item>
-      <title>2025 State of the Internet: C2 Time to Live - Censys</title>
-      <link>https://censys.com/blog/2025-state-of-the-internet-c2-time-to-live/</link>
-      <description>Introduction A previously unexplored concept of threat infrastructure is their time to live, or TTL. In an ever changing world, understanding how quickly threat infrastructure remains online, disappears, or moves is incredibly useful for defenders and researchers. Given the unique perspective of Censys, which is continuously scanning entities on the Internet, we are able with […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/2025-state-of-the-internet-c2-time-to-live/</guid>
-      <pubDate>Wed, 06 Aug 2025 14:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2025 State of the Internet Report: Summary and Conclusions - Censys</title>
-      <link>https://censys.com/blog/2025-state-of-the-internet-report-summary-and-conclusions/</link>
-      <description>Introduction This week marks the conclusion of our 2025 State of the Internet Report series, where we examined various aspects of malicious infrastructure on the Internet. Using our comprehensive map of the Internet, we explored coordinated C2 takedowns, malware linked to the Democratic People’s Republic of Korea (DPRK)’s fraudulent employment operations, lifespans of C2 servers […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/2025-state-of-the-internet-report-summary-and-conclusions/</guid>
-      <pubDate>Mon, 25 Aug 2025 22:31:00 +0000</pubDate>
-    </item>
-    <item>
       <title>From Questions to Insights: The ASM MCP Server - Censys</title>
       <link>https://censys.com/blog/asm-mcp-server/</link>
       <description>Investigations, Now With Context One of the hardest parts of managing an attack surface is maintaining visibility over assets and risks while keeping the investigative thread alive. Analysts today spend hours jumping between dashboards, APIs, and multiple security tools just to stitch context together. The new Censys ASM MCP Server changes that. It makes ASM queries […]</description>
@@ -163,13 +268,6 @@
       <pubDate>Wed, 03 Sep 2025 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Internet Archaeology: A Decade of Defaced Routers? - Censys</title>
-      <link>https://censys.com/blog/internet-archaeology-a-decade-of-defaced-routers/</link>
-      <description>Executive Summary 330+ Ubiquiti devices currently display a defacement banner suggesting they’ve used default credentials, reused a password, were infected by a worm, or compromised in some other way, with first reports of these banners dating back to 2016. Though these several hundred defaced hosts linger, we observe a 75% decrease in the number of hosts displaying […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/internet-archaeology-a-decade-of-defaced-routers/</guid>
-      <pubDate>Wed, 03 Sep 2025 13:57:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Announcing the Investigation Manager: A New Way to Hunt for Adversary Infrastructure - Censys</title>
       <link>https://censys.com/blog/announcing-the-investigation-manager-a-new-way-to-hunt-for-adversary-infrastructure/</link>
       <description>The Censys platform is a treasure trove of Internet data, a place where our customers and our research team often uncover fascinating findings—from clusters of devices that look like part of a botnet to the unique fingerprints of an adversary’s toolkit.  While our data makes it possible to find these signals, the process can often […]</description>
@@ -182,20 +280,6 @@
       <description>Today, we’re launching the Threat Hunting MCP Server, a new tool that brings Censys data into your existing workflows through a natural language interface. By leveraging the Model Context Protocol (MCP), we’re giving analysts a more conversational, iterative way to track adversary infrastructure from their AI assistant of choice. Reasons to Use the Threat Hunting […]</description>
       <guid isPermaLink="false">https://censys.com/blog/announcing-the-threat-hunting-mcp-server/</guid>
       <pubDate>Fri, 12 Sep 2025 17:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Look at PolarEdge Adjacent Infrastructure - Censys</title>
-      <link>https://censys.com/blog/a-look-at-polaredge-adjacent-infrastructure/</link>
-      <description>UPDATE 9/24/2025: Clarifications on Our PolarEdge Research We were recently informed by a community member that the certificate highlighted in earlier versions of this research is also present in older versions of Mbed TLS, version 3.4.0, previously known as PolarSSL. Additionally, the TLS certificate we had associated with the “PolarEdge” malware also originates from the same Mbed […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/a-look-at-polaredge-adjacent-infrastructure/</guid>
-      <pubDate>Tue, 23 Sep 2025 20:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Disallow: /security-research? Crypto Phishing Sites' Failed Attempt to Block Investigators - Censys</title>
-      <link>https://censys.com/blog/disallow-security-research-crypto-phishing-sites-failed-attempt-to-block-investigators/</link>
-      <description>Executive Summary Through analysis of robots.txt files, Censys identified over 60 cryptocurrency phishing pages impersonating popular hardware wallet brands Trezor and Ledger. Notably, the actor behind the pages attempted to block popular phishing reporting sites from indexing the pages by including endpoints of the phish reporting sites in their own robots.txt file. At the time of analysis, […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/disallow-security-research-crypto-phishing-sites-failed-attempt-to-block-investigators/</guid>
-      <pubDate>Mon, 29 Sep 2025 17:06:00 +0000</pubDate>
     </item>
     <item>
       <title>Lives on the Line: Hidden Risks in Critical National Infrastructure - Censys</title>
@@ -240,13 +324,6 @@
       <pubDate>Wed, 29 Oct 2025 13:52:00 +0000</pubDate>
     </item>
     <item>
-      <title>From Evasion to Evidence: Exploiting the Funneling Behavior of Injects - Censys</title>
-      <link>https://censys.com/blog/exploiting-funneling-behavior-of-injects/</link>
-      <description>Executive Summary Over the past few years, the malware delivery landscape has shifted from static payload delivery to dynamic, URL-based attacks hosted across web infrastructure. Adversaries now rely on redirect chains, short-TTL (Time To Live) domains, and transient TDS (Traffic Directing Services) hops to fingerprint browsers and distinguish potential victims from crawlers, scanners, and researchers. […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/exploiting-funneling-behavior-of-injects/</guid>
-      <pubDate>Mon, 03 Nov 2025 17:22:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Censys, Ten Years Later: Evaluating Censys’ Performance - Censys</title>
       <link>https://censys.com/blog/evaluating-censys-performance/</link>
       <description>We’ve discussed how Censys has grown, and how Censys works as a platform. Today, we’ll talk about how we verify we have the best data possible. Dive deeper into the data in the original paper. Comparing Censys to Ground Truth Of course, when we are often the source of ground truth for various investigations, we need to find […]</description>
@@ -268,41 +345,6 @@
       <pubDate>Thu, 13 Nov 2025 21:06:00 +0000</pubDate>
     </item>
     <item>
-      <title>Censys Threat Overview: Mapping Remcos C2 Activity at Internet Scale - Censys</title>
-      <link>https://censys.com/blog/threat-overview-remcos-c2/</link>
-      <description>Executive Summary Remcos is a commercial remote access tool distributed by Breaking-Security and marketed as “Remote Administration Software.” It supports remote command execution, file transfer, screen capture, keylogging, and credential collection over an HTTP or HTTPS command-and-control (C2) channel. Public reporting places initial development in the mid-2010s. Recent versions use a modular architecture and use […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/threat-overview-remcos-c2/</guid>
-      <pubDate>Fri, 14 Nov 2025 21:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EtherHiding: Fake CAPTCHAs, Click-Fix Lures, and Blockchain-Backed Payload Delivery - Censys</title>
-      <link>https://censys.com/blog/etherhiding-fake-captchas-click-fix-lures-blockchain-backed-payload-delivery/</link>
-      <description>Executive Summary EtherHiding represents a shift in how web-based attacks deliver malware. The technique moves payload delivery into smart contracts on the Binance Smart Chain testnet, allowing attackers to rotate payloads without modifying compromised sites. The injected JavaScript is disguised behind a counterfeit CAPTCHA page and uses the Ethers library to fetch OS-specific stages directly from […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/etherhiding-fake-captchas-click-fix-lures-blockchain-backed-payload-delivery/</guid>
-      <pubDate>Fri, 21 Nov 2025 21:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using Cobalt Strike to Find (More) Cobalt Strike - Censys</title>
-      <link>https://censys.com/blog/using-cobalt-strike-to-find-more-cobalt-strike/</link>
-      <description>Introduction In this post, we go into some techniques for using known Cobalt Strike services and the certificates that live on them to find other suspected Cobalt Strike servers. By using a handful of confirmed C2 hosts as a base and looking laterally at every other TLS certificate and service they expose, you can turn a few known […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/using-cobalt-strike-to-find-more-cobalt-strike/</guid>
-      <pubDate>Mon, 01 Dec 2025 20:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Investigating the Infrastructure Behind DDoSia's Attacks - Censys</title>
-      <link>https://censys.com/blog/ddosia-infrastructure/</link>
-      <description>Executive Summary DDoSia (DDoSia project) is a participatory distributed denial of service (DDoS) capability created by Russian hacktivists in 2022, early in the Russo-Ukrainian war. DDoSia is designed for volunteers to contribute network resources towards conducting denial of service attacks. Operated by the pro-Russian hacktivist group NoName057(16), attacks have focused heavily on Ukraine and other […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/ddosia-infrastructure/</guid>
-      <pubDate>Mon, 15 Dec 2025 20:14:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recap of a Suspicious Surge in Cobalt Strike - Censys</title>
-      <link>https://censys.com/blog/recap-of-a-suspicious-surge-in-cobalt-strike/</link>
-      <description>Between early December and December 18, 2025, Censys observed a large burst of newly appearing Cobalt Strike listeners originating from two distinct autonomous systems: AS138415 (YANCY) and AS133199 (SonderCloud LTD). Date AS138415 Cobalt Strike Hosts AS133199 Cobalt Strike Hosts 2025-12-01 1 0 2025-12-02 2 0 2025-12-03 1 1 2025-12-04 16 1 2025-12-05 17 1 2025-12-06 119 0 […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/recap-of-a-suspicious-surge-in-cobalt-strike/</guid>
-      <pubDate>Tue, 23 Dec 2025 18:57:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Who's Knocking on Your PLC? A Honeypot View of Internet-Wide Interest in ICS/OT Protocols - Censys</title>
       <link>https://censys.com/blog/whos-knocking-on-your-plc-ics-ot-protocols-honeypot/</link>
       <description>Earlier this year, Censys published Who’s Knocking on Your Door? An Analysis of Exposed Services and Their Risks, which explored what happens when common Internet services are left exposed. The takeaway was clear: anything reachable from the public Internet will be scanned, fingerprinted, and occasionally exploited. But what about industrial services? What happens when you […]</description>
@@ -310,53 +352,11 @@
       <pubDate>Thu, 15 Jan 2026 21:28:00 +0000</pubDate>
     </item>
     <item>
-      <title>ErrTraffic: Inside a GlitchFix Attack Panel - Censys</title>
-      <link>https://censys.com/blog/errtraffic-inside-glitchfix-attack-panel/</link>
-      <description>What is ErrTraffic? ErrTraffic is a Traffic Distribution System (TDS) designed specifically for ClickFix-like campaigns. If you’re not familiar with ClickFix, it’s a social engineering technique where attackers display fake error messages or update prompts to trick users into running malicious commands and/or downloading malware. ErrTraffic takes it further by actually breaking the page visually […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/errtraffic-inside-glitchfix-attack-panel/</guid>
-      <pubDate>Tue, 20 Jan 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AsyncRAT C2 Activity at Internet Scale - Censys</title>
-      <link>https://censys.com/blog/asyncrat-c2-activity-at-internet-scale/</link>
-      <description>Executive Summary AsyncRAT is an open-source .NET remote access trojan (RAT) implemented in C# and first released publicly in 2019. AsyncRAT has since become widely adopted by criminal operators for persistent remote access, surveillance, and data theft. The malware supports remote command execution, file transfer, keylogging, screen capture, and credential harvesting, typically communicating with command-and-control […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/asyncrat-c2-activity-at-internet-scale/</guid>
-      <pubDate>Thu, 29 Jan 2026 21:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Voicemail Trap: German-Language Voicemail Lure Leads to Remote Access - Censys</title>
-      <link>https://censys.com/blog/voicemail-trap-german-language-voicemail-lure-leads-to-remote-access/</link>
-      <description>Executive Summary Introduction Censys observed 86 web properties delivering German-language voicemail themed lures that lead victims to download a BAT file, play a decoy audio message, and install Remotely RMM (remote monitoring and management). This emerging threat was first noted by Censys researchers on 01/12/26. Attack Chain Analysis 1. Voicemail Landing Page Victims are directed […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/voicemail-trap-german-language-voicemail-lure-leads-to-remote-access/</guid>
-      <pubDate>Mon, 02 Feb 2026 17:47:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hiding in Plain Sight: Tracking Bulletproof Hosting and Abused RDP Infrastructure - Censys</title>
-      <link>https://censys.com/blog/hiding-in-plain-sight-tracking-bulletproof-hosting-and-abused-rdp-infrastructure/</link>
-      <description>Executive Summary: What Is Bulletproof Hosting? Bulletproof hosting (often abbreviated as BPH) refers to hosting providers that knowingly enable malicious activity and consistently evade abuse complaints and takedown requests.  The operative word here is enable. Bulletproof infrastructure is not always the direct source of malicious traffic, but it plays a critical role in the cybercrime supply chain. […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/hiding-in-plain-sight-tracking-bulletproof-hosting-and-abused-rdp-infrastructure/</guid>
-      <pubDate>Tue, 03 Feb 2026 17:49:41 +0000</pubDate>
-    </item>
-    <item>
       <title>Prioritize What Matters: Introducing Cloud Asset Context in Censys ASM - Censys</title>
       <link>https://censys.com/blog/cloud-asset-context-in-censys-asm/</link>
       <description>Security analysts investigate and prioritize risks every day. But once you find a critical exposure, the next question is often the hardest: Who owns this, and who can fix it? Especially within large enterprise environments, that answer is rarely obvious. Cloud infrastructure is fragmented across hundreds of accounts, subscriptions, and projects. Ownership is spread across teams, […]</description>
       <guid isPermaLink="false">https://censys.com/blog/cloud-asset-context-in-censys-asm/</guid>
       <pubDate>Tue, 03 Feb 2026 18:14:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Malicious Notepad++ Network Infrastructure - Censys</title>
-      <link>https://censys.com/blog/npp-infra/</link>
-      <description>On February 2, 2026, Notepad++ published an update on the security incident they first disclosed in early December of 2025, confirming that their distribution infrastructure had been compromised between June and December 2025 and used to deliver a malicious installer to users downloading version 8.9.9. Subsequent research by Rapid7 tied this compromise to a campaign attributed to the Chinese […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/npp-infra/</guid>
-      <pubDate>Tue, 03 Feb 2026 18:42:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Odyssey Stealer: Inside a macOS Crypto-Stealing Operation - Censys</title>
-      <link>https://censys.com/blog/odyssey-stealer-inside-a-macos-crypto-stealing-operation/</link>
-      <description>What Is Odyssey Stealer? Odyssey Stealer is a macOS information stealer designed to steal cryptocurrencies. It operates as a Malware-as-a-Service (MaaS) platform with an affiliate-based model, meaning that the C2 infrastructure and admin panel are operated by a controlling group, while independent operators (affiliates) rent access in exchange for a share of the proceeds. Often […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/odyssey-stealer-inside-a-macos-crypto-stealing-operation/</guid>
-      <pubDate>Wed, 11 Feb 2026 18:49:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 03:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:02:30 +0000</lastBuildDate>
     <item>
       <title>Trimarc, 18 Months Later at TrustedSec</title>
       <link>https://trustedsec.com/blog/trimarc-18-months-later-at-trustedsec</link>
@@ -74,7 +74,7 @@
     <item>
       <title>NemesIIS: CVE-2026-142748, Detection, and Response</title>
       <link>https://trustedsec.com/blog/nemesiis-detection-and-response</link>
-      <description>&amp;lt;p&amp;gt;NemesIIS allows an unauthenticated attacker to execute code through ASP.NET Framework&amp;amp;#039;s runtime compilation pipeline. A single crafted HTTP request can cause the server to compile attacker-controlled source and run…&amp;lt;/p&amp;gt;</description>
+      <description>&amp;lt;p&amp;gt;NemesIIS (CVE-2026-142748) lets unauthenticated attackers run code on ASP.NET servers. In this blog, we cover how it works, detection and patching.&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/nemesiis-detection-and-response</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
     </item>

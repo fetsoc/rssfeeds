@@ -7,19 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 02:59:52 +0000</lastBuildDate>
-    <item>
-      <title>Readiness Checklist for Australia's SPF</title>
-      <link>https://www.netcraft.com/blog/spf-readiness-checklist-self-assess-against-australia-s-six-scam-prevention-principles</link>
-      <description>Prepare for Australia's Scams Prevention Framework with a practical readiness checklist.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/spf-readiness-checklist-self-assess-against-australia-s-six-scam-prevention-principles</guid>
-    </item>
-    <item>
-      <title>How to Report and Take Down a Phishing Domain</title>
-      <link>https://www.netcraft.com/blog/how-to-report-takedown-phishing-domain</link>
-      <description>Learn how to report a phishing domain, what information to gather first and how to escalate when a single abuse report isn't enough.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/how-to-report-takedown-phishing-domain</guid>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 00:01:30 +0000</lastBuildDate>
     <item>
       <title>Netcraft: Attackers don't publish an asset inventory</title>
       <link>https://www.netcraft.com/blog/attackers-dont-publish-an-asset-inventory</link>
@@ -241,6 +229,18 @@
       <link>https://www.netcraft.com/blog/your-ceo-is-being-impersonated.-what-should-you-do-next</link>
       <description>You've spotted an impersonation attack. Here's how to contain the attack, remove the infrastructure behind it, and catch the next one first.</description>
       <guid isPermaLink="false">https://www.netcraft.com/blog/your-ceo-is-being-impersonated.-what-should-you-do-next</guid>
+    </item>
+    <item>
+      <title>Netcraft 2027 Cybersecurity Predictions</title>
+      <link>https://www.netcraft.com/blog/netcraft-2027-cybersecurity-predictions</link>
+      <description>Netcraft experts predict how cybercrime will evolve in 2027, from AI-powered phishing and social engineering to emerging threats and proactive defense.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/netcraft-2027-cybersecurity-predictions</guid>
+    </item>
+    <item>
+      <title>UDRP Complaint vs. Phishing Takedown: When to Use Each</title>
+      <link>https://www.netcraft.com/blog/udrp-complaint-vs-phishing-takedown</link>
+      <description>A UDRP complaint recovers or cancels a domain. A phishing takedown disrupts live abuse. See when to use each and how to run both together.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/udrp-complaint-vs-phishing-takedown</guid>
     </item>
     <item>
       <title>Active Defense Blueprint: 2026 Digital Risk Strategy</title>
