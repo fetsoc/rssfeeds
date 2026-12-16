@@ -7,28 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 01:51:06 +0000</lastBuildDate>
-    <item>
-      <title>Node2Shell: Taking Over a Server with a Single Compressed Data File (CVE-2026-111497)</title>
-      <link>https://asec.ahnlab.com/en/96267/</link>
-      <description>Overview CVE-2026-111497, disclosed in October 2026, is an out-of-bounds write vulnerability in the Brotli decoder included in Node.js. Brotli is a compression algorithm developed by Google, primarily used to compress web transmission data or to decompress transmitted compressed data. When a web application receives data compressed with Brotli, the Brotli decoder decompresses it. However, if [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96267/</guid>
-      <pubDate>Wed, 28 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>September 2026 Threat Trend Report on APT Attacks (South Korea)</title>
-      <link>https://asec.ahnlab.com/en/96295/</link>
-      <description>Content AhnLab monitored APT (Advanced Persistent Threat) attacks targeting entities in Korea using its own infrastructure. This report summarizes the classification, statistics, and functional characteristics for each type of domestic APT attacks identified during the month of September 2026. Purpose and Scope The report outlines the distribution methods and execution types of APT attacks identified [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96295/</guid>
-      <pubDate>Thu, 29 Oct 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ransom &amp; Dark Web Issues Week 1, November 2026</title>
-      <link>https://asec.ahnlab.com/en/96414/</link>
-      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 1, November 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; FBI Seizes Domain of Bulletproof Hosting Service Virtualine Internal Data of a Saudi ERP and IT Solutions Company Offered for Sale Cyberattacks on Supermarket Refrigeration Systems Spread Across 12 European Countries OBSOFT Claims Data Extortion and Data Destruction [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96414/</guid>
-      <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:33:39 +0000</lastBuildDate>
     <item>
       <title>Analysis of Wpcdoor Attack Cases Spread via Korea-Based DVR Management Software</title>
       <link>https://asec.ahnlab.com/en/96477/</link>
@@ -65,6 +44,13 @@
       <pubDate>Wed, 11 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>October 2026 Threat Trend Report on Ransomware</title>
+      <link>https://asec.ahnlab.com/en/96734/</link>
+      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean &amp;#038; Global ransomware issues. The statistics were compiled based on AhnLab detection names and publicly available information from DLS (Dedicated Leaks [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96734/</guid>
+      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>October 2026 Dark Web Threat Actor Trend Report</title>
       <link>https://asec.ahnlab.com/en/96586/</link>
       <description>Note The October 2026 Dark Web Threat Actor Trend Report focuses on hacktivists, deep web and dark web activities, and publicly reported cyberattack incidents. It was noted that the factual accuracy of some of the content is difficult to verify independently. Major Issue From a hacktivist perspective, some pro-Russian hacktivist groups claimed to have carried [&amp;#8230;]</description>
@@ -83,13 +69,6 @@
       <link>https://asec.ahnlab.com/en/96574/</link>
       <description>Note In October 2026, widespread instances of database leaks, the sale of accounts and credentials, and the disclosure of source code were observed on dark web and deep web forums. The government, public sector, defense, finance, healthcare, telecommunications, distribution, Education sector, manufacturing, energy, and IT sectors were the primary targets; however, due to the nature [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96574/</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>October 2026 Threat Trend Report on Ransomware</title>
-      <link>https://asec.ahnlab.com/en/96734/</link>
-      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean &amp;#038; Global ransomware issues. The statistics were compiled based on AhnLab detection names and publicly available information from DLS (Dedicated Leaks [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96734/</guid>
       <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -198,6 +177,13 @@
       <pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport</title>
+      <link>https://asec.ahnlab.com/en/97144/</link>
+      <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests to verify shipping documents related to maritime transport. The email body contains a request to review the attached draft shipping documents and either approve them or reply with any revisions by the deadline, through which the [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97144/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>November 2026 Dark Web Breach Incident Trend Report</title>
       <link>https://asec.ahnlab.com/en/97133/</link>
       <description>Note The November 2026 Dark Web Breach Incident Trend Report is based primarily on data breach cases posted on deep web and dark web forums, as well as on Telegram. Since the nature of some sources makes it difficult to fully verify the accuracy of the information, the figures provided in the posts should be [&amp;#8230;]</description>
@@ -217,6 +203,20 @@
       <description>Note The November 2026 Dark Web Issue Trend Report summarizes major issues that occurred on the deep web and the dark web. Due to the nature of some sources, it may be difficult to fully verify the accuracy of certain information. Major Issue Four new cybercrime forums were identified, including one in Turkish. Some of [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97131/</guid>
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The files are locked, but where did the ransomware go?</title>
+      <link>https://asec.ahnlab.com/en/97153/</link>
+      <description>The names of South Korean companies have also appeared on a data leak site operated by the new ransomware group “Panzer.” Panzer employs a double extortion tactic: it demands money in exchange for file recovery while threatening to release the stolen information. Depending on the threat actor’s settings, the encryption extension and ransom note can [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97153/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 3, December 2026</title>
+      <link>https://asec.ahnlab.com/en/97151/</link>
+      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 3, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; GUNRA Claims Ransomware Attack on a South Korean Automotive Parts Manufacturer The Gentlemen Claims Ransomware Attack on a Japanese ERP Software Company Europol Disrupts Over 300 Akira Ransomware Servers and Domains New Data Extortion Group Gorgona Lists 11 [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97151/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

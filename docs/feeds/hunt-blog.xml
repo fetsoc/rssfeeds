@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/hunt-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 01:46:31 +0000</lastBuildDate>
-    <item>
-      <title>Fake Homebrew Pages Deliver Cuckoo Stealer via ClickFix | macOS Threat Hunting Analysis</title>
-      <link>https://hunt.io/blog/fake-homebrew-clickfix-cuckoo-stealer-macos</link>
-      <description>Technical analysis of a ClickFix campaign delivering Cuckoo Stealer through fake Homebrew typosquat domains. Includes infrastructure pivots, HuntSQL queries, C2 details, persistence, and more.</description>
-      <guid isPermaLink="false">https://hunt.io/blog/fake-homebrew-clickfix-cuckoo-stealer-macos</guid>
-      <pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:31:05 +0000</lastBuildDate>
     <item>
       <title>Reimagining Hunt.io: Built around our infrastructure-first approach to threat intelligence.</title>
       <link>https://hunt.io/blog/reimagining-huntio</link>
@@ -357,6 +350,13 @@
       <description>We tracked NemesIIS exploitation across 203 exposed open directories and 30,322 files, from multiple operators, with confirmed post-exploitation on real victims.</description>
       <guid isPermaLink="false">https://hunt.io/blog/nemesiis-cve-2026-142748-exploitation-open-directories</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hunting Known and Unknown AI Offensive Frameworks: A Practical Field Guide</title>
+      <link>https://hunt.io/blog/hunting-ai-offensive-frameworks</link>
+      <description>The names keep changing, the infrastructure doesn't. Hunt offensive AI frameworks, named and unnamed, by their certs, ports, open directories and prompt strings with HuntSQL.</description>
+      <guid isPermaLink="false">https://hunt.io/blog/hunting-ai-offensive-frameworks</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

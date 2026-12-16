@@ -7,84 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 00:01:35 +0000</lastBuildDate>
-    <item>
-      <title>The TL;DR on Certificate Hygiene and Why It’s Important for your Website Availability - Censys</title>
-      <link>https://censys.com/blog/cert-hygiene-and-website-availability/</link>
-      <description>Have you ever visited a website and you see this instead of the webpage? If you’re like most folks, you do what your browser says and you “STOP!” What does a warning like this tell you anyway? Well, it can be a number of things, which we will flush out in more detail later in […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/cert-hygiene-and-website-availability/</guid>
-      <pubDate>Fri, 05 Mar 2021 21:09:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Custom attribution for your attack surface using the Censys Python CLI - Censys</title>
-      <link>https://censys.com/blog/custom-attribution-for-your-attack-surface-using-the-censys-python-cli/</link>
-      <description>Overview Censys has introduced a new add-seeds CLI command for the censys-python project that enables customers to automate adding seeds to their attack surface based on search terms from Censys Search. This is an extremely powerful means of customizing your attack surface. Finding unknowns is hard An organization’s attack surface can be complex. With hosts […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/custom-attribution-for-your-attack-surface-using-the-censys-python-cli/</guid>
-      <pubDate>Thu, 19 Aug 2021 19:32:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>1, 2, 3 Owned: New Microsoft Exchange Vulnerabilities - Censys</title>
-      <link>https://censys.com/blog/new-microsoft-exchange-vulnerabilities-proxyshell-blog/</link>
-      <description>Chained vulnerabilities lead to remote command execution Authors: Mark Ellzey, Greg Gaylor  What is the Issue? The ProxyLogon vulnerabilities, publicly disclosed in March and discussed in our blog post Microsoft Exchange 0-day Vulnerabilities, have since been patched, but a similar Microsoft Exchange attack has been discovered. DEVCORE Researcher “Orange Tsai” published their findings of a […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/new-microsoft-exchange-vulnerabilities-proxyshell-blog/</guid>
-      <pubDate>Tue, 24 Aug 2021 19:30:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Censys Blue Team Series: How to Increase Network Alert Triage Efficiency with Censys ASM’s Outside-In Visibility - Censys</title>
-      <link>https://censys.com/blog/how-to-increase-network-alert-triage-efficiency-with-censys-attack-surface-management-platform/</link>
-      <description>Issue: The mapping of external Network Address Translations (NATs) to internal infrastructure can be challenging for defenders. Oftentimes requiring complex data joins across multiple disparate logging resources. This gap of visibility presents itself when investigating threat signatures that hit external NATs and are routed to underlying infrastructure. In most cases just knowing if the underlying […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/how-to-increase-network-alert-triage-efficiency-with-censys-attack-surface-management-platform/</guid>
-      <pubDate>Fri, 08 Oct 2021 07:06:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Think Like an Attacker: The Importance of ASM in SaaS Cloud Security - Censys</title>
-      <link>https://censys.com/blog/think-like-an-attacker-the-importance-of-asm-in-saas-cloud-security/</link>
-      <description>Cyber attackers are crawling the Internet constantly, looking for any vulnerabilities to exploit within organizations’ Internet-facing and cloud assets. Organizations and their security teams implement cloud data protection solutions, but unknown — and unsecured — assets remain. How can companies prevent and protect from attacks in a comprehensive way? They need to think like an […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/think-like-an-attacker-the-importance-of-asm-in-saas-cloud-security/</guid>
-      <pubDate>Wed, 13 Jul 2022 17:20:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>At Censys, Innovation Takes Center Stage - Censys</title>
-      <link>https://censys.com/blog/at-censys-innovation-takes-center-stage/</link>
-      <description>The air was electric at Censys’ first in-person all-company event since the pandemic. It was also our first all-out multi-day hackathon event. This year’s theme: Integrate &amp; Innovate. Engineers from all teams came together in exciting new ways, even roping in some sales, marketing, and product folks along the way. This week, we eschewed tradition […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/at-censys-innovation-takes-center-stage/</guid>
-      <pubDate>Wed, 20 Jul 2022 17:41:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Russian Ransomware C2 Network Discovered in Censys Data - Censys</title>
-      <link>https://censys.com/blog/russian-ransomware-c2-network-discovered-in-censys-data/</link>
-      <description>Around June 24 2022, out of over 4.7 million hosts Censys observed in Russia, Censys discovered two Russian hosts containing an exploitation tool, Metasploit, and Command and Control (C2) tool, Deimos C2. Historical analysis indicated one of these Russian hosts also used the tool PoshC2. These tools allow penetration testers and hackers to gain access […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/russian-ransomware-c2-network-discovered-in-censys-data/</guid>
-      <pubDate>Thu, 21 Jul 2022 15:59:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Closing the Security Gap with ASM: Start with Complete Visibility - Censys</title>
-      <link>https://censys.com/blog/close-security-gaps-attack-surface-management/</link>
-      <description>Information Technology (IT) and Information Security (IS) teams have a number of predetermined steps and workflows in place for threat detection and response. Unfortunately, these workflows are often limited by common factors and are not as seamless or effective as they could be with the right tools in place. In fact, many IS and IT […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/close-security-gaps-attack-surface-management/</guid>
-      <pubDate>Fri, 22 Jul 2022 16:37:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Understanding the ASM Alphabet Soup - Censys</title>
-      <link>https://censys.com/blog/censys-glossary/</link>
-      <description>If you were at Black Hat this year, or if you’ve been doing your homework online on the Internet at all, you’ve probably terms like EASM, ASM, Exposure Management, Attack Surface, and the many other variations that seem to be coming out of the woodwork. Are these tools? Capabilities? Or just the latest marketing […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/censys-glossary/</guid>
-      <pubDate>Sat, 17 Sep 2022 00:04:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Uncover More with Attack Surface Management Inventory Search - Censys</title>
-      <link>https://censys.com/blog/attack-surface-management-inventory-search/</link>
-      <description>A brief history of Censys Search Censys continually scans the entire public IPv4 address space using automatic protocol detection to present the most accurate representation of the internet’s current state. This means that we see the internet for what it is: the good, the bad, and the ugly. Just this year we launched a report […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/attack-surface-management-inventory-search/</guid>
-      <pubDate>Fri, 23 Sep 2022 16:29:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Censys ASM Delivers ROI for an International Real Estate Company - Censys</title>
-      <link>https://censys.com/blog/how-censys-asm-delivers-roi-for-an-international-real-estate-company/</link>
-      <description>When a public real estate company realized they lacked a comprehensive cloud inventory and found evidence of infection, they leveraged the Censys Attack Surface Management platform to gain greater visibility into all of their Internet-based assets. Since partnering with Censys, the company achieved a full view of their attack surface and generated significant ROI. Key […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/how-censys-asm-delivers-roi-for-an-international-real-estate-company/</guid>
-      <pubDate>Mon, 03 Oct 2022 16:35:20 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:32:42 +0000</lastBuildDate>
     <item>
       <title>The Evolution of the Zero Trust Framework: The Origins - Censys</title>
       <link>https://censys.com/blog/the-evolution-of-the-zero-trust-framework-the-origins/</link>
@@ -107,11 +30,74 @@
       <pubDate>Fri, 16 Jun 2023 18:44:42 +0000</pubDate>
     </item>
     <item>
+      <title>The Top 5 Benefits of More Queries and Results - Censys</title>
+      <link>https://censys.com/blog/the-top-5-benefits-of-more-queries-and-results/</link>
+      <description>Unleash the power of Censys Search with more queries &amp; results pages. Learn how upgraded Solo &amp; Teams packages unlock deeper internet intelligence insights.</description>
+      <guid isPermaLink="false">https://censys.com/blog/the-top-5-benefits-of-more-queries-and-results/</guid>
+      <pubDate>Wed, 31 Jan 2024 03:18:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Proactive Cybersecurity: How to Achieve NIST CSF 2.0 Objectives with Censys - Censys</title>
+      <link>https://censys.com/blog/proactive-cybersecurity-how-to-achieve-nist-csf-2-0-objectives-with-censys/</link>
+      <description>Discover how the Censys Internet Intelligence Platform aligns with NIST CSF 2.0 to manage cybersecurity risks, reduce your attack surface, and strengthen your organization's security posture.</description>
+      <guid isPermaLink="false">https://censys.com/blog/proactive-cybersecurity-how-to-achieve-nist-csf-2-0-objectives-with-censys/</guid>
+      <pubDate>Thu, 20 Jun 2024 19:45:49 +0000</pubDate>
+    </item>
+    <item>
       <title>June 20: Improper Authentication Vulnerability in ASUS Routers - Censys</title>
       <link>https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</link>
       <description>Critical ASUS router vulnerability CVE-2024-3080 (CVSS 9.8) exposes 157K+ devices to authentication bypass. See affected models, global exposure data, and detection queries from Censys.</description>
       <guid isPermaLink="false">https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</guid>
       <pubDate>Thu, 20 Jun 2024 22:07:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Connect with Experts and Join the Discussion in the New Censys Community - Censys</title>
+      <link>https://censys.com/blog/connect-with-experts-and-join-the-discussion-in-the-new-censys-community/</link>
+      <description>Join the new Censys Community! Connect with fellow users, discover powerful Search &amp; ASM queries, access discussion forums, and share Attack Surface Management best practices. Sign up free today!</description>
+      <guid isPermaLink="false">https://censys.com/blog/connect-with-experts-and-join-the-discussion-in-the-new-censys-community/</guid>
+      <pubDate>Tue, 16 Jul 2024 16:00:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Securing FinServ: Exploring Cybersecurity Challenges in Financial Services - Censys</title>
+      <link>https://censys.com/blog/securing-finserv-exploring-cybersecurity-challenges-in-financial-services/</link>
+      <description>Discover the top cybersecurity challenges facing financial services firms and how FinServ threat intelligence teams can stay ahead of rising cyber attacks and protect high-value data.</description>
+      <guid isPermaLink="false">https://censys.com/blog/securing-finserv-exploring-cybersecurity-challenges-in-financial-services/</guid>
+      <pubDate>Fri, 19 Jul 2024 20:48:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Censys ASM Is Your Best Line of Defense Against Ransomware - Censys</title>
+      <link>https://censys.com/blog/why-censys-asm-is-your-best-line-of-defense-against-ransomware/</link>
+      <description>Ransomware accounts for 30% of cyber incidents with $270B+ in losses. Learn how exposed public-facing assets are the #1 entry point and how to reduce your attack surface.</description>
+      <guid isPermaLink="false">https://censys.com/blog/why-censys-asm-is-your-best-line-of-defense-against-ransomware/</guid>
+      <pubDate>Mon, 12 Aug 2024 19:15:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Top Targets: The Impact of Ransomware on Manufacturing - Censys</title>
+      <link>https://censys.com/blog/top-targets-the-impact-of-ransomware-on-manufacturing/</link>
+      <description>Manufacturing leads ransomware attacks in H1 2024 with 281 victims. Learn key findings from GRF's report and how to protect your attack surface from threats.</description>
+      <guid isPermaLink="false">https://censys.com/blog/top-targets-the-impact-of-ransomware-on-manufacturing/</guid>
+      <pubDate>Thu, 29 Aug 2024 21:54:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Does the Best Data Really Mean? - Censys</title>
+      <link>https://censys.com/blog/what-does-the-best-data-really-mean/</link>
+      <description>Censys surpasses one trillion scans, setting the standard for internet intelligence. Discover how the Censys Internet Map delivers unmatched coverage, accuracy &amp; real-time visibility.</description>
+      <guid isPermaLink="false">https://censys.com/blog/what-does-the-best-data-really-mean/</guid>
+      <pubDate>Tue, 08 Oct 2024 16:03:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Closer Look at Healthcare Cybersecurity Trends: New Research Shared at Health-ISAC Fall Americas Summit - Censys</title>
+      <link>https://censys.com/blog/a-closer-look-at-healthcare-cybersecurity-trends-new-research-shared-at-health-isac-fall-americas-summit/</link>
+      <description>Censys reveals cybersecurity risks across 500,000+ healthcare assets. Discover critical vulnerabilities, cyber hygiene gaps, and misconfigurations threatening patient data.</description>
+      <guid isPermaLink="false">https://censys.com/blog/a-closer-look-at-healthcare-cybersecurity-trends-new-research-shared-at-health-isac-fall-americas-summit/</guid>
+      <pubDate>Thu, 05 Dec 2024 17:09:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is Your Next Breach Coming From a Minecraft Server? - Censys</title>
+      <link>https://censys.com/blog/is-your-next-breach-coming-from-a-minecraft-server/</link>
+      <description>Discover how rogue Minecraft servers on corporate infrastructure pose serious security risks. Learn how Censys Attack Surface Management and Censys Search detect hidden threats.</description>
+      <guid isPermaLink="false">https://censys.com/blog/is-your-next-breach-coming-from-a-minecraft-server/</guid>
+      <pubDate>Wed, 11 Dec 2024 11:00:35 +0000</pubDate>
     </item>
     <item>
       <title>How the New White House Executive Order Can Up-Level the U.S. Cyber Game - Censys</title>
@@ -205,6 +191,13 @@
       <pubDate>Wed, 23 Apr 2025 10:48:00 +0000</pubDate>
     </item>
     <item>
+      <title>Securing Federal Cloud Environments: CISA SCuBA Guidelines and Censys Solutions - Censys</title>
+      <link>https://censys.com/blog/securing-federal-cloud-environments-cisa-scuba-guidelines-and-censys-solutions/</link>
+      <description>CISA's BOD 25-01 mandates secure cloud practices for federal agencies. Learn how SCuBA baselines and cloud security hygiene defend against evolving threats.</description>
+      <guid isPermaLink="false">https://censys.com/blog/securing-federal-cloud-environments-cisa-scuba-guidelines-and-censys-solutions/</guid>
+      <pubDate>Wed, 30 Apr 2025 16:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Evidence-Based Security Is Just Better Security: How to Accelerate Your Risk Triage and Response - Censys</title>
       <link>https://censys.com/blog/evidence-based-security-is-just-better-security-how-to-accelerate-your-risk-triage-and-response/</link>
       <description>Censys Risk Evidence cuts alert triage time by explaining why risks fired with clear, linked scan data. Reduce false positives and accelerate threat detection in your SOC.</description>
@@ -224,6 +217,13 @@
       <description>Putting Exploits into Context  Understanding which vulnerabilities matter most can be a daunting task. The new CVE Exploit Context feature in Censys ASM changes that by offering clear, actionable insight into which CVEs are truly dangerous and exploited by attackers in the wild. What Is CVE Exploit Context?  CVE Exploit Context delivers  threat intelligence context on […]</description>
       <guid isPermaLink="false">https://censys.com/blog/asm-cve-exploit-context/</guid>
       <pubDate>Tue, 17 Jun 2025 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the new Censys MCP Server - Censys</title>
+      <link>https://censys.com/blog/introducing-the-new-censys-mcp-server/</link>
+      <description>Censys MCP Server gives AI agents real-time access to the Censys Internet Map. Hunt threats, triage incidents &amp; automate security workflows at machine speed—no custom code required.</description>
+      <guid isPermaLink="false">https://censys.com/blog/introducing-the-new-censys-mcp-server/</guid>
+      <pubDate>Mon, 21 Jul 2025 22:50:00 +0000</pubDate>
     </item>
     <item>
       <title>Maximize Cloud Visibility and Security: How the Censys ASM + Wiz Integration Closes the Gaps - Censys</title>

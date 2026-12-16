@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 01:51:05 +0000</lastBuildDate>
-    <item>
-      <title>DORA for SOC Teams: 10 Requirements That Turn into Actual Security Work</title>
-      <link>https://any.run/cybersecurity-blog/dora-for-soc-teams/</link>
-      <description>&lt;p&gt;Under the Digital Operational Resilience Act (DORA), financial entities need to demonstrate how effectively they detect, investigate, and respond to ICT-related incidents. For SOC teams, this means greater pressure to identify threats early, make accurate decisions, and document findings within regulatory deadlines. What does DORA compliance look like in everyday SOC operations? This guide breaks [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/dora-for-soc-teams/"&gt;DORA for SOC Teams: 10 Requirements That Turn into Actual Security Work&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/dora-for-soc-teams/</guid>
-      <pubDate>Wed, 25 Nov 2026 09:18:07 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:33:37 +0000</lastBuildDate>
     <item>
       <title>Major Cyber Attacks in November 2026:  5 Threats That Put US Businesses at Financial and Operational Risk</title>
       <link>https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/g2-awards-winter-2027/"&gt;ANY.RUN Celebrates Continued G2 Recognition With New Awards&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/g2-awards-winter-2027/</guid>
       <pubDate>Tue, 15 Dec 2026 12:19:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to Get More from Your Security Investments with Actionable Threat Intelligence</title>
+      <link>https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/</link>
+      <description>&lt;p&gt;Security leaders face more and more pressure to expand detection coverage and improve SOC performance without a proportional increase in security spending. This makes getting more value from existing security investments a strategic priority. The effectiveness of security tools depends on both their technological capabilities and the quality, coverage, and relevance of the data they [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/"&gt;How to Get More from Your Security Investments with Actionable Threat Intelligence&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:55:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 01:51:07 +0000</lastBuildDate>
-    <item>
-      <title>NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</link>
-      <description>&lt;p&gt;Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 16:33:41 +0000</lastBuildDate>
     <item>
       <title>NemesIIS - Check your servers with Sophos AI Threat Hunter</title>
       <link>https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</link>
@@ -70,6 +63,13 @@
       <description>&lt;p&gt;AI has not created new classes of attack. It has shortened the clock on the old ones, and enterprise patching and incident response were built for a slower clock. In 2025, nearly 29% of newly exploited vulnerabilities were attacked on or before the day they were published, attackers took 34 minutes on average to move laterally (4 at the fastest), the fastest data theft took 6 minutes, and the median enterprise took 43 days to fully patch a known-exploited flaw. This article lays out that speed gap with current data, reviews documented AI-enabled attacks, maps the response to common frameworks, and describes how to close the gap in vulnerability management and incident response. The core argument: stop trying to recognize AI-made content and start shrinking your own time to patch, detect and contain.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity</title>
+      <link>https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity</link>
+      <description>&lt;p&gt;With experienced incident responders in short supply, the time to line up MDR, an IR retainer, and a response plan is before an attack, not during one.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
