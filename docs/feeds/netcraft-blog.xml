@@ -7,13 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 00:01:30 +0000</lastBuildDate>
-    <item>
-      <title>Netcraft: Attackers don't publish an asset inventory</title>
-      <link>https://www.netcraft.com/blog/attackers-dont-publish-an-asset-inventory</link>
-      <description>Why public threat feeds aren't enough: Learn how proprietary intelligence helps uncover hidden phishing attacks, cloaked infrastructure, and cyber threats before they cause harm.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/attackers-dont-publish-an-asset-inventory</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 01:50:10 +0000</lastBuildDate>
     <item>
       <title>Threat Actors Hosting Lure Documents on Legitimate Platforms</title>
       <link>https://www.netcraft.com/blog/secure-document-lures-hosted-on-legitimate-platforms</link>
@@ -241,6 +235,12 @@
       <link>https://www.netcraft.com/blog/udrp-complaint-vs-phishing-takedown</link>
       <description>A UDRP complaint recovers or cancels a domain. A phishing takedown disrupts live abuse. See when to use each and how to run both together.</description>
       <guid isPermaLink="false">https://www.netcraft.com/blog/udrp-complaint-vs-phishing-takedown</guid>
+    </item>
+    <item>
+      <title>Netcraft Exposes Fake Christmas Giveaways and Surveys</title>
+      <link>https://www.netcraft.com/blog/holiday-giveaway-phishing-leads-to-fake-surveys</link>
+      <description>Netcraft uncovers Christmas giveaway scams impersonating trusted brands, using fake surveys and prize offers to lure users into sharing links and viewing ads.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/holiday-giveaway-phishing-leads-to-fake-surveys</guid>
     </item>
     <item>
       <title>Active Defense Blueprint: 2026 Digital Risk Strategy</title>

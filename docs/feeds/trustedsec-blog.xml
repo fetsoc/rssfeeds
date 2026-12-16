@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 00:02:30 +0000</lastBuildDate>
-    <item>
-      <title>Trimarc, 18 Months Later at TrustedSec</title>
-      <link>https://trustedsec.com/blog/trimarc-18-months-later-at-trustedsec</link>
-      <description>&amp;lt;p&amp;gt;Eighteen months after Trimarc joined TrustedSec, the work speaks for itself. In this blog, we reflect on Trimarc’s integration into TrustedSec and what it means for customers, services, and ongoing research.&amp;lt;/p&amp;gt;</description>
-      <guid isPermaLink="false">https://trustedsec.com/blog/trimarc-18-months-later-at-trustedsec</guid>
-      <pubDate>Thu, 22 Oct 2026 04:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 01:51:05 +0000</lastBuildDate>
     <item>
       <title>What is CUI? A Contractor’s Perspective</title>
       <link>https://trustedsec.com/blog/what-is-cui-a-contractors-perspective</link>
@@ -77,6 +70,13 @@
       <description>&amp;lt;p&amp;gt;NemesIIS (CVE-2026-142748) lets unauthenticated attackers run code on ASP.NET servers. In this blog, we cover how it works, detection and patching.&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/nemesiis-detection-and-response</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hello and Goodbye: Extracting WHfB Keys and PINs</title>
+      <link>https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins</link>
+      <description>&amp;lt;p&amp;gt;Passwordless authentication still depends on keys, and where those keys live matters. In this blog, we show how software-stored WHfB keys can be extracted and how TPM-backed keys and stronger PINs protect against it.&amp;lt;/p&amp;gt;</description>
+      <guid isPermaLink="false">https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

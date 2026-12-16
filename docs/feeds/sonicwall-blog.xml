@@ -7,13 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 00:01:27 +0000</lastBuildDate>
-    <item>
-      <title>%%title%% %%page%%</title>
-      <link>https://www.sonicwall.com/blog/understanding-the-mitre-attck-framework-and-evaluations-part-1</link>
-      <description>MITRE ATT&amp;CK helps secure networks against known and emerging threats. Here’s how it works — and how it can help you.</description>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/understanding-the-mitre-attck-framework-and-evaluations-part-1</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 01:50:07 +0000</lastBuildDate>
     <item>
       <title>The SOC Van Pelt Report: Taking Football back to 1905</title>
       <link>https://www.sonicwall.com/blog/the-soc-van-pelt-report-the-bucs-didn-t-complete-a-single-pass-and-won-</link>
@@ -138,6 +132,12 @@
       <title>Microsoft Security Bulletin Coverage for December 2026</title>
       <link>https://www.sonicwall.com/blog/microsoft-security-bulletin-coverage-for-december-2026</link>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/microsoft-security-bulletin-coverage-for-december-2026</guid>
+    </item>
+    <item>
+      <title>Java4Shell OpenJDK Base64 Heap Overflow - CVE-2026-114938</title>
+      <link>https://www.sonicwall.com/blog/java4shell-openjdk-hotspot-avx-512-base64-decoder-heap-overflow</link>
+      <description>High-severity CVSS 8.1 heap overflow in the OpenJDK AVX-512 Base64 decoder enables pre-auth DoS or RCE in Java services. SonicWall IPS signatures available.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/java4shell-openjdk-hotspot-avx-512-base64-decoder-heap-overflow</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>

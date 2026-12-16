@@ -7,23 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 00:02:30 +0000</lastBuildDate>
-    <item>
-      <title>Holiday Lures, Real Threats: 5 Thanksgiving and Black Friday Campaigns from 2026</title>
-      <link>https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/</link>
-      <description>&lt;p&gt;The holiday season brings a surge of invitations, promotional offers, and shared documents — all familiar ways for cybercriminals to disguise malicious activity. During the 2026 Thanksgiving and Black Friday season, ANY.RUN analysts investigated five cases involving fake corporate invitations, e-cards, healthcare surveys, promotional newsletters, and discount coupons. The campaigns aimed to steal credentials, collect [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/"&gt;Holiday Lures, Real Threats: 5 Thanksgiving and Black Friday Campaigns from 2026&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/</guid>
-      <pubDate>Mon, 23 Nov 2026 15:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>LATAM’s Financial Fraud Ecosystem: Key Threats and Strategies for Business Protection</title>
-      <link>https://any.run/cybersecurity-blog/latams-financial-fraud/</link>
-      <description>&lt;p&gt;Editor’s note: The current article is authored by Clandestine, threat researcher and threat hunter. You can find Clandestine on X. Taking down a banking Trojan does not necessarily stop financial fraud. Cybercriminals can switch malware families, reuse existing infrastructure, and exploit legitimate software to keep their operations running. In LATAM, this adaptability creates a persistent [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/latams-financial-fraud/"&gt;LATAM’s Financial Fraud Ecosystem: Key Threats and Strategies for Business Protection&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/latams-financial-fraud/</guid>
-      <pubDate>Tue, 24 Nov 2026 09:44:36 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 01:51:05 +0000</lastBuildDate>
     <item>
       <title>DORA for SOC Teams: 10 Requirements That Turn into Actual Security Work</title>
       <link>https://any.run/cybersecurity-blog/dora-for-soc-teams/</link>
@@ -87,6 +71,22 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/annual-report-2026/"&gt;2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/annual-report-2026/</guid>
       <pubDate>Thu, 10 Dec 2026 09:31:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year</title>
+      <link>https://any.run/cybersecurity-blog/holiday-phishing-2026/</link>
+      <description>&lt;p&gt;A corporate Christmas dinner invitation could conceal a credential theft attempt. A seemingly harmless New Year greeting could lead to the installation of remote access software. During the holiday season, familiar business communications give attackers new opportunities to blend in. Meanwhile, SOCs must investigate suspicious activity with potentially fewer analysts on duty, while MSSPs face [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/holiday-phishing-2026/"&gt;Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/holiday-phishing-2026/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:21:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>ANY.RUN Celebrates Continued G2 Recognition With New Awards</title>
+      <link>https://any.run/cybersecurity-blog/g2-awards-winter-2027/</link>
+      <description>&lt;p&gt;We are excited to share more good news as 2026 draws to a close! ANY.RUN has earned new awards in the latest G2 reports, including the titles of Leader, Best Usability, Most Implementable. What makes these awards especially meaningful is that they reflect the experiences of real security teams using our solutions to tackle everyday [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/g2-awards-winter-2027/"&gt;ANY.RUN Celebrates Continued G2 Recognition With New Awards&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/g2-awards-winter-2027/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:19:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
