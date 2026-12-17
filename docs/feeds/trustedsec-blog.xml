@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 12:11:47 +0000</lastBuildDate>
-    <item>
-      <title>What is CUI? A Contractor’s Perspective</title>
-      <link>https://trustedsec.com/blog/what-is-cui-a-contractors-perspective</link>
-      <description>&amp;lt;p&amp;gt;Three questions every government contractor should be able to answer about CUI—how to identify it, when to mark it, and how to handle it correctly. In this blog, we answer all three from a contractor’s perspective.&amp;lt;/p&amp;gt;</description>
-      <guid isPermaLink="false">https://trustedsec.com/blog/what-is-cui-a-contractors-perspective</guid>
-      <pubDate>Tue, 27 Oct 2026 04:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 21:42:32 +0000</lastBuildDate>
     <item>
       <title>The Quiet Phase: Why Active Directory Group Enumeration Deserves Your Attention</title>
       <link>https://trustedsec.com/blog/the-quiet-phase-active-directory-group-enumeration</link>
@@ -77,6 +70,13 @@
       <description>&amp;lt;p&amp;gt;Passwordless authentication still depends on keys, and where those keys live matters. In this blog, we show how software-stored WHfB keys can be extracted and how TPM-backed keys and stronger PINs protect against it.&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins</guid>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Getting Started With Microsoft Cloud Services</title>
+      <link>https://trustedsec.com/blog/getting-started-microsoft-cloud-services</link>
+      <description>&amp;lt;p&amp;gt;Adopting Microsoft cloud services is not the same as securing them. In this blog, we share lessons learned moving from penetration testing to hardening Microsoft 365 environments, from licensing to Conditional Access.&amp;lt;/p&amp;gt;</description>
+      <guid isPermaLink="false">https://trustedsec.com/blog/getting-started-microsoft-cloud-services</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
