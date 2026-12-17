@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 23:40:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:03:09 +0000</lastBuildDate>
     <item>
       <title>Threat Actors Hosting Lure Documents on Legitimate Platforms</title>
       <link>https://www.netcraft.com/blog/secure-document-lures-hosted-on-legitimate-platforms</link>

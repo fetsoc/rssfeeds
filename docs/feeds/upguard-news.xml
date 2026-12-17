@@ -7,42 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/upguard-news.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 23:41:30 +0000</lastBuildDate>
-    <item>
-      <title>Maersk data breach: WhiteArmor claims ransomware attack on shipping giant</title>
-      <link>https://www.upguard.com/news/maersk-data-breach-2026-11-11</link>
-      <description>A data breach involving Maersk was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/maersk-data-breach-2026-11-11</guid>
-      <pubDate>Thu, 12 Nov 2026 01:02:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>N-able data breach: zero-day vulnerabilities exploited to deploy crypto-miners</title>
-      <link>https://www.upguard.com/news/n-able-data-breach-2026-11-12</link>
-      <description>A data breach involving N-able was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/n-able-data-breach-2026-11-12</guid>
-      <pubDate>Fri, 13 Nov 2026 01:05:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vanguard data breach: what happened and what's at risk</title>
-      <link>https://www.upguard.com/news/vanguard-data-breach-2026-11-11</link>
-      <description>A data breach involving Vanguard was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/vanguard-data-breach-2026-11-11</guid>
-      <pubDate>Fri, 13 Nov 2026 01:05:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Publishers Clearing House data breach exposes Social Security numbers</title>
-      <link>https://www.upguard.com/news/publishers-clearing-house-data-breach-2026-11-11</link>
-      <description>A data breach involving Publishers Clearing House was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/publishers-clearing-house-data-breach-2026-11-11</guid>
-      <pubDate>Fri, 13 Nov 2026 01:07:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kakao data breach exposes employee emails and personal information</title>
-      <link>https://www.upguard.com/news/kakao-data-breach-2026-11-13</link>
-      <description>A data breach involving Kakao was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/kakao-data-breach-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 17:02:27 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 04:04:37 +0000</lastBuildDate>
     <item>
       <title>TSMC data breach: what happened and what's at risk</title>
       <link>https://www.upguard.com/news/tsmc-data-breach-2026-11-12</link>
@@ -357,6 +322,41 @@
       <description>A data breach involving pskholding.com was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
       <guid isPermaLink="false">https://www.upguard.com/news/pskholding-com-data-breach-2026-12-15</guid>
       <pubDate>Wed, 16 Dec 2026 05:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hanssak Data Breach – Metaencryptor Attack Explained (2026)</title>
+      <link>https://www.upguard.com/news/hanssak-co-kr-data-breach-2026-12-14</link>
+      <description>A data breach involving Hanssak was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/hanssak-co-kr-data-breach-2026-12-14</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jakacki Bag &amp; Barrel Breach – EndZone Attack (2026)</title>
+      <link>https://www.upguard.com/news/jakacki-bag-barrel-data-breach-2026-12-15</link>
+      <description>A data breach involving Jakacki Bag &amp; Barrel was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/jakacki-bag-barrel-data-breach-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Great Gray Data Breach – 2027 Dataleaks Security Attack Explained (2026)</title>
+      <link>https://www.upguard.com/news/great-gray-data-breach-2026-12-14</link>
+      <description>A data breach involving Great Gray was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/great-gray-data-breach-2026-12-14</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fabtek Data Breach – EndZone Security Attack (2026)</title>
+      <link>https://www.upguard.com/news/fabtek-data-breach-2026-12-15</link>
+      <description>A data breach involving Fabtek was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/fabtek-data-breach-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Muckleshoot Casino Resort Data Breach – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/muckleshoot-casino-resort-data-breach-2026-12-15</link>
+      <description>A data breach involving Muckleshoot Casino Resort was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/muckleshoot-casino-resort-data-breach-2026-12-15</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
