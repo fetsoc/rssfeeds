@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/slimkql-main-folder-commits.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 04:03:03 +0000</lastBuildDate>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/82bf3a871dc5c20247adb5198e05be6c04024389</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/82bf3a871dc5c20247adb5198e05be6c04024389</guid>
-      <pubDate>Mon, 09 Nov 2026 14:20:25 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 12:10:42 +0000</lastBuildDate>
     <item>
       <title>Add files via upload</title>
       <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/2497f64fdf00799710ba6e62b7f3b5960515e025</link>
@@ -151,6 +144,13 @@ Added KQL query for detecting potential exploitation of CVE-2026-145693, excludi
 This KQL script hunts for NEMESIIS Autohunt Worm activity by analyzing network events for specific C2 domains and ports.&lt;/pre&gt;</description>
       <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/ec56362d0bb5835838293deee357b87aff8a02e9</guid>
       <pubDate>Wed, 16 Dec 2026 07:06:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add KQL query for PHP Radar detection</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/06a68fe6a154140fcfd276993b5b593ca6c9dcb5</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add KQL query for PHP Radar detection&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/06a68fe6a154140fcfd276993b5b593ca6c9dcb5</guid>
+      <pubDate>Thu, 17 Dec 2026 08:43:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 04:04:39 +0000</lastBuildDate>
-    <item>
-      <title>Analysis of Wpcdoor Attack Cases Spread via Korea-Based DVR Management Software</title>
-      <link>https://asec.ahnlab.com/en/96477/</link>
-      <description>On October 27, 2026, Huntress disclosed a case of malware distribution that exploited DVR management software. [1] The company targeted in this incident was a Korean firm that develops products such as CCTV and DVR systems, and according to the company’s ASD logs, infection logs were also confirmed in Korea. Given that malware of the [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96477/</guid>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 12:11:52 +0000</lastBuildDate>
     <item>
       <title>October 2026: Security Issues in the Korean &amp; Global Financial Sectors</title>
       <link>https://asec.ahnlab.com/en/96884/</link>
@@ -217,6 +210,13 @@
       <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 3, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; GUNRA Claims Ransomware Attack on a South Korean Automotive Parts Manufacturer The Gentlemen Claims Ransomware Attack on a Japanese ERP Software Company Europol Disrupts Over 300 Akira Ransomware Servers and Domains New Data Extortion Group Gorgona Lists 11 [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97151/</guid>
       <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analysis of the NemesIIS (CVE-2026-142748) Vulnerability</title>
+      <link>https://asec.ahnlab.com/en/97175/</link>
+      <description>Overview CVE-2026-142748 (NemesIIS) is a remote code execution vulnerability in ASP.NET (.NET Framework) running on IIS. An attacker can execute arbitrary code with the privileges of the web worker process (w3wp.exe) via a single HTTP request without authentication. Attacks are possible even in a default web server environment with IIS and ASP.NET enabled, and actual [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97175/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
