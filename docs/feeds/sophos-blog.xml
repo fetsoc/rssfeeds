@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 17:13:06 +0000</lastBuildDate>
-    <item>
-      <title>NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</link>
-      <description>&lt;p&gt;Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 21:29:24 +0000</lastBuildDate>
     <item>
       <title>NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance</title>
       <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance</link>
@@ -70,6 +63,13 @@
       <description>&lt;p&gt;With experienced incident responders in short supply, the time to line up MDR, an IR retainer, and a response plan is before an attack, not during one.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters</title>
+      <link>https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt</link>
+      <description>&lt;p&gt;Sophos MDR found two kinds of threat actors on the same servers in the same week. The NemesIIS exploiters ran code and moved on. A hands-on intruder got in with a compromised domain account and SQL injection, and kept coming back.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
