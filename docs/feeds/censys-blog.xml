@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 16:32:42 +0000</lastBuildDate>
-    <item>
-      <title>The Evolution of the Zero Trust Framework: The Origins - Censys</title>
-      <link>https://censys.com/blog/the-evolution-of-the-zero-trust-framework-the-origins/</link>
-      <description>For anyone who has been in the cybersecurity or tech industries for any amount of time, a year or two can feel like an eternity, and a decade tends to leave behind enough techno-fossils to fill countless warehouses.  It is therefore hard to believe that the conversation surrounding zero trust has now been taking […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/the-evolution-of-the-zero-trust-framework-the-origins/</guid>
-      <pubDate>Tue, 11 Oct 2022 02:28:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>In Support of the New CISA Directive (What It Means &amp; How to Take Action) - Censys</title>
-      <link>https://censys.com/blog/in-support-of-the-new-cisa-directive/</link>
-      <description>Earlier this month, the federal government’s Cybersecurity and Infrastructure Security Agency (CISA) issued Binding Operational Directive 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks. The directive applies to all Federal Civilian Executive Branch systems and the agencies operating those systems. CISA states that their directive is an effort to make more measurable progress […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/in-support-of-the-new-cisa-directive/</guid>
-      <pubDate>Thu, 13 Oct 2022 15:21:25 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 11:49:45 +0000</lastBuildDate>
     <item>
       <title>Latest CISA Directive Highlights Importance of Attack Surface Visibility - Censys</title>
       <link>https://censys.com/blog/latest-cisa-directive-highlights-importance-of-attack-surface-visibility/</link>
@@ -35,6 +21,13 @@
       <description>Unleash the power of Censys Search with more queries &amp; results pages. Learn how upgraded Solo &amp; Teams packages unlock deeper internet intelligence insights.</description>
       <guid isPermaLink="false">https://censys.com/blog/the-top-5-benefits-of-more-queries-and-results/</guid>
       <pubDate>Wed, 31 Jan 2024 03:18:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>ConnectWise ScreenConnect - CVE-2024-1709 &amp; CVE-2024-1708 - Censys</title>
+      <link>https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</link>
+      <description>Critical ConnectWise ScreenConnect vulnerabilities CVE-2024-1709 &amp; CVE-2024-1708 actively exploited. Learn patch details, exposure data, and how to protect your systems now.</description>
+      <guid isPermaLink="false">https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</guid>
+      <pubDate>Wed, 28 Feb 2024 00:28:03 +0000</pubDate>
     </item>
     <item>
       <title>Proactive Cybersecurity: How to Achieve NIST CSF 2.0 Objectives with Censys - Censys</title>
@@ -77,6 +70,13 @@
       <description>Manufacturing leads ransomware attacks in H1 2024 with 281 victims. Learn key findings from GRF's report and how to protect your attack surface from threats.</description>
       <guid isPermaLink="false">https://censys.com/blog/top-targets-the-impact-of-ransomware-on-manufacturing/</guid>
       <pubDate>Thu, 29 Aug 2024 21:54:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Simplify Threat Investigations: Identify Suspicious Open Directories with Censys Search - Censys</title>
+      <link>https://censys.com/blog/simplify-threat-investigations-identify-suspicious-open-directories-with-censys-search/</link>
+      <description>Discover suspicious open directories faster with Censys Search's new "suspicious-open-dir" label. Hunt threat actor infrastructure, malware, and C2 servers efficiently.</description>
+      <guid isPermaLink="false">https://censys.com/blog/simplify-threat-investigations-identify-suspicious-open-directories-with-censys-search/</guid>
+      <pubDate>Thu, 26 Sep 2024 16:43:45 +0000</pubDate>
     </item>
     <item>
       <title>What Does the Best Data Really Mean? - Censys</title>
