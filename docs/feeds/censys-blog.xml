@@ -7,27 +7,20 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 11:49:45 +0000</lastBuildDate>
-    <item>
-      <title>Latest CISA Directive Highlights Importance of Attack Surface Visibility - Censys</title>
-      <link>https://censys.com/blog/latest-cisa-directive-highlights-importance-of-attack-surface-visibility/</link>
-      <description>Latest CISA Directive Highlights Importance of Attack Surface Visibility By Brad Brooks, Chief Executive Officer, Censys Earlier this week, the Cybersecurity and Infrastructure Security Agency (CISA) issued a new binding operational directive (BOD) requiring federal civilian agencies to enhance protections for devices on government information systems that use network protocols for remote management over public […]</description>
-      <guid isPermaLink="false">https://censys.com/blog/latest-cisa-directive-highlights-importance-of-attack-surface-visibility/</guid>
-      <pubDate>Fri, 16 Jun 2023 18:44:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Top 5 Benefits of More Queries and Results - Censys</title>
-      <link>https://censys.com/blog/the-top-5-benefits-of-more-queries-and-results/</link>
-      <description>Unleash the power of Censys Search with more queries &amp; results pages. Learn how upgraded Solo &amp; Teams packages unlock deeper internet intelligence insights.</description>
-      <guid isPermaLink="false">https://censys.com/blog/the-top-5-benefits-of-more-queries-and-results/</guid>
-      <pubDate>Wed, 31 Jan 2024 03:18:55 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 03:22:08 +0000</lastBuildDate>
     <item>
       <title>ConnectWise ScreenConnect - CVE-2024-1709 &amp; CVE-2024-1708 - Censys</title>
       <link>https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</link>
       <description>Critical ConnectWise ScreenConnect vulnerabilities CVE-2024-1709 &amp; CVE-2024-1708 actively exploited. Learn patch details, exposure data, and how to protect your systems now.</description>
       <guid isPermaLink="false">https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</guid>
       <pubDate>Wed, 28 Feb 2024 00:28:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fortifying the Chain: Gaining Visibility into Third-Party Risk - Censys</title>
+      <link>https://censys.com/blog/fortifying-the-chain-gaining-visibility-into-third-party-risk/</link>
+      <description>Discover how Attack Surface Management helps identify third-party vulnerabilities before attackers do. Learn key strategies to secure your supply chain with Censys Search.</description>
+      <guid isPermaLink="false">https://censys.com/blog/fortifying-the-chain-gaining-visibility-into-third-party-risk/</guid>
+      <pubDate>Thu, 28 Mar 2024 19:12:08 +0000</pubDate>
     </item>
     <item>
       <title>Proactive Cybersecurity: How to Achieve NIST CSF 2.0 Objectives with Censys - Censys</title>
@@ -84,6 +77,13 @@
       <description>Censys surpasses one trillion scans, setting the standard for internet intelligence. Discover how the Censys Internet Map delivers unmatched coverage, accuracy &amp; real-time visibility.</description>
       <guid isPermaLink="false">https://censys.com/blog/what-does-the-best-data-really-mean/</guid>
       <pubDate>Tue, 08 Oct 2024 16:03:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Automated Hunting - Censys</title>
+      <link>https://censys.com/blog/automated-hunting/</link>
+      <description>Discover how to uncover hidden patterns in Censys data with our free Censeye tool. Learn expert pivot techniques to identify suspicious infrastructure and track threats effectively.</description>
+      <guid isPermaLink="false">https://censys.com/blog/automated-hunting/</guid>
+      <pubDate>Wed, 27 Nov 2024 21:20:56 +0000</pubDate>
     </item>
     <item>
       <title>A Closer Look at Healthcare Cybersecurity Trends: New Research Shared at Health-ISAC Fall Americas Summit - Censys</title>
