@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/slimkql-main-folder-commits.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 11:26:33 +0000</lastBuildDate>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/86142c65802693d4fbf3e4d9ceb23c6ddb1efd7e</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/86142c65802693d4fbf3e4d9ceb23c6ddb1efd7e</guid>
-      <pubDate>Thu, 03 Dec 2026 05:24:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Add initial README for Detections.AI mirror</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/ec63fc3cdb8d4cb1503e17dd5774c198e08a4dcb</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add initial README for Detections.AI mirror&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/ec63fc3cdb8d4cb1503e17dd5774c198e08a4dcb</guid>
-      <pubDate>Mon, 07 Dec 2026 06:02:45 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 16:35:28 +0000</lastBuildDate>
     <item>
       <title>Add README for Quantum-safe folder</title>
       <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/e7e4451364342f704dab39536d70e3affa87ffe5</link>
@@ -151,6 +137,20 @@ This KQL script hunts for NEMESIIS Autohunt Worm activity by analyzing network e
       <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
       <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/5b8c719709a2ee98681b5c9d1128e1b414782508</guid>
       <pubDate>Fri, 18 Dec 2026 02:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/29d4a50c420acc3ac656d44e2fdf0a5f511495c5</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/29d4a50c420acc3ac656d44e2fdf0a5f511495c5</guid>
+      <pubDate>Sun, 20 Dec 2026 13:47:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add files via upload</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/1b13a1fab558364b40711aff5fa1f19fb582a5ce</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/1b13a1fab558364b40711aff5fa1f19fb582a5ce</guid>
+      <pubDate>Sun, 20 Dec 2026 13:49:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

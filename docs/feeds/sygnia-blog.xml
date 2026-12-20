@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sygnia-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 11:27:44 +0000</lastBuildDate>
-    <item>
-      <title>Cyber Insurance in Practice: What to Know Before an Incident</title>
-      <link>https://www.sygnia.co/webinars/cyber-insurance-in-practice-what-to-know-before-an-incident/</link>
-      <description>&lt;p&gt;Join Sygnia’s Tim Smit for a practical client briefing on how to prepare your organization to use its cyber insurance effectively. &lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.sygnia.co/webinars/cyber-insurance-in-practice-what-to-know-before-an-incident/"&gt;Cyber Insurance in Practice: What to Know Before an Incident&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sygnia.co/webinars/cyber-insurance-in-practice-what-to-know-before-an-incident/</guid>
-      <pubDate>Sun, 01 Nov 2026 11:52:03 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 16:36:42 +0000</lastBuildDate>
     <item>
       <title>Investigating Data Extortion Involving Trusted Vendor Access</title>
       <link>https://www.sygnia.co/blog/investigating-data-extortion-involving-trusted-vendor-access/</link>
@@ -79,6 +71,14 @@
 &lt;p&gt;The post &lt;a href="https://www.sygnia.co/blog/cyber-resilience-best-practices/"&gt;Cyber Resilience Best Practices: Strategy, Framework &amp;#038; Tools&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sygnia.co/blog/cyber-resilience-best-practices/</guid>
       <pubDate>Mon, 14 Dec 2026 09:58:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyber Security Assessment Consulting: What It Covers</title>
+      <link>https://www.sygnia.co/blog/cyber-security-assessment-consulting/</link>
+      <description>&lt;p&gt;Learn what cyber security assessment consulting covers, what a posture assessment should deliver, and how to turn its findings into tested, monitored fixes.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.sygnia.co/blog/cyber-security-assessment-consulting/"&gt;Cyber Security Assessment Consulting: What It Covers&lt;/a&gt; appeared first on &lt;a href="https://www.sygnia.co"&gt;Sygnia&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sygnia.co/blog/cyber-security-assessment-consulting/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:45:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
