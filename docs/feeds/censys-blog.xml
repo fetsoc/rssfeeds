@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 03:22:08 +0000</lastBuildDate>
-    <item>
-      <title>ConnectWise ScreenConnect - CVE-2024-1709 &amp; CVE-2024-1708 - Censys</title>
-      <link>https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</link>
-      <description>Critical ConnectWise ScreenConnect vulnerabilities CVE-2024-1709 &amp; CVE-2024-1708 actively exploited. Learn patch details, exposure data, and how to protect your systems now.</description>
-      <guid isPermaLink="false">https://censys.com/blog/connectwise-screenconnect-cve-2024-1709-cve-2024-1708/</guid>
-      <pubDate>Wed, 28 Feb 2024 00:28:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fortifying the Chain: Gaining Visibility into Third-Party Risk - Censys</title>
-      <link>https://censys.com/blog/fortifying-the-chain-gaining-visibility-into-third-party-risk/</link>
-      <description>Discover how Attack Surface Management helps identify third-party vulnerabilities before attackers do. Learn key strategies to secure your supply chain with Censys Search.</description>
-      <guid isPermaLink="false">https://censys.com/blog/fortifying-the-chain-gaining-visibility-into-third-party-risk/</guid>
-      <pubDate>Thu, 28 Mar 2024 19:12:08 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 20:58:10 +0000</lastBuildDate>
     <item>
       <title>Proactive Cybersecurity: How to Achieve NIST CSF 2.0 Objectives with Censys - Censys</title>
       <link>https://censys.com/blog/proactive-cybersecurity-how-to-achieve-nist-csf-2-0-objectives-with-censys/</link>
@@ -70,6 +56,13 @@
       <description>Discover suspicious open directories faster with Censys Search's new "suspicious-open-dir" label. Hunt threat actor infrastructure, malware, and C2 servers efficiently.</description>
       <guid isPermaLink="false">https://censys.com/blog/simplify-threat-investigations-identify-suspicious-open-directories-with-censys-search/</guid>
       <pubDate>Thu, 26 Sep 2024 16:43:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Understanding the CUPS Vulnerability: What’s important to know - Censys</title>
+      <link>https://censys.com/blog/understanding-the-cups-vulnerability-whats-important-to-know/</link>
+      <description># SEO-Optimized Meta Description **CUPS Linux Vulnerabilities (CVE-2024-47176): What you need to know about the critical RCE flaws, real-world risk, scope of vulnerable systems, and how to protect your network.** **Character count:** 158 --- ### Why This Meta Description Works: | Element | Details | |---|---| | **Keywords** | CUPS, Linux, CVE-2024-47176, RCE, vulnerabilities, vulnerable systems | | **Compelling hook** | "What you need to know" creates urgency and promises clarity | | **Addresses search intent** | Targets users searching for information about the CUPS vulnerability disclosure | | **Action-oriented** | Implies the reader will get actionable guidance ("how to protect") | | **Under 160 characters** | ✅ Fits within Google</description>
+      <guid isPermaLink="false">https://censys.com/blog/understanding-the-cups-vulnerability-whats-important-to-know/</guid>
+      <pubDate>Mon, 30 Sep 2024 23:34:04 +0000</pubDate>
     </item>
     <item>
       <title>What Does the Best Data Really Mean? - Censys</title>
@@ -224,6 +217,13 @@
       <description>Censys MCP Server gives AI agents real-time access to the Censys Internet Map. Hunt threats, triage incidents &amp; automate security workflows at machine speed—no custom code required.</description>
       <guid isPermaLink="false">https://censys.com/blog/introducing-the-new-censys-mcp-server/</guid>
       <pubDate>Mon, 21 Jul 2025 22:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See What Attackers See: Introducing Web Screenshots on the Censys Platform - Censys</title>
+      <link>https://censys.com/blog/see-what-attackers-see-introducing-web-screenshots-on-the-censys-platform/</link>
+      <description>Censys Web Screenshots: Visually inspect exposed assets with recurring and on-demand screenshots. Help threat hunters, SOC analysts, and pentesters identify risks faster. Beta now live.</description>
+      <guid isPermaLink="false">https://censys.com/blog/see-what-attackers-see-introducing-web-screenshots-on-the-censys-platform/</guid>
+      <pubDate>Mon, 28 Jul 2025 17:37:00 +0000</pubDate>
     </item>
     <item>
       <title>Maximize Cloud Visibility and Security: How the Censys ASM + Wiz Integration Closes the Gaps - Censys</title>
