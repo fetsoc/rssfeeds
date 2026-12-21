@@ -7,26 +7,26 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 20:59:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:23:40 +0000</lastBuildDate>
     <item>
-      <title>ARTEX: what Sophos MDR is seeing, and what we're doing about it</title>
-      <link>https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it</link>
-      <description>&lt;p&gt;ARTEX highlights the emerging risks of agentic AI-powered cyberattacks. Learn how Sophos MDR hunts, detects, and responds to these threats, and five practical steps to strengthen your defences.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it</guid>
+      <title>NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance</link>
-      <description>&lt;p&gt;Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance</guid>
+      <title>NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</link>
+      <description>&lt;p&gt;Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NemesIIS (CVE-2026-142748) – Sophos MDR Guidance</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance</link>
-      <description>&lt;p&gt;Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance</guid>
+      <title>NemesIIS - Check your servers with Sophos AI Threat Hunter</title>
+      <link>https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</link>
+      <description>&lt;p&gt;You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don&amp;apos;t need to wait for an analyst.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
