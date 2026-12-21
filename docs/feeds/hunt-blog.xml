@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/hunt-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 13:54:05 +0000</lastBuildDate>
-    <item>
-      <title>Reimagining Hunt.io: Built around our infrastructure-first approach to threat intelligence.</title>
-      <link>https://hunt.io/blog/reimagining-huntio</link>
-      <description>We’ve launched the new Hunt.io website, reflecting our infrastructure-first platform, stronger OEM focus, and improved investigation workflows.</description>
-      <guid isPermaLink="false">https://hunt.io/blog/reimagining-huntio</guid>
-      <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 23:56:18 +0000</lastBuildDate>
     <item>
       <title>The Complete Guide to Hunting Cobalt Strike - Part 4: Operationalizing C2 Feeds with API Automation</title>
       <link>https://hunt.io/blog/guide-hunting-cobalt-strike-part-4-c2-feeds-api</link>
@@ -357,6 +350,13 @@
       <description>The names keep changing, the infrastructure doesn't. Hunt offensive AI frameworks, named and unnamed, by their certs, ports, open directories and prompt strings with HuntSQL.</description>
       <guid isPermaLink="false">https://hunt.io/blog/hunting-ai-offensive-frameworks</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Autonomous AI Agents Targeted 130+ US and European Aerospace &amp; Defense Suppliers</title>
+      <link>https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers</link>
+      <description>Four exposed attacker workspaces show how AI agents ran recon and exploitation attempts against 130+ defense and aerospace suppliers in the US and Europe.</description>
+      <guid isPermaLink="false">https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
