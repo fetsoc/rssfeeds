@@ -7,12 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sonicwall-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 03:22:07 +0000</lastBuildDate>
-    <item>
-      <title>PARTNER POWER NEWS - November 2026: Grow your business and simplify security.</title>
-      <link>https://www.sonicwall.com/blog/partner-power-news---november-2026-grow-your-business-and-simplify-security</link>
-      <guid isPermaLink="false">https://www.sonicwall.com/blog/partner-power-news---november-2026-grow-your-business-and-simplify-security</guid>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 13:54:38 +0000</lastBuildDate>
     <item>
       <title>Inside JBootstrap: A Rust-Based Loader Hiding a Full Java RAT</title>
       <link>https://www.sonicwall.com/blog/inside-jbootstrap-a-rust-based-loader-hiding-a-full-java-rat</link>
@@ -138,6 +133,12 @@
       <link>https://www.sonicwall.com/blog/arsium-in-place-chacha20-ransomware-with-discord-webhook-exfiltration</link>
       <description>Arsium is a destructive 64-bit Windows ransomware and data-extortion threat that combines file encryption, recovery sabotage, persistence, victim fingerprinting, desktop capture, and attempted data exfiltration in a single native executable. The Arsium ransomware builder was first seen in the wild in 2019 and promoted on criminal forums such as nulled.to, where operators could generate customized ransomware executables with configurable extensions and ransom demands. This sample is a 64-bit build that continues the Arsium branding. Once launched, it ensures only one copy is running, gathers the victim’s user and machine identity, disables recovery tools, copies itself into a user-writable location for logon persistence, and takes a screenshot of the desktop. It then encrypts documents, photos, and archives in place, renames them with its own extension, and drops a ransom note demanding 0.05 BTC in every directory it touches. The sample also attempts to upload the screenshot and victim metadata to a Discord webhook as part of its extortion cycle; the runtime trace confirms the full sequence. The Bitcoin wallet and contact information embedded in the binary are placeholders specific to this build.</description>
       <guid isPermaLink="false">https://www.sonicwall.com/blog/arsium-in-place-chacha20-ransomware-with-discord-webhook-exfiltration</guid>
+    </item>
+    <item>
+      <title>SonicWall NGFW &amp; CSE: A Unified Approach to Modern Security</title>
+      <link>https://www.sonicwall.com/blog/the-perimeter-has-changed-has-your-security-strategy</link>
+      <description>Explore how SonicWall Gen 8 firewalls and Cloud Secure Edge bring advanced threat protection and identity-based access together to help organizations secure modern networks.</description>
+      <guid isPermaLink="false">https://www.sonicwall.com/blog/the-perimeter-has-changed-has-your-security-strategy</guid>
     </item>
     <item>
       <title>IntelliCom NetBiter Hostname Buffer Overflow (Dec 22, 2009)</title>
