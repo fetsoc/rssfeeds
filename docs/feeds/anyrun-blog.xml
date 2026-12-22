@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 05:16:51 +0000</lastBuildDate>
-    <item>
-      <title>Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates</title>
-      <link>https://any.run/cybersecurity-blog/release-notes-november-2026/</link>
-      <description>&lt;p&gt;Every security investigation generates valuable insights. But when analysts work across different shifts, incidents, and customer environments, how much of that knowledge actually benefits the entire team? November marks a major milestone with the launch of ANY.RUN Multi-Tenant Teamspace, enabling SOCs and MSSPs to transform individual investigations into collective knowledge, reduce repeated work, and organize [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/release-notes-november-2026/"&gt;Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/release-notes-november-2026/</guid>
-      <pubDate>Wed, 02 Dec 2026 08:59:46 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 13:16:42 +0000</lastBuildDate>
     <item>
       <title>Where Industry Meets Academia: Sharing Our Expertise to Empower Future Defenders</title>
       <link>https://any.run/cybersecurity-blog/industry-expertise-meets-academia/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/"&gt;NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/</guid>
       <pubDate>Thu, 17 Dec 2026 13:04:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027</title>
+      <link>https://any.run/cybersecurity-blog/5-cybersecurity-challenges-2027/</link>
+      <description>&lt;p&gt;Your SOC may enter 2027 with broader detection capabilities, more advanced security tools, and greater access to threat intelligence. But will your team actually be able to handle more threats? As AI accelerates malicious operations and malware and phishing campaigns grow more complex, existing operational limitations could become increasingly costly. Slow investigations, unnecessary escalations, and [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/5-cybersecurity-challenges-2027/"&gt;5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/5-cybersecurity-challenges-2027/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:48:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

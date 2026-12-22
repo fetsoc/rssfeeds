@@ -7,12 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/cyjax-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 05:15:46 +0000</lastBuildDate>
-    <item>
-      <title>Cryptocurrency Threat Landscape Report – Q2 2023 - CYJAX</title>
-      <link>https://www.cyjax.com/resources/blog/cryptocurrency-threat-landscape-report-q2-2023</link>
-      <guid isPermaLink="false">https://www.cyjax.com/resources/blog/cryptocurrency-threat-landscape-report-q2-2023</guid>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 13:15:17 +0000</lastBuildDate>
     <item>
       <title>Cryptocurrency Threat Landscape Report: A Year in Review 2022 - CYJAX</title>
       <link>https://www.cyjax.com/resources/blog/cryptocurrency-threat-landscape-report-a-year-in-review-2022-2</link>
@@ -63,6 +58,12 @@
       <link>https://www.cyjax.com/resources/blog/cineworld-glitch-purportedly-allows-users-to-see-member-card-details</link>
       <description>On 17 September 2026, users on X (formerly Twitter) posted that payment details belonging to other individuals had appeared on the Cineworld app under their personal accounts.</description>
       <guid isPermaLink="false">https://www.cyjax.com/resources/blog/cineworld-glitch-purportedly-allows-users-to-see-member-card-details</guid>
+    </item>
+    <item>
+      <title>Christmas Scams: The Online Shopping, Delivery and Payment Frauds to Watch For  - CYJAX</title>
+      <link>https://www.cyjax.com/resources/blog/christmas-scams-the-online-shopping-delivery-and-payment-frauds-to-watch-for</link>
+      <description>Christmas scams peak as online orders, parcel deliveries and year-end payments surge, and UK losses to festive shopping fraud have jumped sharply in a year. This blog breaks down the online shopping, delivery and payment frauds CYJAX analysts expect this season, who they hit, and the practical steps security, fraud and finance teams can take before the break.</description>
+      <guid isPermaLink="false">https://www.cyjax.com/resources/blog/christmas-scams-the-online-shopping-delivery-and-payment-frauds-to-watch-for</guid>
     </item>
     <item>
       <title>Build vs. Buy: What’s the Best Threat Intelligence Approach? - CYJAX</title>
