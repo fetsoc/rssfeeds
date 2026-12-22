@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/trustedsec-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 13:16:42 +0000</lastBuildDate>
-    <item>
-      <title>The Quiet Phase: Why Active Directory Group Enumeration Deserves Your Attention</title>
-      <link>https://trustedsec.com/blog/the-quiet-phase-active-directory-group-enumeration</link>
-      <description>&amp;lt;p&amp;gt;Most teams watch the door; the window gets less attention. In this blog, we cover how auditing Active Directory group enumeration surfaces attacker reconnaissance, and the QuietPhase script to help you get started.&amp;lt;/p&amp;gt;</description>
-      <guid isPermaLink="false">https://trustedsec.com/blog/the-quiet-phase-active-directory-group-enumeration</guid>
-      <pubDate>Tue, 03 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 22:40:57 +0000</lastBuildDate>
     <item>
       <title>CUI and Export Controls</title>
       <link>https://trustedsec.com/blog/cui-and-export-controls</link>
@@ -77,6 +70,13 @@
       <description>&amp;lt;p&amp;gt;Adopting Microsoft cloud services is not the same as securing them. In this blog, we share lessons learned moving from penetration testing to hardening Microsoft 365 environments, from licensing to Conditional Access.&amp;lt;/p&amp;gt;</description>
       <guid isPermaLink="false">https://trustedsec.com/blog/getting-started-microsoft-cloud-services</guid>
       <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Unauthenticated ZTP Server, a Hash Hashcat Couldn't Crack, and an LLM</title>
+      <link>https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm</link>
+      <description>&amp;lt;p&amp;gt;One unfamiliar hash. After about an hour, a new Hashcat mode. In this blog, we detail how an LLM helped him turn a Cisco $14$ hash into a GPU-accelerated Hashcat module, now part of the official project.&amp;lt;/p&amp;gt;</description>
+      <guid isPermaLink="false">https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

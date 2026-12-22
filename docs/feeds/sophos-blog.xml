@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 13:16:45 +0000</lastBuildDate>
-    <item>
-      <title>NemesIIS - Check your servers with Sophos AI Threat Hunter</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</link>
-      <description>&lt;p&gt;You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don&amp;apos;t need to wait for an analyst.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance</title>
-      <link>https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</link>
-      <description>&lt;p&gt;Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 22:40:59 +0000</lastBuildDate>
     <item>
       <title>NemesIIS leads to multiple strains of ransomware</title>
       <link>https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware</link>
@@ -65,10 +51,24 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Sophos named the only Leader in the Omdia Universe for Managed Detection &amp; Response Vendors, 2026–27</title>
+      <link>https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27</link>
+      <description>&lt;p&gt;Independent evaluation recognizes Sophos for its detection and response capabilities, global security operations, and service delivery.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks</title>
       <link>https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks</link>
       <description>&lt;p&gt;Zero trust replaces the idea of a trusted internal network with continuous verification of every user, device and request. It is strongest when combined with three supporting layers: phishing-resistant MFA, conditional access policies and identity threat detection and response (ITDR). This article explains what each layer does, how the four reinforce one another to reduce the risk of successful identity attacks, and which obstacles organizations must overcome to deploy them.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy</title>
+      <link>https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy</link>
+      <description>&lt;p&gt;Sophos X-Ops presents several updates to our taxonomy, based on casework and developments in the threat landscape&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
