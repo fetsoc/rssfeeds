@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 22:40:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:15:11 +0000</lastBuildDate>
     <item>
       <title>NemesIIS leads to multiple strains of ransomware</title>
       <link>https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware</link>
