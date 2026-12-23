@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/expel-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 04:13:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:56:39 +0000</lastBuildDate>
     <item>
       <title>Security alert: Okta “support user” data theft</title>
       <link>https://expel.com/blog/security-alert-okta-support-user-data-theft/</link>

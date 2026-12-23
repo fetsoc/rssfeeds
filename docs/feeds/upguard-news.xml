@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/upguard-news.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 04:15:07 +0000</lastBuildDate>
-    <item>
-      <title>Raymond James data breach exposes names and Social Security numbers</title>
-      <link>https://www.upguard.com/news/raymond-james-data-breach-2026-11-17</link>
-      <description>A data breach involving Raymond James was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/raymond-james-data-breach-2026-11-17</guid>
-      <pubDate>Wed, 18 Nov 2026 05:14:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RIKEN data breach compromises Fugaku supercomputer user data and research files</title>
-      <link>https://www.upguard.com/news/riken-data-breach-2026-11-17</link>
-      <description>A data breach involving RIKEN was reported in November 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/riken-data-breach-2026-11-17</guid>
-      <pubDate>Wed, 18 Nov 2026 21:03:01 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 12:57:36 +0000</lastBuildDate>
     <item>
       <title>n0n claims Visa data breach affecting third-party provider</title>
       <link>https://www.upguard.com/news/visa-data-breach-2026-11-17</link>
@@ -357,6 +343,20 @@
       <description>A potential data breach involving the ACT Government was reported in December 2026. See incident details, impact on affected individuals, and recommended security measures.</description>
       <guid isPermaLink="false">https://www.upguard.com/news/act-government-data-breach-2026-12-21</guid>
       <pubDate>Tue, 22 Dec 2026 13:00:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Metlifecare Data Breach – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/metlifecare-data-breach-2026-12-22</link>
+      <description>A data breach involving Metlifecare was reported in December 2026. See incident details, impact on residents, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/metlifecare-data-breach-2026-12-22</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>VipThink Data Breach – Eclipse Security Attack Explained (2026)</title>
+      <link>https://www.upguard.com/news/vipthink-data-breach-2026-12-21</link>
+      <description>A data breach involving VipThink was reported in December 2026. See incident details, impact on students and families, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/vipthink-data-breach-2026-12-21</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
