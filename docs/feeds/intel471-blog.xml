@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/intel471-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 12:57:27 +0000</lastBuildDate>
-    <item>
-      <title>Cyber Storm Unleashed: Unmasking STORM-0978's Exploitation of the CVE-2023-36884 Vulnerability</title>
-      <link>https://www.intel471.com/blog/cyber-storm-unleashed-unmasking-storm-0978s-exploitation-of-the-cve-2023-36884-vulnerability</link>
-      <description>Intel 471 is a leading provider of threat intelligence and security research.</description>
-      <guid isPermaLink="false">https://www.intel471.com/blog/cyber-storm-unleashed-unmasking-storm-0978s-exploitation-of-the-cve-2023-36884-vulnerability</guid>
-      <pubDate>Wed, 26 Jul 2023 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 22:28:19 +0000</lastBuildDate>
     <item>
       <title>More Alleged Trickbot and Conti Gang Members Sanctioned, Charged</title>
       <link>https://www.intel471.com/blog/more-trickbot-and-conti-gang-members-sanctioned-charged</link>
@@ -357,6 +350,13 @@
       <description>Six new Azure-focused hunts, developed through the analysis of observed ARTEX activity, have been added, and three hunts have been newly tagged to ARTEX.</description>
       <guid isPermaLink="false">https://www.intel471.com/blog/emerging-threat-artex-update</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>n0n Ransomware</title>
+      <link>https://www.intel471.com/blog/emerging-threat-n0n-ransomware</link>
+      <description>n0n Ransomware is a financially motivated ransomware and data extortion operation that first emerged in September 2026. It primarily relies on compromised…</description>
+      <guid isPermaLink="false">https://www.intel471.com/blog/emerging-threat-n0n-ransomware</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
