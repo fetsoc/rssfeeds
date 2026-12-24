@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 13:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:22:59 +0000</lastBuildDate>
     <item>
       <title>H1 Trends in the Phishing Landscape Targeting the Financial Sector</title>
       <link>https://www.netcraft.com/blog/h1-phishing-landscape-report-financial-sector</link>
@@ -243,11 +243,10 @@
       <guid isPermaLink="false">https://www.netcraft.com/blog/ceo-fraud-beyond-business-email-compromise</guid>
     </item>
     <item>
-      <title>Active Defense Blueprint: 2026 Digital Risk Strategy</title>
-      <link>https://www.netcraft.com/blog/digital-risk-management-framework</link>
-      <description>Learn how to reduce exposure windows and boost cyber resilience with a 4-layer active defense framework for 2026 digital risk management.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/digital-risk-management-framework</guid>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <title>Netcraft 2026 Year in Review</title>
+      <link>https://www.netcraft.com/blog/netcraft-2026-year-in-review-video</link>
+      <description>Watch Netcraft's 2026 year in review, featuring phishing takedowns, Preemptive Domain Disruption, platform innovations, and cybersecurity milestones.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/netcraft-2026-year-in-review-video</guid>
     </item>
     <item>
       <title>6 Best Anti-Phishing Software in 2026</title>
