@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 12:54:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:22:17 +0000</lastBuildDate>
     <item>
       <title>Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today</title>
       <link>https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today</link>
