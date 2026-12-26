@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/hunt-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 22:20:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:58:41 +0000</lastBuildDate>
     <item>
       <title>The Complete Guide to Hunting Cobalt Strike - Part 4: Operationalizing C2 Feeds with API Automation</title>
       <link>https://hunt.io/blog/guide-hunting-cobalt-strike-part-4-c2-feeds-api</link>
