@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 04:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:13:03 +0000</lastBuildDate>
     <item>
       <title>Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today</title>
       <link>https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today</link>
@@ -16,17 +16,17 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response</title>
-      <link>https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</link>
-      <description>&lt;p&gt;AI has not created new classes of attack. It has shortened the clock on the old ones, and enterprise patching and incident response were built for a slower clock. In 2025, nearly 29% of newly exploited vulnerabilities were attacked on or before the day they were published, attackers took 34 minutes on average to move laterally (4 at the fastest), the fastest data theft took 6 minutes, and the median enterprise took 43 days to fully patch a known-exploited flaw. This article lays out that speed gap with current data, reviews documented AI-enabled attacks, maps the response to common frameworks, and describes how to close the gap in vulnerability management and incident response. The core argument: stop trying to recognize AI-made content and start shrinking your own time to patch, detect and contain.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Additional details on Cisco FMC attacks delivering Cyclops Blink</title>
       <link>https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink</link>
       <description>&lt;p&gt;Deployment of the backdoor enabled privileged access for internal reconnaissance and intelligence gathering&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response</title>
+      <link>https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</link>
+      <description>&lt;p&gt;AI has not created new classes of attack. It has shortened the clock on the old ones, and enterprise patching and incident response were built for a slower clock. In 2025, nearly 29% of newly exploited vulnerabilities were attacked on or before the day they were published, attackers took 34 minutes on average to move laterally (4 at the fastest), the fastest data theft took 6 minutes, and the median enterprise took 43 days to fully patch a known-exploited flaw. This article lays out that speed gap with current data, reviews documented AI-enabled attacks, maps the response to common frameworks, and describes how to close the gap in vulnerability management and incident response. The core argument: stop trying to recognize AI-made content and start shrinking your own time to patch, detect and contain.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
