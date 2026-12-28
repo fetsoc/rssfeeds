@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/falconfeeds-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 04:04:02 +0000</lastBuildDate>
-    <item>
-      <title>From Breach to Influence: The Convergence of Cyber Espionage, Ransomware, and Strategic Narrative Warfare</title>
-      <link>https://falconfeeds.io/blogs/cyber-espionage-ransomware-narrative-warfare-convergence-analysis</link>
-      <description>Explore how cyber espionage, ransomware, and influence operations are converging through hack-and-leak campaigns, turning stolen data into a powerful tool for narrative warfare and geopolitical pressure.</description>
-      <guid isPermaLink="false">https://falconfeeds.io/blogs/cyber-espionage-ransomware-narrative-warfare-convergence-analysis</guid>
-      <pubDate>Mon, 15 Jun 2026 03:32:24 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 15:15:55 +0000</lastBuildDate>
     <item>
       <title>Threat Actors Without Borders: The Rise of Transnational Cybercrime Alliances</title>
       <link>https://falconfeeds.io/blogs/transnational-cybercrime-alliances-borderless-threat-actor-networks</link>
@@ -357,6 +350,13 @@
       <description>Explore ARTEX Ultra's AI-powered cyber capabilities, security risks, South Korean banking attacks, detection indicators, and threat mitigation strategies.</description>
       <guid isPermaLink="false">https://falconfeeds.io/blogs/artex-ultra-ai-hacking-framework-threat-analysis</guid>
       <pubDate>Tue, 22 Dec 2026 06:51:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eagle Android RAT: Inside an Emerging Flying Eagle Fork and Its Expanding Banking Fraud Infrastructure</title>
+      <link>https://falconfeeds.io/blogs/eagle-android-rat-flying-eagle-banking-malware</link>
+      <description>Explore Eagle Android RAT, a suspected Flying Eagle fork, its banking fraud capabilities, expanding infrastructure, indicators of compromise and mitigation strategies.</description>
+      <guid isPermaLink="false">https://falconfeeds.io/blogs/eagle-android-rat-flying-eagle-banking-malware</guid>
+      <pubDate>Mon, 28 Dec 2026 06:14:51 +0000</pubDate>
     </item>
   </channel>
 </rss>

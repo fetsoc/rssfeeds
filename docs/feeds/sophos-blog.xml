@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sophos-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 04:04:08 +0000</lastBuildDate>
-    <item>
-      <title>Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today</title>
-      <link>https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today</link>
-      <description>&lt;p&gt;Learn how Sophos Firewall is already helping you prepare for post-quantum cryptography, and the steps you can take today.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 15:16:00 +0000</lastBuildDate>
     <item>
       <title>Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response</title>
       <link>https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response</link>
@@ -70,6 +63,13 @@
       <description>&lt;p&gt;What NSPM-19 means for security teams outside the federal perimeter, and what to do today, over the break, and in January&lt;/p&gt;</description>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling</title>
+      <link>https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</link>
+      <description>&lt;p&gt;Attackers are using cloned voices and fake video calls to authorize multimillion-dollar transfers and get valid logins without exploiting anything. Ben Jacob, Technical Lead on the Sophos Red Team, describes how he built VoiceSwap, a real-time voice cloning platform with low enough latency to hold a phone call, for whaling engagements. The post covers the data on AI-powered attacks and why the &amp;quot;trust but verify&amp;quot; principle now has to apply to voices, video and job candidates. It also explains what a red team should test and who should notice.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
