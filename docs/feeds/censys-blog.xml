@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/censys-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 12:56:41 +0000</lastBuildDate>
-    <item>
-      <title>Proactive Cybersecurity: How to Achieve NIST CSF 2.0 Objectives with Censys - Censys</title>
-      <link>https://censys.com/blog/proactive-cybersecurity-how-to-achieve-nist-csf-2-0-objectives-with-censys/</link>
-      <description>Discover how the Censys Internet Intelligence Platform aligns with NIST CSF 2.0 to manage cybersecurity risks, reduce your attack surface, and strengthen your organization's security posture.</description>
-      <guid isPermaLink="false">https://censys.com/blog/proactive-cybersecurity-how-to-achieve-nist-csf-2-0-objectives-with-censys/</guid>
-      <pubDate>Thu, 20 Jun 2024 19:45:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>June 20: Improper Authentication Vulnerability in ASUS Routers - Censys</title>
-      <link>https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</link>
-      <description>Critical ASUS router vulnerability CVE-2024-3080 (CVSS 9.8) exposes 157K+ devices to authentication bypass. See affected models, global exposure data, and detection queries from Censys.</description>
-      <guid isPermaLink="false">https://censys.com/blog/june-20-improper-authentication-vulnerability-in-asus-routers/</guid>
-      <pubDate>Thu, 20 Jun 2024 22:07:22 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 04:03:11 +0000</lastBuildDate>
     <item>
       <title>Connect with Experts and Join the Discussion in the New Censys Community - Censys</title>
       <link>https://censys.com/blog/connect-with-experts-and-join-the-discussion-in-the-new-censys-community/</link>
@@ -70,6 +56,13 @@
       <description>Censys surpasses one trillion scans, setting the standard for internet intelligence. Discover how the Censys Internet Map delivers unmatched coverage, accuracy &amp; real-time visibility.</description>
       <guid isPermaLink="false">https://censys.com/blog/what-does-the-best-data-really-mean/</guid>
       <pubDate>Tue, 08 Oct 2024 16:03:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Let's Look for Bad Stuff Using Censys' "Suspicious-Open-Directory" Label! - Censys</title>
+      <link>https://censys.com/blog/lets-look-for-bad-stuff-using-censys-suspicious-open-directory-label/</link>
+      <description>**Discover how Censys' new "suspicious-open-dir" label revolutionizes threat hunting by filtering 393K open directories down to ~1%, making malicious content detection faster and easier.**</description>
+      <guid isPermaLink="false">https://censys.com/blog/lets-look-for-bad-stuff-using-censys-suspicious-open-directory-label/</guid>
+      <pubDate>Fri, 08 Nov 2024 00:16:48 +0000</pubDate>
     </item>
     <item>
       <title>Automated Hunting - Censys</title>
@@ -182,6 +175,13 @@
       <description>The past year has seen a surge in publicly disclosed vulnerabilities in edge security devices, something that has been a boon for attackers and a tremendous challenge for enterprise security teams, as new data collected in the Verizon 2025 Data Breach Investigations Report (DBIR) shows.  Edge security devices such as firewalls, VPN appliances, and WAFs are at […]</description>
       <guid isPermaLink="false">https://censys.com/blog/postcards-from-the-edge-verizon-dbir-reveals-sharp-increase-in-targeting-of-edge-security-devices/</guid>
       <pubDate>Wed, 23 Apr 2025 10:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Accelerating Security Response with CensAI™ - Censys</title>
+      <link>https://censys.com/blog/accelerating-security-response-with-censai/</link>
+      <description>"Discover the Censys Query Assistant: search the internet using natural language in any language. Simplify threat hunting &amp; attack surface management—no syntax needed."</description>
+      <guid isPermaLink="false">https://censys.com/blog/accelerating-security-response-with-censai/</guid>
+      <pubDate>Tue, 29 Apr 2025 14:59:00 +0000</pubDate>
     </item>
     <item>
       <title>Securing Federal Cloud Environments: CISA SCuBA Guidelines and Censys Solutions - Censys</title>
