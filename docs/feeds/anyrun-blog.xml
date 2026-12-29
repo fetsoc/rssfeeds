@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 01:26:03 +0000</lastBuildDate>
-    <item>
-      <title>How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations</title>
-      <link>https://any.run/cybersecurity-blog/retail-group-success-story/</link>
-      <description>&lt;p&gt;For large retail groups operating across multiple brands and markets, the complexity of their digital environment adds an extra layer of difficulty to detecting and mitigating cyber threats. What does it take to protect a complex digital environment while keeping business operations running smoothly? To find out, we spoke with a member of the cybersecurity [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/retail-group-success-story/"&gt;How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/retail-group-success-story/</guid>
-      <pubDate>Mon, 07 Dec 2026 09:53:05 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 14:19:58 +0000</lastBuildDate>
     <item>
       <title>AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027</title>
       <link>https://any.run/cybersecurity-blog/ai-powered-cyberattacks-2026/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/anyrun-2026-year-in-review/"&gt;ANY.RUN in 2026: Key Milestones in Building More Efficient SOC Workflows&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/anyrun-2026-year-in-review/</guid>
       <pubDate>Wed, 23 Dec 2026 09:02:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports</title>
+      <link>https://any.run/cybersecurity-blog/december-threat-coverage-2026/</link>
+      <description>&lt;p&gt;December expanded ANY.RUN&amp;#8216;s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature. The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered during real-world malware analysis. ANY.RUN [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/december-threat-coverage-2026/"&gt;Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/december-threat-coverage-2026/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:17:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

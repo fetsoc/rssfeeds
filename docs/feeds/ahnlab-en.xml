@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 01:26:05 +0000</lastBuildDate>
-    <item>
-      <title>October 2026 Dark Web Issue Trend Report</title>
-      <link>https://asec.ahnlab.com/en/96583/</link>
-      <description>Note The October 2026 Dark Web Issue Trend Report summarized major issues that occurred on the deep web and the dark web. However, the report noted that, due to the nature of the sources, it may be difficult to fully verify the accuracy of some of the information. Major Issue One of the major dark [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96583/</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>October 2026 Dark Web Breach Incident Trend Report</title>
-      <link>https://asec.ahnlab.com/en/96574/</link>
-      <description>Note In October 2026, widespread instances of database leaks, the sale of accounts and credentials, and the disclosure of source code were observed on dark web and deep web forums. The government, public sector, defense, finance, healthcare, telecommunications, distribution, Education sector, manufacturing, energy, and IT sectors were the primary targets; however, due to the nature [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96574/</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 14:19:59 +0000</lastBuildDate>
     <item>
       <title>October 2026 Threat Trend Report on Ransomware</title>
       <link>https://asec.ahnlab.com/en/96734/</link>
@@ -212,11 +198,25 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>November 2026 Infostealer Trend Report</title>
+      <link>https://asec.ahnlab.com/en/97437/</link>
+      <description>Contents This report compiles statistics and case studies—including distribution channels, the number of Infostealers, the number of detections, and the companies disguised to appear as if they were the target—for new Infostealers collected over the course of November 2026. ASEC (AhnLab SEcurity intelligence Center (ASEC) conducted this analysis based on samples obtained through its Automated [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97437/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ransom &amp; Dark Web Issues Week 4, December 2026</title>
       <link>https://asec.ahnlab.com/en/97314/</link>
       <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 4, December 2026&amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Threatens to Leak U.S. Semiconductor Documents The Cabal Claims Data Theft from a U.S. Federal Postal Agency Japanese Automaker&amp;#8217;s Leaked Data Reshared on Cybercrime Forum Cyberattack Disrupts Spanish Traffic Authority&amp;#8217;s Digital Services</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97314/</guid>
       <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Is Changing Attack Methods; Damage Is Spreading to the Cloud</title>
+      <link>https://asec.ahnlab.com/en/97374/</link>
+      <description>Summary As AI-powered cyberattacks become more prevalent, there has been an increase in cases of cyberattack damage exacerbated by credential theft. In the identified cases, threat actors stole the system’s cloud credentials through externally exposed services. They then used legitimate APIs provided by CSPs to explore and manipulate the infrastructure, ultimately leading to the exfiltration [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97374/</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
