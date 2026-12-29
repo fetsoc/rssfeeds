@@ -7,35 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/slimkql-main-folder-commits.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 14:18:58 +0000</lastBuildDate>
-    <item>
-      <title>Add Quantum-safe link to README</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/c915e40b2ebabeee0aefc4cceceee3e4faec9680</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add Quantum-safe link to README&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/c915e40b2ebabeee0aefc4cceceee3e4faec9680</guid>
-      <pubDate>Mon, 07 Dec 2026 08:18:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/8edd034135f179035195851a8084bfad4f8d9a86</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/8edd034135f179035195851a8084bfad4f8d9a86</guid>
-      <pubDate>Mon, 07 Dec 2026 13:52:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Add files via upload</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/7c6b1ad27a0bdcbfd50d26e0a95d92ee6d0af334</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/7c6b1ad27a0bdcbfd50d26e0a95d92ee6d0af334</guid>
-      <pubDate>Wed, 09 Dec 2026 06:48:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Add detection for CVE-2026-142748 in Microsoft IIS</title>
-      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/d095dc1ddfc0b1342f413ab6c406831618bae959</link>
-      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add detection for CVE-2026-142748 in Microsoft IIS&lt;/pre&gt;</description>
-      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/d095dc1ddfc0b1342f413ab6c406831618bae959</guid>
-      <pubDate>Wed, 09 Dec 2026 13:29:49 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 22:58:16 +0000</lastBuildDate>
     <item>
       <title>Add KQL query for NemesIIS post-compromise analysis</title>
       <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/18b240ed2cb9479095ce8bacea74d7c06b894a23</link>
@@ -151,6 +123,36 @@ This KQL script hunts for NEMESIIS Autohunt Worm activity by analyzing network e
       <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add files via upload&lt;/pre&gt;</description>
       <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/f583ca0456368550a1428b73976ad8b8a2598b96</guid>
       <pubDate>Wed, 23 Dec 2026 02:35:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add Buy Me a Coffee button to README</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/783252738d13a217855a0243d8b7cd177504bfe3</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add Buy Me a Coffee button to README&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/783252738d13a217855a0243d8b7cd177504bfe3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:43:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Revise 'Buy me a coffee' button in README</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/5599f97ae7ad686e3bac68c379b7d5c6ad7c36ac</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Revise 'Buy me a coffee' button in README
+
+Updated the 'Buy me a coffee' section in README.md.&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/5599f97ae7ad686e3bac68c379b7d5c6ad7c36ac</guid>
+      <pubDate>Tue, 29 Dec 2026 14:46:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Update README.md</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/048a2736868a100afcd50e3e51ff1451145660eb</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Update README.md&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/048a2736868a100afcd50e3e51ff1451145660eb</guid>
+      <pubDate>Tue, 29 Dec 2026 14:52:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add KQLWizard link and coffee donation button to README</title>
+      <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/a6615397898e493cfc6144ba596ce94964ac5428</link>
+      <description>&lt;pre style="white-space: pre-wrap; width: 81ex;"&gt;Add KQLWizard link and coffee donation button to README&lt;/pre&gt;</description>
+      <guid isPermaLink="false">https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/a6615397898e493cfc6144ba596ce94964ac5428</guid>
+      <pubDate>Tue, 29 Dec 2026 14:56:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
