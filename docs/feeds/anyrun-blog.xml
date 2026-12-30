@@ -7,15 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/anyrun-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 13:29:58 +0000</lastBuildDate>
-    <item>
-      <title>2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries</title>
-      <link>https://any.run/cybersecurity-blog/annual-report-2026/</link>
-      <description>&lt;p&gt;Based on 5.9 million sandbox analyses, ANY.RUN&amp;#8216;s 2026 Threat Report examines how the cyber threat landscape evolved globally and across six industries: banking, government, manufacturing, technology, telecom, and logistics. While several major threat trends emerged across all six sectors, notable differences in malware composition, credential theft, phishing activity, and analyzed file formats highlight the need [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/annual-report-2026/"&gt;2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://any.run/cybersecurity-blog/annual-report-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 09:31:25 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 23:09:46 +0000</lastBuildDate>
     <item>
       <title>Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year</title>
       <link>https://any.run/cybersecurity-blog/holiday-phishing-2026/</link>
@@ -87,6 +79,14 @@
 &lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/major-cyber-attacks-december-2026/"&gt;Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://any.run/cybersecurity-blog/major-cyber-attacks-december-2026/</guid>
       <pubDate>Wed, 30 Dec 2026 11:16:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your SOC Closed the Alert. Did It Close the Risk?</title>
+      <link>https://any.run/cybersecurity-blog/beyond-alert-closure-soc-risk-reduction/</link>
+      <description>&lt;p&gt;Your SOC meets its SLAs. Analysts investigate suspicious activity, confirm malicious behavior, and pass indicators to the relevant teams for blocking. Alerts are closed, and operational KPIs look healthy. But is the organization actually better protected? Blocking one malicious domain or file doesn&amp;#8217;t necessarily reveal related infrastructure, other campaign activity, or gaps in existing detection [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://any.run/cybersecurity-blog/beyond-alert-closure-soc-risk-reduction/"&gt;Your SOC Closed the Alert. Did It Close the Risk?&lt;/a&gt; appeared first on &lt;a href="https://any.run/cybersecurity-blog"&gt;ANY.RUN&amp;#039;s Cybersecurity Blog&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://any.run/cybersecurity-blog/beyond-alert-closure-soc-risk-reduction/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:09:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
