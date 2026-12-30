@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/slimkql-main-folder-commits.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 04:22:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:28:23 +0000</lastBuildDate>
     <item>
       <title>Add KQL query for NemesIIS post-compromise analysis</title>
       <link>https://github.com/SlimKQL/Hunting-Queries-Detection-Rules/commit/18b240ed2cb9479095ce8bacea74d7c06b894a23</link>
