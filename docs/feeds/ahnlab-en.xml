@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 23:09:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:33:49 +0000</lastBuildDate>
     <item>
       <title>October 2026: Major APT Group Trends</title>
       <link>https://asec.ahnlab.com/en/96569/</link>
@@ -79,17 +79,17 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ransom &amp; Dark Web Issues Week 1, December 2026</title>
-      <link>https://asec.ahnlab.com/en/96891/</link>
-      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 1, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Claims Ransomware Attack on a South Korean Game Developer VPN Administrator Access to Three South Korean Manufacturing and Financial Firms Offered for Sale [1] [2] [3] Three Emerging Extortion and Ransomware Groups Claim Victims Worldwide [1] [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96891/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>What Are the Two Backdoors Hidden in the Stock Trading Program?</title>
       <link>https://asec.ahnlab.com/en/96898/</link>
       <description>Private HTS platforms used for stock trading are being exploited as paths for malware distribution. From July 2026 through September, AhnLab identified cases of backdoor malware distribution via private HTS platforms named “IHC Investment” and “Value Up.” These two pieces of malware can perform various malicious behaviors—such as collecting system information, transferring files, and executing [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/96898/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 1, December 2026</title>
+      <link>https://asec.ahnlab.com/en/96891/</link>
+      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 1, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Claims Ransomware Attack on a South Korean Game Developer VPN Administrator Access to Three South Korean Manufacturing and Financial Firms Offered for Sale [1] [2] [3] Three Emerging Extortion and Ransomware Groups Claim Victims Worldwide [1] [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/96891/</guid>
       <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -170,17 +170,17 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates</title>
-      <link>https://asec.ahnlab.com/en/97358/</link>
-      <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides information on the vessel’s arrival schedule and cargo handling details, and includes a request to submit a port fee estimate and [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97358/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>November 2026: Major APT Group Trends</title>
       <link>https://asec.ahnlab.com/en/97207/</link>
       <description>Purpose and Scope This report summarizes major APT activities disclosed in November 2026. The key trends identified include the exploitation of legitimate software and development environments, the exploitation of vulnerabilities in public services, the concealment of C2 channels, and Information Theft and the establishment of long-term access. Status of Major APT Groups by Region North [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97207/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates</title>
+      <link>https://asec.ahnlab.com/en/97358/</link>
+      <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides information on the vessel’s arrival schedule and cargo handling details, and includes a request to submit a port fee estimate and [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97358/</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -191,17 +191,17 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ransom &amp; Dark Web Issues Week 4, December 2026</title>
-      <link>https://asec.ahnlab.com/en/97314/</link>
-      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 4, December 2026&amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Threatens to Leak U.S. Semiconductor Documents The Cabal Claims Data Theft from a U.S. Federal Postal Agency Japanese Automaker&amp;#8217;s Leaked Data Reshared on Cybercrime Forum Cyberattack Disrupts Spanish Traffic Authority&amp;#8217;s Digital Services</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97314/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>November 2026 Infostealer Trend Report</title>
       <link>https://asec.ahnlab.com/en/97437/</link>
       <description>Contents This report compiles statistics and case studies—including distribution channels, the number of Infostealers, the number of detections, and the companies disguised to appear as if they were the target—for new Infostealers collected over the course of November 2026. ASEC (AhnLab SEcurity intelligence Center (ASEC) conducted this analysis based on samples obtained through its Automated [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97437/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 4, December 2026</title>
+      <link>https://asec.ahnlab.com/en/97314/</link>
+      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 4, December 2026&amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; The Gentlemen Threatens to Leak U.S. Semiconductor Documents The Cabal Claims Data Theft from a U.S. Federal Postal Agency Japanese Automaker&amp;#8217;s Leaked Data Reshared on Cybercrime Forum Cyberattack Disrupts Spanish Traffic Authority&amp;#8217;s Digital Services</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97314/</guid>
       <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>

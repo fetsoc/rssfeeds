@@ -7,42 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/upguard-news.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 23:09:44 +0000</lastBuildDate>
-    <item>
-      <title>Hanssak Data Breach – Metaencryptor Attack Explained (2026)</title>
-      <link>https://www.upguard.com/news/hanssak-co-kr-data-breach-2026-12-14</link>
-      <description>A data breach involving Hanssak was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/hanssak-co-kr-data-breach-2026-12-14</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jakacki Bag &amp; Barrel Breach – EndZone Attack (2026)</title>
-      <link>https://www.upguard.com/news/jakacki-bag-barrel-data-breach-2026-12-15</link>
-      <description>A data breach involving Jakacki Bag &amp; Barrel was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/jakacki-bag-barrel-data-breach-2026-12-15</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Great Gray Data Breach – 2027 Dataleaks Security Attack Explained (2026)</title>
-      <link>https://www.upguard.com/news/great-gray-data-breach-2026-12-14</link>
-      <description>A data breach involving Great Gray was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/great-gray-data-breach-2026-12-14</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fabtek Data Breach – EndZone Security Attack (2026)</title>
-      <link>https://www.upguard.com/news/fabtek-data-breach-2026-12-15</link>
-      <description>A data breach involving Fabtek was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/fabtek-data-breach-2026-12-15</guid>
-      <pubDate>Wed, 16 Dec 2026 21:00:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Muckleshoot Casino Resort Data Breach – What We Know So Far (2026)</title>
-      <link>https://www.upguard.com/news/muckleshoot-casino-resort-data-breach-2026-12-15</link>
-      <description>A data breach involving Muckleshoot Casino Resort was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
-      <guid isPermaLink="false">https://www.upguard.com/news/muckleshoot-casino-resort-data-breach-2026-12-15</guid>
-      <pubDate>Thu, 17 Dec 2026 01:00:46 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 04:33:47 +0000</lastBuildDate>
     <item>
       <title>Seibu Prince Hotels Worldwide Data Breach (2026)</title>
       <link>https://www.upguard.com/news/seibu-prince-hotels-worldwide-data-breach-2026-12-15</link>
@@ -357,6 +322,41 @@
       <description>A data breach involving Malvern Family Resource Centre was reported in December 2026. See incident details, impact on community members and donors, and recommended security measures.</description>
       <guid isPermaLink="false">https://www.upguard.com/news/malvern-family-resource-centre-data-breach-2026-12-24</guid>
       <pubDate>Sat, 26 Dec 2026 09:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Autoplanning Data Breach – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/autoplanning-data-breach-2026-12-29</link>
+      <description>A data breach involving Autoplanning was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/autoplanning-data-breach-2026-12-29</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>BioCatch Data Breach – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/biocatch-data-breach-2026-12-28</link>
+      <description>A data breach involving BioCatch was reported in December 2026. See incident details, impact on customers, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/biocatch-data-breach-2026-12-28</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Greenwich House Data Breach – Booba Project Attack (2026)</title>
+      <link>https://www.upguard.com/news/greenwich-house-data-breach-2026-12-29</link>
+      <description>A data breach involving Greenwich House was reported in December 2026. See incident details, impact on donors, staff, and program participants, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/greenwich-house-data-breach-2026-12-29</guid>
+      <pubDate>Wed, 30 Dec 2026 17:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>TriHealth Data Breach – WASP Security Attack Explained (2026)</title>
+      <link>https://www.upguard.com/news/trihealth-data-breach-2026-12-29</link>
+      <description>A data breach involving TriHealth was reported in December 2026. See incident details, impact on patients, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/trihealth-data-breach-2026-12-29</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>BNG Bank Security Incident – What We Know So Far (2026)</title>
+      <link>https://www.upguard.com/news/bng-bank-data-breach-2026-12-29</link>
+      <description>A security incident involving BNG Bank was reported in December 2026. See incident details, impact on clients, and recommended security measures.</description>
+      <guid isPermaLink="false">https://www.upguard.com/news/bng-bank-data-breach-2026-12-29</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
