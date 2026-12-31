@@ -7,21 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 04:33:49 +0000</lastBuildDate>
-    <item>
-      <title>October 2026: Major APT Group Trends</title>
-      <link>https://asec.ahnlab.com/en/96569/</link>
-      <description>Purpose and Scope In October 2026, state-sponsored threat actors expanded their attacks beyond their traditional spear phishing-centric activities to directly target development environments, cloud services, virtual asset infrastructure, and network equipment. There has been an increase in cases where legitimate platforms such as GitHub, GitLab, OneDrive, Terraform, and Visual Studio are being exploited as attack [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96569/</guid>
-      <pubDate>Mon, 16 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ransom &amp; Dark Web Issues Week 3, November 2026</title>
-      <link>https://asec.ahnlab.com/en/96624/</link>
-      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 3, November 2026&amp;#160; &amp;#160; &amp;#160; &amp;#160; &amp;#160; Large-Scale Data Leak Claimed at a Major Qatari Commercial Bank The Gentlemen Ransomware Attack on a Major Saudi Pharmacy Chain n0n Claims Data Theft from a South Korean Semiconductor and Electronics Company Taiwanese Semiconductor Manufacturer Discloses Employee Data Exposure [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96624/</guid>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 13:45:17 +0000</lastBuildDate>
     <item>
       <title>OpenJDK Java Vulnerability Patch Recommendation (CVE-2026-114938)</title>
       <link>https://asec.ahnlab.com/en/96615/</link>
@@ -142,6 +128,13 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>November 2026: Security Issues in the Korean &amp; Global Financial Sector</title>
+      <link>https://asec.ahnlab.com/en/97495/</link>
+      <description>Statistics on Malware Distributed to the Financial Sector This report summarizes trends in malware distribution targeting the financial sector in November 2026, as well as issues related to the dark web and ransomware. Trends in Malware Distribution and Distribution by Type In Attack Stage 1, phishing had the highest rate at 0.8, up from 0.4 [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97495/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>November 2026 Threat Trend Report on Ransomware</title>
       <link>https://asec.ahnlab.com/en/97363/</link>
       <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected during the month of November 2026, the number of affected systems, statistics on targeted businesses, and major Korean &amp;#038; Global issues. The statistics on targeted businesses were calculated based on the time the ATIP infrastructure collected information published on DLS (Dedicated Leaks [&amp;#8230;]</description>
@@ -210,6 +203,13 @@
       <description>Summary As AI-powered cyberattacks become more prevalent, there has been an increase in cases of cyberattack damage exacerbated by credential theft. In the identified cases, threat actors stole the system’s cloud credentials through externally exposed services. They then used legitimate APIs provided by CSPs to explore and manipulate the infrastructure, ultimately leading to the exfiltration [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97374/</guid>
       <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ransom &amp; Dark Web Issues Week 5, December 2026</title>
+      <link>https://asec.ahnlab.com/en/97468/</link>
+      <description>ASEC Blog publishes Ransom &amp;#38; Dark Web Issues Week 5, December 2026 &amp;#160; &amp;#160; &amp;#160; &amp;#160; INC Ransom Claims Data Theft from a South Korean Pharmaceutical Company OBSOFT Claims Data Theft from a South Korean Educational Institution Emerging Data Extortion Group Wasp Lists 16 Organizations Worldwide Employee and Insurance Agent Data Allegedly Offered for Sale [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97468/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Why Even the Highly Secure iPhone Isn’t Completely Safe</title>
