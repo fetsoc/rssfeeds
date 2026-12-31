@@ -7,14 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 13:45:17 +0000</lastBuildDate>
-    <item>
-      <title>OpenJDK Java Vulnerability Patch Recommendation (CVE-2026-114938)</title>
-      <link>https://asec.ahnlab.com/en/96615/</link>
-      <description>Oracle released a Java security patch on November 17, 2026, at 6:00 a.M. (Korea Standard Time). This patch includes a fix for CVE-2026-114938. If exploited, this vulnerability could lead to memory corruption and, in some cases, allow a threat actor to perform remote code execution without authentication. The severity is rated at 9.2점으로 the CVSS [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/96615/</guid>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 23:01:04 +0000</lastBuildDate>
     <item>
       <title>October 2026 Threat Trend Report on APT Attacks (South Korea)</title>
       <link>https://asec.ahnlab.com/en/96684/</link>
@@ -128,17 +121,17 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>November 2026: Security Issues in the Korean &amp; Global Financial Sector</title>
-      <link>https://asec.ahnlab.com/en/97495/</link>
-      <description>Statistics on Malware Distributed to the Financial Sector This report summarizes trends in malware distribution targeting the financial sector in November 2026, as well as issues related to the dark web and ransomware. Trends in Malware Distribution and Distribution by Type In Attack Stage 1, phishing had the highest rate at 0.8, up from 0.4 [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97495/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>November 2026 Threat Trend Report on Ransomware</title>
       <link>https://asec.ahnlab.com/en/97363/</link>
       <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected during the month of November 2026, the number of affected systems, statistics on targeted businesses, and major Korean &amp;#038; Global issues. The statistics on targeted businesses were calculated based on the time the ATIP infrastructure collected information published on DLS (Dedicated Leaks [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97363/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>November 2026: Security Issues in the Korean &amp; Global Financial Sector</title>
+      <link>https://asec.ahnlab.com/en/97495/</link>
+      <description>Statistics on Malware Distributed to the Financial Sector This report summarizes trends in malware distribution targeting the financial sector in November 2026, as well as issues related to the dark web and ransomware. Trends in Malware Distribution and Distribution by Type In Attack Stage 1, phishing had the highest rate at 0.8, up from 0.4 [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97495/</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -156,6 +149,13 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Attack Traces Left by NemesIIS on IIS Servers: 7,366 web shells, Up to a 31-fold Increase in Suspicious w3wp.exe Executions</title>
+      <link>https://asec.ahnlab.com/en/97498/</link>
+      <description>On December 8, 2026, Microsoft released a security update addressing NemesIIS (CVE-2026-142748), a RCE vulnerability affecting Internet Information Services (IIS) and ASP.NET environments. This vulnerability is rated “Critical” with a CVSS score of 9.8, allowing a threat actor to perform arbitrary code execution on a vulnerable server without requiring any authentication. Since the release of [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97498/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Analysis of the NemesIIS (CVE-2026-142748) Vulnerability</title>
       <link>https://asec.ahnlab.com/en/97175/</link>
       <description>Overview CVE-2026-142748 (NemesIIS) is a remote code execution vulnerability in ASP.NET (.NET Framework) running on IIS. An attacker can execute arbitrary code with the privileges of the web worker process (w3wp.exe) via a single HTTP request without authentication. Attacks are possible even in a default web server environment with IIS and ASP.NET enabled, and actual [&amp;#8230;]</description>
@@ -163,17 +163,17 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>November 2026: Major APT Group Trends</title>
-      <link>https://asec.ahnlab.com/en/97207/</link>
-      <description>Purpose and Scope This report summarizes major APT activities disclosed in November 2026. The key trends identified include the exploitation of legitimate software and development environments, the exploitation of vulnerabilities in public services, the concealment of C2 channels, and Information Theft and the establishment of long-term access. Status of Major APT Groups by Region North [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97207/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates</title>
       <link>https://asec.ahnlab.com/en/97358/</link>
       <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides information on the vessel’s arrival schedule and cargo handling details, and includes a request to submit a port fee estimate and [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97358/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>November 2026: Major APT Group Trends</title>
+      <link>https://asec.ahnlab.com/en/97207/</link>
+      <description>Purpose and Scope This report summarizes major APT activities disclosed in November 2026. The key trends identified include the exploitation of legitimate software and development environments, the exploitation of vulnerabilities in public services, the concealment of C2 channels, and Information Theft and the establishment of long-term access. Status of Major APT Groups by Region North [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97207/</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
