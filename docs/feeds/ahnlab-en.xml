@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/ahnlab-en.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 04:49:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:16:58 +0000</lastBuildDate>
     <item>
       <title>October 2026 Threat Trend Report on APT Attacks (South Korea)</title>
       <link>https://asec.ahnlab.com/en/96684/</link>
@@ -121,17 +121,17 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>November 2026 Threat Trend Report on Ransomware</title>
-      <link>https://asec.ahnlab.com/en/97363/</link>
-      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected during the month of November 2026, the number of affected systems, statistics on targeted businesses, and major Korean &amp;#038; Global issues. The statistics on targeted businesses were calculated based on the time the ATIP infrastructure collected information published on DLS (Dedicated Leaks [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97363/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>November 2026: Security Issues in the Korean &amp; Global Financial Sector</title>
       <link>https://asec.ahnlab.com/en/97495/</link>
       <description>Statistics on Malware Distributed to the Financial Sector This report summarizes trends in malware distribution targeting the financial sector in November 2026, as well as issues related to the dark web and ransomware. Trends in Malware Distribution and Distribution by Type In Attack Stage 1, phishing had the highest rate at 0.8, up from 0.4 [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97495/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>November 2026 Threat Trend Report on Ransomware</title>
+      <link>https://asec.ahnlab.com/en/97363/</link>
+      <description>Purpose and Scope This report summarizes the quantity of new ransomware samples collected during the month of November 2026, the number of affected systems, statistics on targeted businesses, and major Korean &amp;#038; Global issues. The statistics on targeted businesses were calculated based on the time the ATIP infrastructure collected information published on DLS (Dedicated Leaks [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97363/</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -163,17 +163,17 @@
       <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates</title>
-      <link>https://asec.ahnlab.com/en/97358/</link>
-      <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides information on the vessel’s arrival schedule and cargo handling details, and includes a request to submit a port fee estimate and [&amp;#8230;]</description>
-      <guid isPermaLink="false">https://asec.ahnlab.com/en/97358/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>November 2026: Major APT Group Trends</title>
       <link>https://asec.ahnlab.com/en/97207/</link>
       <description>Purpose and Scope This report summarizes major APT activities disclosed in November 2026. The key trends identified include the exploitation of legitimate software and development environments, the exploitation of vulnerabilities in public services, the concealment of C2 channels, and Information Theft and the establishment of long-term access. Status of Major APT Groups by Region North [&amp;#8230;]</description>
       <guid isPermaLink="false">https://asec.ahnlab.com/en/97207/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates</title>
+      <link>https://asec.ahnlab.com/en/97358/</link>
+      <description>Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides information on the vessel’s arrival schedule and cargo handling details, and includes a request to submit a port fee estimate and [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://asec.ahnlab.com/en/97358/</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
