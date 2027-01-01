@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/netcraft-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 22:59:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:48:49 +0000</lastBuildDate>
     <item>
       <title>H1 Trends in the Phishing Landscape Targeting the Financial Sector</title>
       <link>https://www.netcraft.com/blog/h1-phishing-landscape-report-financial-sector</link>
@@ -249,11 +249,10 @@
       <guid isPermaLink="false">https://www.netcraft.com/blog/netcraft-2026-year-in-review-video</guid>
     </item>
     <item>
-      <title>6 Best Anti-Phishing Software in 2026</title>
-      <link>https://www.netcraft.com/blog/6-best-anti-phishing-software</link>
-      <description>Explore the top anti-phishing tools for 2026, the capabilities that matter, and how leading solutions compare across detection, visibility, and disruption.</description>
-      <guid isPermaLink="false">https://www.netcraft.com/blog/6-best-anti-phishing-software</guid>
-      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+      <title>Your Loyalty Points Are Currency, and Criminals Know It</title>
+      <link>https://www.netcraft.com/blog/loyalty-points-scams</link>
+      <description>Learn how cybercriminals steal loyalty points through phishing and account takeovers, and how brands can prevent rewards fraud with proactive threat detection.</description>
+      <guid isPermaLink="false">https://www.netcraft.com/blog/loyalty-points-scams</guid>
     </item>
     <item>
       <title>Booking DOT com Lookalike Pages Hosted on Webflow Subdomains</title>
