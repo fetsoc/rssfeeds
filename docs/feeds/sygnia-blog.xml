@@ -7,7 +7,7 @@
     <atom:link href="https://fetsoc.github.io/rssfeeds/feeds/sygnia-blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 14:16:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:04:08 +0000</lastBuildDate>
     <item>
       <title>Investigating Data Extortion Involving Trusted Vendor Access</title>
       <link>https://www.sygnia.co/blog/investigating-data-extortion-involving-trusted-vendor-access/</link>
